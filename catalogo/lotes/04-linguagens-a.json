@@ -1,0 +1,1481 @@
+[
+ {
+  "n": 1,
+  "data": "2006-04-05",
+  "titulo": "Bem Vindos",
+  "url": "https://akitaonrails.com/2006/04/05/bem-vindos/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 158,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/04/05/bem-vindos/index.md",
+  "slug": "bem-vindos"
+ },
+ {
+  "n": 5,
+  "data": "2006-10-01",
+  "titulo": "Um pouco de propaganda: Minha entrevista na Rubyonbr",
+  "url": "https://akitaonrails.com/2006/10/01/um-pouco-de-propaganda-minha-entrevista-na-rubyonbr/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "carreira",
+   "rails"
+  ],
+  "palavras": 287,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/10/01/um-pouco-de-propaganda-minha-entrevista-na-rubyonbr/index.md",
+  "slug": "um-pouco-de-propaganda-minha-entrevista-na-rubyonbr"
+ },
+ {
+  "n": 6,
+  "data": "2006-10-09",
+  "titulo": "Entrevista com Yukihiro Matsumoto: parte I",
+  "url": "https://akitaonrails.com/2006/10/09/entrevista-com-yukihiro-matsumoto-parte-i/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 2224,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/10/09/entrevista-com-yukihiro-matsumoto-parte-i/index.md",
+  "slug": "entrevista-com-yukihiro-matsumoto-parte-i"
+ },
+ {
+  "n": 7,
+  "data": "2006-10-14",
+  "titulo": "Entrevista com Yukihiro Matsumoto: parte II",
+  "url": "https://akitaonrails.com/2006/10/14/entrevista-com-yukihiro-matsumoto-parte-ii/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 1478,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/10/14/entrevista-com-yukihiro-matsumoto-parte-ii/index.md",
+  "slug": "entrevista-com-yukihiro-matsumoto-parte-ii"
+ },
+ {
+  "n": 12,
+  "data": "2006-11-07",
+  "titulo": "Entrevista com Yukihiro Matsumoto: parte III",
+  "url": "https://akitaonrails.com/2006/11/07/entrevista-com-yukihiro-matsumoto-parte-iii/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 1596,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/11/07/entrevista-com-yukihiro-matsumoto-parte-iii/index.md",
+  "slug": "entrevista-com-yukihiro-matsumoto-parte-iii"
+ },
+ {
+  "n": 14,
+  "data": "2006-11-22",
+  "titulo": "Entrevista com Yukihiro Matsumoto: parte IV",
+  "url": "https://akitaonrails.com/2006/11/22/entrevista-com-yukihiro-matsumoto-parte-iv/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 1350,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/11/22/entrevista-com-yukihiro-matsumoto-parte-iv/index.md",
+  "slug": "entrevista-com-yukihiro-matsumoto-parte-iv"
+ },
+ {
+  "n": 21,
+  "data": "2007-02-21",
+  "titulo": "Quick and Clean",
+  "url": "https://akitaonrails.com/2007/02/21/quick-and-clean/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ruby",
+   "bancos-de-dados"
+  ],
+  "palavras": 1477,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/02/21/quick-and-clean/index.md",
+  "slug": "quick-and-clean"
+ },
+ {
+  "n": 25,
+  "data": "2007-04-14",
+  "titulo": "Coluna RubyOnbr: Acampamento de Curiosos",
+  "url": "https://akitaonrails.com/2007/04/14/coluna-rubyonbr-acampamento-de-curiosos/",
+  "situacao": "Datado",
+  "tags": [
+   "desenvolvimento-web",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 179,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/04/14/coluna-rubyonbr-acampamento-de-curiosos/index.md",
+  "slug": "coluna-rubyonbr-acampamento-de-curiosos"
+ },
+ {
+  "n": 26,
+  "data": "2007-04-16",
+  "titulo": "Conversando com Dr. Nic",
+  "url": "https://akitaonrails.com/2007/04/16/conversando-com-dr-nic/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "rails",
+   "open-source"
+  ],
+  "palavras": 3312,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/04/16/conversando-com-dr-nic/index.md",
+  "slug": "conversando-com-dr-nic"
+ },
+ {
+  "n": 27,
+  "data": "2007-04-21",
+  "titulo": "Conversando com Geoffrey Grosenbach",
+  "url": "https://akitaonrails.com/2007/04/21/conversando-com-geoffrey-grosenbach/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "rails",
+   "open-source"
+  ],
+  "palavras": 5551,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/04/21/conversando-com-geoffrey-grosenbach/index.md",
+  "slug": "conversando-com-geoffrey-grosenbach"
+ },
+ {
+  "n": 28,
+  "data": "2007-05-07",
+  "titulo": "Conversando com Chad Fowler",
+  "url": "https://akitaonrails.com/2007/05/07/conversando-com-chad-fowler/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "open-source"
+  ],
+  "palavras": 4298,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/05/07/conversando-com-chad-fowler/index.md",
+  "slug": "conversando-com-chad-fowler"
+ },
+ {
+  "n": 29,
+  "data": "2007-05-11",
+  "titulo": "Conversando com David Black",
+  "url": "https://akitaonrails.com/2007/05/11/conversando-com-david-black/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "carreira"
+  ],
+  "palavras": 3537,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/05/11/conversando-com-david-black/index.md",
+  "slug": "conversando-com-david-black"
+ },
+ {
+  "n": 30,
+  "data": "2007-05-16",
+  "titulo": "Novidade! Akita na Surgeworks",
+  "url": "https://akitaonrails.com/2007/05/16/novidade-akita-na-surgeworks/",
+  "situacao": "Datado",
+  "tags": [
+   "carreira",
+   "ruby",
+   "rails"
+  ],
+  "palavras": 1001,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/05/16/novidade-akita-na-surgeworks/index.md",
+  "slug": "novidade-akita-na-surgeworks"
+ },
+ {
+  "n": 33,
+  "data": "2007-06-21",
+  "titulo": "Conversando com Ola Bini (JRuby Core Team Member)",
+  "url": "https://akitaonrails.com/2007/06/21/conversando-com-ola-bini-jruby-core-team-member/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 4533,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/06/21/conversando-com-ola-bini-jruby-core-team-member/index.md",
+  "slug": "conversando-com-ola-bini-jruby-core-team-member"
+ },
+ {
+  "n": 36,
+  "data": "2007-07-20",
+  "titulo": "Conversando com Carl Youngblood",
+  "url": "https://akitaonrails.com/2007/07/20/conversando-com-carl-youngblood/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby"
+  ],
+  "palavras": 4910,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/07/20/conversando-com-carl-youngblood/index.md",
+  "slug": "conversando-com-carl-youngblood"
+ },
+ {
+  "n": 38,
+  "data": "2007-08-06",
+  "titulo": "Conversando com Jamis Buck",
+  "url": "https://akitaonrails.com/2007/08/06/conversando-com-jamis-buck/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "devops",
+   "ruby"
+  ],
+  "palavras": 4026,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/06/conversando-com-jamis-buck/index.md",
+  "slug": "conversando-com-jamis-buck"
+ },
+ {
+  "n": 48,
+  "data": "2007-11-12",
+  "titulo": "Conversando com John Lam (IronRuby)",
+  "url": "https://akitaonrails.com/2007/11/12/conversando-com-john-lam-ironruby/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 2661,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/11/12/conversando-com-john-lam-ironruby/index.md",
+  "slug": "conversando-com-john-lam-ironruby"
+ },
+ {
+  "n": 49,
+  "data": "2007-11-26",
+  "titulo": "Ruby Symbols",
+  "url": "https://akitaonrails.com/2007/11/26/ruby-symbols/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 804,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/11/26/ruby-symbols/index.md",
+  "slug": "ruby-symbols"
+ },
+ {
+  "n": 50,
+  "data": "2007-11-30",
+  "titulo": "Anatomia de Ruby Blocks/Closures",
+  "url": "https://akitaonrails.com/2007/11/30/anatomia-de-ruby-blocks-closures/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "tutoriais"
+  ],
+  "palavras": 2303,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/11/30/anatomia-de-ruby-blocks-closures/index.md",
+  "slug": "anatomia-de-ruby-blocks-closures"
+ },
+ {
+  "n": 52,
+  "data": "2007-12-15",
+  "titulo": "Conversando com Avi Bryant - Parte 1",
+  "url": "https://akitaonrails.com/2007/12/15/conversando-com-avi-bryant-parte-1/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby"
+  ],
+  "palavras": 2461,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/12/15/conversando-com-avi-bryant-parte-1/index.md",
+  "slug": "conversando-com-avi-bryant-parte-1"
+ },
+ {
+  "n": 53,
+  "data": "2007-12-16",
+  "titulo": "Ruby on SimpleDB",
+  "url": "https://akitaonrails.com/2007/12/16/ruby-on-simpledb/",
+  "situacao": "Datado",
+  "tags": [
+   "bancos-de-dados",
+   "ruby"
+  ],
+  "palavras": 1684,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/12/16/ruby-on-simpledb/index.md",
+  "slug": "ruby-on-simpledb"
+ },
+ {
+  "n": 57,
+  "data": "2008-01-09",
+  "titulo": "Conversando com Hal Fulton",
+  "url": "https://akitaonrails.com/2008/01/09/conversando-com-hal-fulton/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 2797,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/01/09/chatting-with-hal-fulton/index.md",
+  "slug": "conversando-com-hal-fulton"
+ },
+ {
+  "n": 58,
+  "data": "2008-01-09",
+  "titulo": "Conversando com Peter Cooper",
+  "url": "https://akitaonrails.com/2008/01/09/conversando-com-peter-cooper/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "blog"
+  ],
+  "palavras": 3908,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/01/09/conversando-com-peter-cooper/index.md",
+  "slug": "conversando-com-peter-cooper"
+ },
+ {
+  "n": 61,
+  "data": "2008-01-27",
+  "titulo": "Tradução: Lisp em Ruby",
+  "url": "https://akitaonrails.com/2008/01/27/traduo-lisp-em-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "linguagens-de-programacao",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 417,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/01/27/traduo-lisp-em-ruby/index.md",
+  "slug": "traduo-lisp-em-ruby"
+ },
+ {
+  "n": 63,
+  "data": "2008-02-11",
+  "titulo": "Conversando com Evan Phoenix",
+  "url": "https://akitaonrails.com/2008/02/11/conversando-com-evan-phoenix/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 3141,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/11/conversando-com-evan-phoenix/index.md",
+  "slug": "conversando-com-evan-phoenix"
+ },
+ {
+  "n": 64,
+  "data": "2008-02-11",
+  "titulo": "Tradução: De quem é essa variável, afinal?",
+  "url": "https://akitaonrails.com/2008/02/11/tradu-o-de-quem-essa-vari-vel-afinal/",
+  "situacao": "Datado",
+  "tags": [
+   "linguagens-de-programacao",
+   "ruby"
+  ],
+  "palavras": 2858,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/11/tradu-o-de-quem-essa-vari-vel-afinal/index.md",
+  "slug": "tradu-o-de-quem-essa-vari-vel-afinal"
+ },
+ {
+  "n": 67,
+  "data": "2008-02-22",
+  "titulo": "Tradução: Tipagem Dinâmica vs Linguagem Dinâmica Explicado",
+  "url": "https://akitaonrails.com/2008/02/22/tradu-o-tipagem-din-mica-vs-linguagem-din-mica-explicado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "aprendizado"
+  ],
+  "palavras": 929,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/22/tradu-o-tipagem-din-mica-vs-linguagem-din-mica-explicado/index.md",
+  "slug": "tradu-o-tipagem-din-mica-vs-linguagem-din-mica-explicado"
+ },
+ {
+  "n": 72,
+  "data": "2008-04-04",
+  "titulo": "Interviewed by FiveRuns",
+  "url": "https://akitaonrails.com/2008/04/04/interviewed-by-fiveruns/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "carreira",
+   "rails"
+  ],
+  "palavras": 2470,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/04/interviewed-by-fiveruns/index.md",
+  "slug": "interviewed-by-fiveruns"
+ },
+ {
+  "n": 75,
+  "data": "2008-04-13",
+  "titulo": "Off Topic: Nunca confie no TIOBE",
+  "url": "https://akitaonrails.com/2008/04/13/off-topic-nunca-confie-no-tiobe/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "ciencia",
+   "off-topic"
+  ],
+  "palavras": 1037,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/13/off-topic-nunca-confie-no-tiobe/index.md",
+  "slug": "off-topic-nunca-confie-no-tiobe"
+ },
+ {
+  "n": 79,
+  "data": "2008-05-06",
+  "titulo": "Conversando com Hongli Lai e Ninh Bui (Phusion)",
+  "url": "https://akitaonrails.com/2008/05/06/conversando-com-hongli-lai-e-ninh-bui-phusion/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "rails",
+   "devops"
+  ],
+  "palavras": 3427,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/05/06/chatting-with-hongli-lai-and-ninh-bui-phusion/index.md",
+  "slug": "conversando-com-hongli-lai-e-ninh-bui-phusion"
+ },
+ {
+  "n": 82,
+  "data": "2008-05-20",
+  "titulo": "Minha Carreira Rails - Fase 3",
+  "url": "https://akitaonrails.com/2008/05/20/minha-carreira-rails-fase-3/",
+  "situacao": "Datado",
+  "tags": [
+   "carreira",
+   "rails",
+   "pessoal"
+  ],
+  "palavras": 971,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/05/20/minha-carreira-rails-fase-3/index.md",
+  "slug": "minha-carreira-rails-fase-3"
+ },
+ {
+  "n": 83,
+  "data": "2008-05-21",
+  "titulo": "My Career - Level 3",
+  "url": "https://akitaonrails.com/2008/05/21/my-career-level-3/",
+  "situacao": "Datado",
+  "tags": [
+   "carreira",
+   "rails",
+   "pessoal"
+  ],
+  "palavras": 1012,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/05/21/my-career-level-3/index.md",
+  "slug": "my-career-level-3"
+ },
+ {
+  "n": 95,
+  "data": "2008-07-02",
+  "titulo": "Conversando com Luis Lavena (Ruby no Windows)",
+  "url": "https://akitaonrails.com/2008/07/02/conversando-com-luis-lavena-ruby-on-windows/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "ruby",
+   "microsoft"
+  ],
+  "palavras": 4537,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/02/chatting-with-luis-lavena-ruby-on-windows/index.md",
+  "slug": "conversando-com-luis-lavena-ruby-on-windows"
+ },
+ {
+  "n": 123,
+  "data": "2008-11-10",
+  "titulo": "Micro-Tutorial de Ruby - Parte I",
+  "url": "https://akitaonrails.com/2008/11/10/micro-tutorial-de-ruby-parte-i/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 2705,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/10/micro-tutorial-de-ruby-parte-i/index.md",
+  "slug": "micro-tutorial-de-ruby-parte-i"
+ },
+ {
+  "n": 124,
+  "data": "2008-11-10",
+  "titulo": "Micro-Tutorial de Ruby",
+  "url": "https://akitaonrails.com/2008/11/10/micro-tutorial-de-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 143,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/10/micro-tutorial-de-ruby/index.md",
+  "slug": "micro-tutorial-de-ruby"
+ },
+ {
+  "n": 125,
+  "data": "2008-11-10",
+  "titulo": "Micro-Tutorial de Ruby - Parte II",
+  "url": "https://akitaonrails.com/2008/11/10/micro-tutorial-de-ruby-parte-ii/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "ruby",
+   "aprendizado"
+  ],
+  "palavras": 2682,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/10/micro-tutorial-de-ruby-parte-ii/index.md",
+  "slug": "micro-tutorial-de-ruby-parte-ii"
+ },
+ {
+  "n": 133,
+  "data": "2008-12-04",
+  "titulo": "Ruby on Rails ganhou o Prêmio Info 2008",
+  "url": "https://akitaonrails.com/2008/12/04/ruby-on-rails-ganhou-o-pr-mio-info-2008/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "negocios"
+  ],
+  "palavras": 248,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/12/04/ruby-on-rails-ganhou-o-pr-mio-info-2008/index.md",
+  "slug": "ruby-on-rails-ganhou-o-pr-mio-info-2008"
+ },
+ {
+  "n": 138,
+  "data": "2009-04-07",
+  "titulo": "Locos x Rails Wrap up",
+  "url": "https://akitaonrails.com/2009/04/07/locos-x-rails-wrap-up/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "rails"
+  ],
+  "palavras": 1418,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/04/07/locos-x-rails-wrap-up/index.md",
+  "slug": "locos-x-rails-wrap-up"
+ },
+ {
+  "n": 161,
+  "data": "2009-07-31",
+  "titulo": "[Off-Topic] Todos os Marketeiros são Mentirosos",
+  "url": "https://akitaonrails.com/2009/07/31/off-topic-todos-os-marketeiros-s-o-mentirosos/",
+  "situacao": "Datado",
+  "tags": [
+   "negocios",
+   "apple",
+   "rails",
+   "off-topic"
+  ],
+  "palavras": 841,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/31/off-topic-todos-os-marketeiros-s-o-mentirosos/index.md",
+  "slug": "off-topic-todos-os-marketeiros-s-o-mentirosos"
+ },
+ {
+  "n": 184,
+  "data": "2009-11-16",
+  "titulo": "[Tradução] Metaprogramação em Ruby: é tudo sobre Self",
+  "url": "https://akitaonrails.com/2009/11/16/traducao-metaprogramacao-em-ruby-e-tudo-sobre-self/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "linguagens-de-programacao",
+   "tutoriais"
+  ],
+  "palavras": 939,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/16/traducao-metaprogramacao-em-ruby-e-tudo-sobre-self/index.md",
+  "slug": "traducao-metaprogramacao-em-ruby-e-tudo-sobre-self"
+ },
+ {
+  "n": 185,
+  "data": "2009-11-16",
+  "titulo": "[Tradução] Três Contextos Implícitos em Ruby",
+  "url": "https://akitaonrails.com/2009/11/16/traducao-tres-contextos-implicitos-em-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "linguagens-de-programacao",
+   "tutoriais"
+  ],
+  "palavras": 718,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/16/traducao-tres-contextos-implicitos-em-ruby/index.md",
+  "slug": "traducao-tres-contextos-implicitos-em-ruby"
+ },
+ {
+  "n": 189,
+  "data": "2009-12-02",
+  "titulo": "Prêmio Info 2009: Personalidade do Ano",
+  "url": "https://akitaonrails.com/2009/12/02/premio-info-2009-personalidade-do-ano/",
+  "situacao": "Pessoal",
+  "tags": [
+   "pessoal",
+   "ruby",
+   "rails"
+  ],
+  "palavras": 491,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/12/02/premio-info-2009-personalidade-do-ano/index.md",
+  "slug": "premio-info-2009-personalidade-do-ano"
+ },
+ {
+  "n": 246,
+  "data": "2011-11-11",
+  "titulo": "Páginas Estáticas no Rails",
+  "url": "https://akitaonrails.com/2011/11/11/paginas-estaticas-no-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 315,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/11/11/paginas-estaticas-no-rails/index.md",
+  "slug": "paginas-estaticas-no-rails"
+ },
+ {
+  "n": 251,
+  "data": "2012-04-20",
+  "titulo": "[Heroku Tips] Enciclopédia do Heroku",
+  "url": "https://akitaonrails.com/2012/04/20/heroku-tips-enciclopedia-do-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "cloud",
+   "devops"
+  ],
+  "palavras": 3099,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/04/20/heroku-tips-enciclopedia-do-heroku/index.md",
+  "slug": "heroku-tips-enciclopedia-do-heroku"
+ },
+ {
+  "n": 255,
+  "data": "2012-06-29",
+  "titulo": "Algumas Dicas da Linguagem Ruby",
+  "url": "https://akitaonrails.com/2012/06/29/algumas-dicas-da-linguagem-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "tutoriais",
+   "aprendizado"
+  ],
+  "palavras": 1331,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/06/29/algumas-dicas-da-linguagem-ruby/index.md",
+  "slug": "algumas-dicas-da-linguagem-ruby"
+ },
+ {
+  "n": 256,
+  "data": "2012-07-01",
+  "titulo": "Asset Pipeline para Iniciantes",
+  "url": "https://akitaonrails.com/2012/07/01/asset-pipeline-para-iniciantes/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "frontend",
+   "tutoriais"
+  ],
+  "palavras": 1928,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/01/asset-pipeline-para-iniciantes/index.md",
+  "slug": "asset-pipeline-para-iniciantes"
+ },
+ {
+  "n": 257,
+  "data": "2012-07-01",
+  "titulo": "Asset Pipeline para Iniciantes - Parte 2",
+  "url": "https://akitaonrails.com/2012/07/01/asset-pipeline-para-iniciantes-parte-2/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "frontend",
+   "tutoriais"
+  ],
+  "palavras": 1437,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/01/asset-pipeline-para-iniciantes-parte-2/index.md",
+  "slug": "asset-pipeline-para-iniciantes-parte-2"
+ },
+ {
+  "n": 260,
+  "data": "2012-07-14",
+  "titulo": "Internationalização (I18n) Mínima em Rails 3.2 - Parte 1",
+  "url": "https://akitaonrails.com/2012/07/14/internationalizacao-i18n-minima-em-rails-3-2-parte-1/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 2492,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/14/internationalizacao-i18n-minima-em-rails-3-2-parte-1/index.md",
+  "slug": "internationalizacao-i18n-minima-em-rails-3-2-parte-1"
+ },
+ {
+  "n": 261,
+  "data": "2012-07-14",
+  "titulo": "Internationalização (I18n) Mínima em Rails 3.2 - Parte 2",
+  "url": "https://akitaonrails.com/2012/07/14/internationalizacao-i18n-minima-em-rails-3-2-parte-2/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "tutoriais",
+   "frontend"
+  ],
+  "palavras": 2208,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/14/internationalizacao-i18n-minima-em-rails-3-2-parte-2/index.md",
+  "slug": "internationalizacao-i18n-minima-em-rails-3-2-parte-2"
+ },
+ {
+  "n": 262,
+  "data": "2012-07-23",
+  "titulo": "ActiveAdmin + Best in Place",
+  "url": "https://akitaonrails.com/2012/07/23/activeadmin-best-in-place/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 429,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/23/activeadmin-best-in-place/index.md",
+  "slug": "activeadmin-best-in-place"
+ },
+ {
+  "n": 263,
+  "data": "2012-07-24",
+  "titulo": "[English] I18n Mínimo com Rails 3.2 no RubyLearning",
+  "url": "https://akitaonrails.com/2012/07/24/i18n-minimo-com-rails-3-2-no-rubylearning/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 120,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/24/english-minimal-i18n-with-rails-3-2/index.md",
+  "slug": "i18n-minimo-com-rails-3-2-no-rubylearning"
+ },
+ {
+  "n": 264,
+  "data": "2012-08-13",
+  "titulo": "Ruby e Rails no Ubuntu 12.04 LTS Precise Pangolin",
+  "url": "https://akitaonrails.com/2012/08/13/ruby-e-rails-no-ubuntu-12-04-lts-precise-pangolin/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "linux",
+   "ruby",
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 1076,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/08/13/ruby-e-rails-no-ubuntu-12-04-lts-precise-pangolin/index.md",
+  "slug": "ruby-e-rails-no-ubuntu-12-04-lts-precise-pangolin"
+ },
+ {
+  "n": 268,
+  "data": "2012-09-02",
+  "titulo": "Ruby é Belo? O Que é Beleza?",
+  "url": "https://akitaonrails.com/2012/09/02/ruby-e-belo-o-que-e-beleza/",
+  "situacao": "Datado",
+  "tags": [
+   "filosofia",
+   "ruby",
+   "off-topic"
+  ],
+  "palavras": 323,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/09/02/ruby-is-beautiful-what-is-beauty/index.md",
+  "slug": "ruby-e-belo-o-que-e-beleza"
+ },
+ {
+  "n": 269,
+  "data": "2012-09-03",
+  "titulo": "Documentário do _Why na Rubyconf 2012, Denver",
+  "url": "https://akitaonrails.com/2012/09/03/documentario-do-why-na-rubyconf-2012-denver/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "biografias"
+  ],
+  "palavras": 543,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/09/03/why-documentary-at-rubyconf-2012-denver/index.md",
+  "slug": "documentario-do-why-na-rubyconf-2012-denver"
+ },
+ {
+  "n": 270,
+  "data": "2012-09-07",
+  "titulo": "_Why, Dramas do Ruby e Dinamitando Courtlandt",
+  "url": "https://akitaonrails.com/2012/09/07/why-dramas-do-ruby-e-dinamitando-courtlandt/",
+  "situacao": "Datado",
+  "tags": [
+   "filosofia",
+   "ruby",
+   "biografias"
+  ],
+  "palavras": 1899,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/09/07/_why-ruby-dramas-and-dynamiting-courtlandt/index.md",
+  "slug": "why-dramas-do-ruby-e-dinamitando-courtlandt"
+ },
+ {
+  "n": 287,
+  "data": "2013-05-13",
+  "titulo": "[#IF] ActiveAdmin + Editor HTML 5",
+  "url": "https://akitaonrails.com/2013/05/13/if-activeadmin-editor-html-5/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "tutoriais",
+   "desenvolvimento-web"
+  ],
+  "palavras": 678,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/13/if-activeadmin-editor-html-5/index.md",
+  "slug": "if-activeadmin-editor-html-5"
+ },
+ {
+  "n": 298,
+  "data": "2013-06-28",
+  "titulo": "[#IF] Rotação de Logs em Apps Rails",
+  "url": "https://akitaonrails.com/2013/06/28/if-rotacao-de-logs-em-apps-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "devops",
+   "tutoriais"
+  ],
+  "palavras": 260,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/06/28/if-rotacao-de-logs-em-apps-rails/index.md",
+  "slug": "if-rotacao-de-logs-em-apps-rails"
+ },
+ {
+  "n": 321,
+  "data": "2013-09-11",
+  "titulo": "[Heroku Tips] Problemas iniciais com Rails 4 no Heroku",
+  "url": "https://akitaonrails.com/2013/09/11/heroku-tips-problemas-iniciais-com-rails-4-no-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "bancos-de-dados",
+   "devops"
+  ],
+  "palavras": 544,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/09/11/heroku-tips-problemas-iniciais-com-rails-4-no-heroku/index.md",
+  "slug": "heroku-tips-problemas-iniciais-com-rails-4-no-heroku"
+ },
+ {
+  "n": 325,
+  "data": "2013-10-29",
+  "titulo": "Ruby, a linguagem do mundo Cloud",
+  "url": "https://akitaonrails.com/2013/10/29/ruby-a-linguagem-do-mundo-cloud/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "rails",
+   "cloud",
+   "devops"
+  ],
+  "palavras": 1093,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/10/29/ruby-a-linguagem-do-mundo-cloud/index.md",
+  "slug": "ruby-a-linguagem-do-mundo-cloud"
+ },
+ {
+  "n": 332,
+  "data": "2013-12-13",
+  "titulo": "Rails Assets",
+  "url": "https://akitaonrails.com/2013/12/13/rails-assets/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "frontend",
+   "javascript"
+  ],
+  "palavras": 1134,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/12/13/rails-assets/index.md",
+  "slug": "rails-assets"
+ },
+ {
+  "n": 338,
+  "data": "2014-03-25",
+  "titulo": "Introdução ao Rails Composer",
+  "url": "https://akitaonrails.com/2014/03/25/introducao-ao-rails-composer/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ferramentas-de-desenvolvimento",
+   "tutoriais"
+  ],
+  "palavras": 805,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/03/25/introducao-ao-rails-composer/index.md",
+  "slug": "introducao-ao-rails-composer"
+ },
+ {
+  "n": 345,
+  "data": "2014-06-03",
+  "titulo": "Swift para Rubistas, Rápida Introdução",
+  "url": "https://akitaonrails.com/2014/06/03/swift-para-rubistas-rapida-introducao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "apple",
+   "aprendizado"
+  ],
+  "palavras": 1268,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/06/03/swift-para-rubistas-rapida-introducao/index.md",
+  "slug": "swift-para-rubistas-rapida-introducao"
+ },
+ {
+  "n": 346,
+  "data": "2014-06-07",
+  "titulo": "Swift para Rubistas, Funções e Closures",
+  "url": "https://akitaonrails.com/2014/06/07/swift-para-rubistas-funcoes-e-closures/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "apple",
+   "aprendizado"
+  ],
+  "palavras": 1242,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/06/07/swift-para-rubistas-funcoes-e-closures/index.md",
+  "slug": "swift-para-rubistas-funcoes-e-closures"
+ },
+ {
+  "n": 347,
+  "data": "2014-07-06",
+  "titulo": "Web Components é uma Revolução?",
+  "url": "https://akitaonrails.com/2014/07/06/web-components-e-uma-revolucao/",
+  "situacao": "Datado",
+  "tags": [
+   "frontend",
+   "javascript",
+   "desenvolvimento-web"
+  ],
+  "palavras": 5441,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/06/web-components-e-uma-revolucao/index.md",
+  "slug": "web-components-e-uma-revolucao"
+ },
+ {
+  "n": 349,
+  "data": "2014-07-13",
+  "titulo": "Aprendendo Ruby e Rails, Livros e Guias",
+  "url": "https://akitaonrails.com/2014/07/13/aprendendo-ruby-e-rails-livros-e-guias/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "ruby",
+   "rails"
+  ],
+  "palavras": 2995,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/13/aprendendo-ruby-e-rails-livros-e-guias/index.md",
+  "slug": "aprendendo-ruby-e-rails-livros-e-guias"
+ },
+ {
+  "n": 355,
+  "data": "2014-08-19",
+  "titulo": "[#WhyDay] 5 Anos Sem _Why",
+  "url": "https://akitaonrails.com/2014/08/19/whyday-5-anos-sem-_why/",
+  "situacao": "Datado",
+  "tags": [
+   "biografias",
+   "ruby",
+   "cinema-e-cultura-pop"
+  ],
+  "palavras": 218,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/19/whyday-5-anos-sem-_why/index.md",
+  "slug": "whyday-5-anos-sem-_why"
+ },
+ {
+  "n": 358,
+  "data": "2014-08-24",
+  "titulo": "[Small Bite] Páginas Ruby/Rails Legais para Acompanhar!",
+  "url": "https://akitaonrails.com/2014/08/24/small-bite-paginas-ruby-rails-legais-para-acompanhar/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "ruby",
+   "rails"
+  ],
+  "palavras": 279,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/24/small-bite-paginas-ruby-rails-legais-para-acompanhar/index.md",
+  "slug": "small-bite-paginas-ruby-rails-legais-para-acompanhar"
+ },
+ {
+  "n": 369,
+  "data": "2014-12-02",
+  "titulo": "[Small-Bites] Em defesa do Asset Pipeline: tudo que você precisa",
+  "url": "https://akitaonrails.com/2014/12/02/small-bites-em-defesa-do-asset-pipeline-tudo-que-voce-precisa/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "javascript",
+   "frontend"
+  ],
+  "palavras": 713,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/12/02/small-bites-em-defesa-do-asset-pipeline-tudo-que-voce-precisa/index.md",
+  "slug": "small-bites-em-defesa-do-asset-pipeline-tudo-que-voce-precisa"
+ },
+ {
+  "n": 370,
+  "data": "2014-12-08",
+  "titulo": "[Off-Topic] Conversando com um Professor Universitário",
+  "url": "https://akitaonrails.com/2014/12/08/off-topic-conversando-com-um-professor-universitario/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "linguagens-de-programacao",
+   "carreira",
+   "off-topic"
+  ],
+  "palavras": 1279,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/12/08/off-topic-conversando-com-um-professor-universitario/index.md",
+  "slug": "off-topic-conversando-com-um-professor-universitario"
+ },
+ {
+  "n": 371,
+  "data": "2014-12-17",
+  "titulo": "[Small Bites] Downloader para MangaReader (Kindle Edition)",
+  "url": "https://akitaonrails.com/2014/12/17/small-bites-downloader-para-mangareader-kindle-edition/",
+  "situacao": "Pessoal",
+  "tags": [
+   "anime-e-manga",
+   "ruby",
+   "automacao"
+  ],
+  "palavras": 277,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/12/17/small-bites-downloader-para-mangareader-kindle-edition/index.md",
+  "slug": "small-bites-downloader-para-mangareader-kindle-edition"
+ },
+ {
+  "n": 372,
+  "data": "2014-12-18",
+  "titulo": "[Small Bites] Direct Upload para S3: a Solução Definitiva!",
+  "url": "https://akitaonrails.com/2014/12/18/small-bites-direct-upload-para-s3-a-solucao-definitiva/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "cloud",
+   "tutoriais"
+  ],
+  "palavras": 1130,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/12/18/small-bites-direct-upload-para-s3-a-solucao-definitiva/index.md",
+  "slug": "small-bites-direct-upload-para-s3-a-solucao-definitiva"
+ },
+ {
+  "n": 374,
+  "data": "2015-01-02",
+  "titulo": "Lembrando os Heróis Ruby que se foram em 2014",
+  "url": "https://akitaonrails.com/2015/01/02/lembrando-os-herois-ruby-que-se-foram-em-2014/",
+  "situacao": "Datado",
+  "tags": [
+   "biografias",
+   "ruby",
+   "open-source"
+  ],
+  "palavras": 639,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/01/02/lembrando-os-herois-ruby-que-se-foram-em-2014/index.md",
+  "slug": "lembrando-os-herois-ruby-que-se-foram-em-2014"
+ },
+ {
+  "n": 376,
+  "data": "2015-01-28",
+  "titulo": "Ruby e Rails no Ubuntu 14.04 LTS Trusty Tahr",
+  "url": "https://akitaonrails.com/2015/01/28/ruby-e-rails-no-ubuntu-14-04-lts-trusty-tahr/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "ruby",
+   "linux"
+  ],
+  "palavras": 1032,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/01/28/ruby-e-rails-no-ubuntu-14-04-lts-trusty-tahr/index.md",
+  "slug": "ruby-e-rails-no-ubuntu-14-04-lts-trusty-tahr"
+ },
+ {
+  "n": 377,
+  "data": "2015-02-16",
+  "titulo": "IIS 8 finalmente ganha um módulo de Proxy-Reverso! E como executar Rails sobre JRuby no Windows!",
+  "url": "https://akitaonrails.com/2015/02/16/iis-8-finalmente-ganha-um-modulo-de-proxy-reverso-e-como-executar-rails-sobre-jruby-no-windows/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "java",
+   "microsoft"
+  ],
+  "palavras": 2057,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/02/16/iis-8-finalmente-ganha-um-modulo-de-proxy-reverso-e-como-executar-rails-sobre-jruby-no-windows/index.md",
+  "slug": "iis-8-finalmente-ganha-um-modulo-de-proxy-reverso-e-como-executar-rails-sobre-jruby-no-windows"
+ },
+ {
+  "n": 379,
+  "data": "2015-04-28",
+  "titulo": "[Small Bites] Brincando com o Jelastic Cloud da Locaweb",
+  "url": "https://akitaonrails.com/2015/04/28/small-bites-brincando-com-o-jelastic-cloud-da-locaweb/",
+  "situacao": "Datado",
+  "tags": [
+   "cloud",
+   "rails",
+   "devops"
+  ],
+  "palavras": 1552,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/04/28/small-bites-brincando-com-o-jelastic-cloud-da-locaweb/index.md",
+  "slug": "small-bites-brincando-com-o-jelastic-cloud-da-locaweb"
+ },
+ {
+  "n": 384,
+  "data": "2015-06-02",
+  "titulo": "[Primeiros Passos] Elixir 1.0 + Phoenix Framework 0.13",
+  "url": "https://akitaonrails.com/2015/06/02/primeiros-passos-elixir-1-0-phoenix-framework-0-13/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "rails",
+   "desenvolvimento-web"
+  ],
+  "palavras": 2018,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/06/02/primeiros-passos-elixir-1-0-phoenix-framework-0-13/index.md",
+  "slug": "primeiros-passos-elixir-1-0-phoenix-framework-0-13"
+ },
+ {
+  "n": 387,
+  "data": "2015-07-20",
+  "titulo": "[Small Bites] Começando no Grupo \"Ruby on Rails Brasil\" no Facebook",
+  "url": "https://akitaonrails.com/2015/07/20/small-bites-comecando-no-grupo-ruby-on-rails-brasil-no-facebook/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "rails",
+   "comunicacao"
+  ],
+  "palavras": 1396,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/07/20/small-bites-comecando-no-grupo-ruby-on-rails-brasil-no-facebook/index.md",
+  "slug": "small-bites-comecando-no-grupo-ruby-on-rails-brasil-no-facebook"
+ },
+ {
+  "n": 389,
+  "data": "2015-08-25",
+  "titulo": "[Small Bites] Debugando um Controller pelo Console",
+  "url": "https://akitaonrails.com/2015/08/25/small-bites-debugando-um-controller-pelo-console/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ferramentas-de-desenvolvimento",
+   "bancos-de-dados"
+  ],
+  "palavras": 319,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/08/25/small-bites-debugando-um-controller-pelo-console/index.md",
+  "slug": "small-bites-debugando-um-controller-pelo-console"
+ },
+ {
+  "n": 394,
+  "data": "2015-10-28",
+  "titulo": "Personal Thoughts on the Current Functional Programming Bandwagon",
+  "url": "https://akitaonrails.com/2015/10/28/personal-thoughts-on-the-current-functional-programming-bandwagon/",
+  "situacao": "Datado",
+  "tags": [
+   "linguagens-de-programacao",
+   "elixir-e-erlang",
+   "aprendizado"
+  ],
+  "palavras": 2387,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/28/personal-thoughts-on-the-current-functional-programming-bandwagon/index.md",
+  "slug": "personal-thoughts-on-the-current-functional-programming-bandwagon"
+ },
+ {
+  "n": 398,
+  "data": "2015-11-18",
+  "titulo": "Ex Manga Downloadr, um exercício com Elixir",
+  "url": "https://akitaonrails.com/2015/11/18/ex-manga-downloadr-um-exercicio-com-elixir/",
+  "situacao": "Pessoal",
+  "tags": [
+   "elixir-e-erlang",
+   "anime-e-manga",
+   "automacao"
+  ],
+  "palavras": 2045,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/18/ex-manga-downloader-an-exercise-with-elixir/index.md",
+  "slug": "ex-manga-downloadr-um-exercicio-com-elixir"
+ },
+ {
+  "n": 400,
+  "data": "2015-11-20",
+  "titulo": "Phoenix \"15 Minute Blog\": comparação com Ruby on Rails",
+  "url": "https://akitaonrails.com/2015/11/20/phoenix-15-minute-blog-comparacao-com-ruby-on-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "rails",
+   "desenvolvimento-web"
+  ],
+  "palavras": 3582,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/20/phoenix-15-minute-blog-comparison-to-ruby-on-rails/index.md",
+  "slug": "phoenix-15-minute-blog-comparacao-com-ruby-on-rails"
+ },
+ {
+  "n": 406,
+  "data": "2015-12-02",
+  "titulo": "Ex Manga Downloadr - Parte 3: Suporte ao Mangafox!",
+  "url": "https://akitaonrails.com/2015/12/02/ex-manga-downloadr-parte-3-suporte-ao-mangafox/",
+  "situacao": "Pessoal",
+  "tags": [
+   "elixir-e-erlang",
+   "anime-e-manga",
+   "automacao"
+  ],
+  "palavras": 1047,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/02/ex-manga-downloadr-part-3-mangafox-support/index.md",
+  "slug": "ex-manga-downloadr-parte-3-suporte-ao-mangafox"
+ },
+ {
+  "n": 411,
+  "data": "2015-12-09",
+  "titulo": "Ping Pong de Erlang (tut15) em Clojure e Elixir",
+  "url": "https://akitaonrails.com/2015/12/09/ping-pong-de-erlang-tut15-em-clojure-e-elixir/",
+  "situacao": "Datado",
+  "tags": [
+   "linguagens-de-programacao",
+   "elixir-e-erlang",
+   "aprendizado"
+  ],
+  "palavras": 431,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/09/erlang-s-ping-pong-tut15-in-clojure-and-elixir/index.md",
+  "slug": "ping-pong-de-erlang-tut15-em-clojure-e-elixir"
+ },
+ {
+  "n": 414,
+  "data": "2016-02-18",
+  "titulo": "Operador Pipe do Elixir para Ruby: Chainable Methods",
+  "url": "https://akitaonrails.com/2016/02/18/operador-pipe-do-elixir-para-ruby-chainable-methods/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "elixir-e-erlang",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 572,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/02/18/elixir-pipe-operator-for-ruby-chainable-methods/index.md",
+  "slug": "operador-pipe-do-elixir-para-ruby-chainable-methods"
+ },
+ {
+  "n": 415,
+  "data": "2016-03-22",
+  "titulo": "Sua aplicação Rails está pronta para Produção?",
+  "url": "https://akitaonrails.com/2016/03/22/sua-aplicacao-rails-esta-pronta-para-producao/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "devops",
+   "rails"
+  ],
+  "palavras": 2469,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/03/22/is-your-rails-app-ready-for-production/index.md",
+  "slug": "sua-aplicacao-rails-esta-pronta-para-producao"
+ },
+ {
+  "n": 421,
+  "data": "2016-05-23",
+  "titulo": "Rails Venceu: O Elefante na Sala",
+  "url": "https://akitaonrails.com/2016/05/23/rails-venceu-o-elefante-na-sala/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ruby",
+   "off-topic"
+  ],
+  "palavras": 2625,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/05/23/rails-has-won-the-elephant-in-the-room/index.md",
+  "slug": "rails-venceu-o-elefante-na-sala"
+ },
+ {
+  "n": 422,
+  "data": "2016-05-31",
+  "titulo": "Flertando com Crystal, a Perspectiva de um Rubyista",
+  "url": "https://akitaonrails.com/2016/05/31/flertando-com-crystal-perspectiva-de-um-rubyista/",
+  "situacao": "Datado",
+  "tags": [
+   "crystal",
+   "ruby",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 3146,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/05/31/flirting-with-crystal-a-rubyist-perspective/index.md",
+  "slug": "flertando-com-crystal-perspectiva-de-um-rubyista"
+ },
+ {
+  "n": 424,
+  "data": "2016-06-06",
+  "titulo": "[Manga-Downloadr] Portando de Crystal para Ruby (e um pouco de JRuby)",
+  "url": "https://akitaonrails.com/2016/06/06/manga-downloadr-portando-de-crystal-para-ruby-e-um-pouco-de-jruby/",
+  "situacao": "Datado",
+  "tags": [
+   "anime-e-manga",
+   "linguagens-de-programacao",
+   "ruby"
+  ],
+  "palavras": 3133,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/06/06/manga-downloadr-porting-from-crystal-to-ruby-and-a-bit-of-jruby/index.md",
+  "slug": "manga-downloadr-portando-de-crystal-para-ruby-e-um-pouco-de-jruby"
+ },
+ {
+  "n": 434,
+  "data": "2016-08-19",
+  "titulo": "A Comunidade Ruby e a Reputação",
+  "url": "https://akitaonrails.com/2016/08/19/a-comunidade-ruby-e-a-reputacao/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "ruby"
+  ],
+  "palavras": 1623,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/19/the-ruby-community-and-reputation/index.md",
+  "slug": "a-comunidade-ruby-e-a-reputacao"
+ },
+ {
+  "n": 440,
+  "data": "2016-10-28",
+  "titulo": "Geração de Linguagem Natural em Ruby (com JRuby + SimpleNLG)",
+  "url": "https://akitaonrails.com/2016/10/28/geracao-de-linguagem-natural-em-ruby-com-jruby-simplenlg/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "java",
+   "rails"
+  ],
+  "palavras": 1251,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/28/natural-language-generation-in-ruby-with-jruby-simplenlg/index.md",
+  "slug": "geracao-de-linguagem-natural-em-ruby-com-jruby-simplenlg"
+ },
+ {
+  "n": 465,
+  "data": "2017-06-28",
+  "titulo": "Checklist de Deploy do Rails 5.1 no Heroku",
+  "url": "https://akitaonrails.com/2017/06/28/checklist-de-deploy-do-rails-5-1-no-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "devops",
+   "tutoriais"
+  ],
+  "palavras": 1626,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/28/rails-5-1-heroku-deployment-checklist-for-heroku/index.md",
+  "slug": "checklist-de-deploy-do-rails-5-1-no-heroku"
+ },
+ {
+  "n": 466,
+  "data": "2017-07-07",
+  "titulo": "A Solução de Upload Nativa do Rails 5.2: ActiveStorage",
+  "url": "https://akitaonrails.com/2017/07/07/a-solucao-de-upload-nativa-do-rails-5-2-activestorage/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "backend",
+   "cloud"
+  ],
+  "palavras": 1774,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/07/07/upcoming-built-in-upload-solution-for-rails-5-2-activestorage/index.md",
+  "slug": "a-solucao-de-upload-nativa-do-rails-5-2-activestorage"
+ },
+ {
+  "n": 471,
+  "data": "2017-10-24",
+  "titulo": "Iniciante Experimentando o Rails 5.1.x",
+  "url": "https://akitaonrails.com/2017/10/24/iniciante-experimentando-o-rails-5-1-x/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "javascript",
+   "frontend"
+  ],
+  "palavras": 1230,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/10/24/beginner-trying-out-rails-5-1-x/index.md",
+  "slug": "iniciante-experimentando-o-rails-5-1-x"
+ },
+ {
+  "n": 480,
+  "data": "2018-01-09",
+  "titulo": "Minhas Notas sobre Deploy Produção do Ruby on Rails no Google Cloud Kubernetes Engine",
+  "url": "https://akitaonrails.com/2018/01/09/minhas-notas-deploy-producao-ruby-on-rails-google-cloud-kubernetes/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "cloud",
+   "containers",
+   "devops"
+  ],
+  "palavras": 4042,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/01/09/my-notes-about-a-production-grade-ruby-on-rails-deployment-on-google-cloud-kubernetes-engine/index.md",
+  "slug": "minhas-notas-deploy-producao-ruby-on-rails-google-cloud-kubernetes"
+ },
+ {
+  "n": 491,
+  "data": "2018-09-04",
+  "titulo": "[Akitando] #7 - A Controvérsia da Lerna vs ICE",
+  "url": "https://akitaonrails.com/2018/09/04/akitando-7-a-controversia-da-lerna-vs-ice/",
+  "situacao": "Datado",
+  "tags": [
+   "open-source",
+   "leis-e-regulacao",
+   "javascript",
+   "akitando"
+  ],
+  "palavras": 2805,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/04/akitando-7-a-controversia-da-lerna-vs-ice/index.md",
+  "slug": "akitando-7-a-controversia-da-lerna-vs-ice"
+ },
+ {
+  "n": 514,
+  "data": "2018-11-27",
+  "titulo": "[Akitando] #29 - O que eu devo estudar? Vou conseguir emprego?",
+  "url": "https://akitaonrails.com/2018/11/27/akitando-29-o-que-eu-devo-estudar-vou-conseguir-emprego/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "linguagens-de-programacao",
+   "akitando"
+  ],
+  "palavras": 3657,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/11/27/akitando-29-o-que-eu-devo-estudar-vou-conseguir-emprego/index.md",
+  "slug": "akitando-29-o-que-eu-devo-estudar-vou-conseguir-emprego"
+ },
+ {
+  "n": 524,
+  "data": "2019-02-13",
+  "titulo": "[Akitando] #39 - A História do Front-End para Iniciantes em Programação | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/02/13/akitando-39-a-historia-do-front-end-para-iniciantes-em-programacao-serie-comecando-aos-40/",
+  "situacao": "Datado",
+  "tags": [
+   "frontend",
+   "desenvolvimento-web",
+   "javascript",
+   "akitando"
+  ],
+  "palavras": 7791,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/02/13/akitando-39-a-historia-do-front-end-para-iniciantes-em-programacao-serie-comecando-aos-40/index.md",
+  "slug": "akitando-39-a-historia-do-front-end-para-iniciantes-em-programacao-serie-comecando-aos-40"
+ },
+ {
+  "n": 527,
+  "data": "2019-03-06",
+  "titulo": "[Akitando] #42 - Entendendo Apple, GPL e Compiladores",
+  "url": "https://akitaonrails.com/2019/03/06/akitando-42-entendendo-apple-gpl-e-compiladores/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "apple",
+   "open-source",
+   "akitando"
+  ],
+  "palavras": 7972,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/03/06/akitando-42-entendendo-apple-gpl-e-compiladores/index.md",
+  "slug": "akitando-42-entendendo-apple-gpl-e-compiladores"
+ },
+ {
+  "n": 772,
+  "data": "2026-07-09",
+  "titulo": "A Resposta sobre Bun em Rust que Andrew Kelly deveria ter feito",
+  "url": "https://akitaonrails.com/2026/07/09/resposta-sobre-bun-em-rust-que-andrew-kelly-deveria-ter-feito/",
+  "situacao": "Atual",
+  "tags": [
+   "linguagens-de-programacao",
+   "rust",
+   "zig"
+  ],
+  "palavras": 4357,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/09/resposta-sobre-bun-em-rust-que-andrew-kelly-deveria-ter-feito/index.md",
+  "slug": "resposta-sobre-bun-em-rust-que-andrew-kelly-deveria-ter-feito"
+ }
+]

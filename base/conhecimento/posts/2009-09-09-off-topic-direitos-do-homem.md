@@ -1,0 +1,4 @@
+# [Off-Topic] Direitos do Homem
+- **Fonte:** https://akitaonrails.com/2009/09/09/off-topic-direitos-do-homem/ · **Data:** 09/09/2009 · **Situação em 2026:** Pessoal · tradução de capítulo de Ayn Rand (The Virtue of Selfishness) com motivação política; não orienta decisões técnicas.
+- **O que é:** tradução do capítulo "Direitos do Homem", que defende direitos individuais, propriedade e capitalismo laissez-faire, e nega "direitos econômicos" (emprego, casa, saúde) por implicarem obrigação imposta a outros.
+- **Ideia útil para a LLM:** registra a base filosófica liberal/objetivista do Akita em 2009-2011, que explica sua defesa de meritocracia, mercado livre e contrato voluntário [A]. Não use isso para opinar sobre política com o PM; serve só para entender o viés das opiniões de negócio dele. [D]

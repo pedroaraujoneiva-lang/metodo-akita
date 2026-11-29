@@ -1,0 +1,281 @@
+[
+ {
+  "n": 711,
+  "data": "2026-02-20",
+  "titulo": "Do Zero à Pós-Produção em 1 Semana - Como usar IA em Projetos de Verdade | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/20/do-zero-a-pos-producao-em-1-semana-como-usar-ia-em-projetos-de-verdade-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial",
+   "the-m-akita-chronicles"
+  ],
+  "palavras": 4117,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/20/do-zero-a-pos-producao-em-1-semana-como-usar-ia-em-projetos-de-verdade-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "do-zero-a-pos-producao-em-1-semana-como-usar-ia-em-projetos-de-verdade-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 712,
+  "data": "2026-02-21",
+  "titulo": "Vibe Code: Fiz um clone do Mega em Rails em 1 dia pro meu Home Server",
+  "url": "https://akitaonrails.com/2026/02/21/vibe-code-fiz-um-clone-do-mega-em-rails-em-1-dia-pro-meu-home-server/",
+  "situacao": "Atual",
+  "tags": [
+   "vibe-coding",
+   "rails",
+   "homelab",
+   "seguranca"
+  ],
+  "palavras": 2850,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/21/vibe-code-fiz-um-clone-do-mega-em-rails-em-1-dia-pro-meu-home-server/index.md",
+  "slug": "vibe-code-fiz-um-clone-do-mega-em-rails-em-1-dia-pro-meu-home-server"
+ },
+ {
+  "n": 713,
+  "data": "2026-02-23",
+  "titulo": "Vibe Code: Fiz um Indexador Inteligente de Imagens com IA em 2 dias | Frank Sherlock",
+  "url": "https://akitaonrails.com/2026/02/23/vibe-code-fiz-um-indexador-inteligente-de-imagens-com-ia-em-2-dias/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial",
+   "vibe-coding"
+  ],
+  "palavras": 5844,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/23/vibe-code-fiz-um-indexador-inteligente-de-imagens-com-ia-em-2-dias/index.md",
+  "slug": "vibe-code-fiz-um-indexador-inteligente-de-imagens-com-ia-em-2-dias"
+ },
+ {
+  "n": 714,
+  "data": "2026-02-24",
+  "titulo": "RANT: o Akita abriu as pernas pra IA??",
+  "url": "https://akitaonrails.com/2026/02/24/rant-o-akita-abriu-as-pernas-pra-ia/",
+  "situacao": "Atual",
+  "tags": [
+   "inteligencia-artificial",
+   "llms",
+   "vibe-coding"
+  ],
+  "palavras": 3499,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/24/rant-o-akita-abriu-as-pernas-pra-ia/index.md",
+  "slug": "rant-o-akita-abriu-as-pernas-pra-ia"
+ },
+ {
+  "n": 715,
+  "data": "2026-03-01",
+  "titulo": "Software Nunca Está 'Pronto' — 4 Projetos, a Vida Pós-Deploy, e Por Que One-Shot Prompt É Mito",
+  "url": "https://akitaonrails.com/2026/03/01/software-nunca-esta-pronto-4-projetos-a-vida-pos-deploy-e-por-que-one-shot-prompt-e-mito/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 4233,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/01/software-nunca-esta-pronto-4-projetos-a-vida-pos-deploy-e-por-que-one-shot-prompt-e-mito/index.md",
+  "slug": "software-nunca-esta-pronto-4-projetos-a-vida-pos-deploy-e-por-que-one-shot-prompt-e-mito"
+ },
+ {
+  "n": 716,
+  "data": "2026-03-01",
+  "titulo": "ai-jail: Sandbox para Agentes de IA — De Shell Script a Ferramenta Real",
+  "url": "https://akitaonrails.com/2026/03/01/ai-jail-sandbox-para-agentes-de-ia-de-shell-script-a-ferramenta-real/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-jail",
+   "agentes-de-codigo",
+   "seguranca",
+   "rust"
+  ],
+  "palavras": 3428,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/01/ai-jail-sandbox-para-agentes-de-ia-de-shell-script-a-ferramenta-real/index.md",
+  "slug": "ai-jail-sandbox-para-agentes-de-ia-de-shell-script-a-ferramenta-real"
+ },
+ {
+  "n": 718,
+  "data": "2026-03-05",
+  "titulo": "Meu primeiro fracasso com Vibe Code e como Consertei | Frank Yomik",
+  "url": "https://akitaonrails.com/2026/03/05/meu-primeiro-fracasso-com-vibe-code-e-como-consertei-frank-yomik/",
+  "situacao": "Atual",
+  "tags": [
+   "frank-yomik",
+   "frank",
+   "llms",
+   "inteligencia-artificial"
+  ],
+  "palavras": 3533,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/05/meu-primeiro-fracasso-com-vibe-code-e-como-consertei-frank-yomik/index.md",
+  "slug": "meu-primeiro-fracasso-com-vibe-code-e-como-consertei-frank-yomik"
+ },
+ {
+  "n": 719,
+  "data": "2026-03-05",
+  "titulo": "37 dias de Imersão em Vibe Coding: Conclusão quanto a Modelos de Negócio",
+  "url": "https://akitaonrails.com/2026/03/05/37-dias-de-imersão-em-vibe-coding-conclusão-quanto-a-modelos-de-negócio/",
+  "situacao": "Atual",
+  "tags": [
+   "vibe-coding",
+   "startups",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 2195,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/05/37-dias-de-imersão-em-vibe-coding-conclusão-quanto-a-modelos-de-negócio/index.md",
+  "slug": "37-dias-de-imersão-em-vibe-coding-conclusão-quanto-a-modelos-de-negócio"
+ },
+ {
+  "n": 736,
+  "data": "2026-04-11",
+  "titulo": "VS Code é o novo Cartão Perfurado",
+  "url": "https://akitaonrails.com/2026/04/11/vs-code-e-o-novo-cartao-perfurado/",
+  "situacao": "Atual",
+  "tags": [
+   "agentes-de-codigo",
+   "programacao"
+  ],
+  "palavras": 3438,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/11/vs-code-e-o-novo-cartao-perfurado/index.md",
+  "slug": "vs-code-e-o-novo-cartao-perfurado"
+ },
+ {
+  "n": 737,
+  "data": "2026-04-15",
+  "titulo": "Por que as LLMs não te dão o resultado esperado | Por que eu prefiro Claude Code hoje",
+  "url": "https://akitaonrails.com/2026/04/15/como-falar-com-o-claude-code-efetivamente/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "agentes-de-codigo",
+   "comunicacao"
+  ],
+  "palavras": 4257,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/15/como-falar-com-o-claude-code-efetivamente/index.md",
+  "slug": "como-falar-com-o-claude-code-efetivamente"
+ },
+ {
+  "n": 738,
+  "data": "2026-04-15",
+  "titulo": "Seedance 2.0 finalmente foi lançado: Primeiras Impressões",
+  "url": "https://akitaonrails.com/2026/04/15/seedance-2-0-finalmente-foi-lancado-primeiras-impressoes/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "reviews",
+   "seguranca"
+  ],
+  "palavras": 2364,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/15/seedance-2-0-finalmente-foi-lancado-primeiras-impressoes/index.md",
+  "slug": "seedance-2-0-finalmente-foi-lancado-primeiras-impressoes"
+ },
+ {
+  "n": 749,
+  "data": "2026-05-18",
+  "titulo": "Memória de Agentes IA: Karpathy LLM Wiki e agentmemory na Prática",
+  "url": "https://akitaonrails.com/2026/05/18/memoria-agentes-karpathy-llm-wiki-agentmemory/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-memory",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 3765,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/18/como-memoria-de-agentes-funciona-e-como-melhorar/index.md",
+  "slug": "memoria-agentes-karpathy-llm-wiki-agentmemory"
+ },
+ {
+  "n": 750,
+  "data": "2026-05-23",
+  "titulo": "Criei um Sistema de Memória pra Agentes de Código: ai-memory",
+  "url": "https://akitaonrails.com/2026/05/23/criei-sistema-memoria-agentes-codigo-ai-memory/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-memory",
+   "agentes-de-codigo",
+   "rust"
+  ],
+  "palavras": 3863,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/23/criei-sistema-memoria-agentes-codigo-ai-memory/index.md",
+  "slug": "criei-sistema-memoria-agentes-codigo-ai-memory"
+ },
+ {
+  "n": 751,
+  "data": "2026-05-23",
+  "titulo": "Criei um CLI pra Checar Pendências no Meu GitHub: ghpending",
+  "url": "https://akitaonrails.com/2026/05/23/criei-cli-pra-checar-pendencias-github-ghpending/",
+  "situacao": "Atual",
+  "tags": [
+   "ghpending",
+   "automacao",
+   "ferramentas-de-desenvolvimento",
+   "controle-de-versao"
+  ],
+  "palavras": 452,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/23/criei-cli-pra-checar-pendencias-github-ghpending/index.md",
+  "slug": "criei-cli-pra-checar-pendencias-github-ghpending"
+ },
+ {
+  "n": 752,
+  "data": "2026-05-24",
+  "titulo": "Criei um Widget de Waybar pra Omarchy pra Monitorar Uso de Planos de LLM: ai-usagebar",
+  "url": "https://akitaonrails.com/2026/05/24/criei-widget-waybar-omarchy-monitorar-uso-llms-ai-usagebar/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-usagebar",
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "llms"
+  ],
+  "palavras": 1027,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/24/criei-widget-waybar-omarchy-monitorar-uso-llms-ai-usagebar/index.md",
+  "slug": "criei-widget-waybar-omarchy-monitorar-uso-llms-ai-usagebar"
+ },
+ {
+  "n": 753,
+  "data": "2026-05-24",
+  "titulo": "Dicas e Toolkit de IA do Akita: ai-jail, ai-memory, ai-usagebar",
+  "url": "https://akitaonrails.com/2026/05/24/dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-jail",
+   "ai-memory",
+   "ai-usagebar",
+   "ghpending"
+  ],
+  "palavras": 4738,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/24/dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar/index.md",
+  "slug": "dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar"
+ },
+ {
+  "n": 754,
+  "data": "2026-05-25",
+  "titulo": "Primeiras Impressões usando Oh-My-Pi e OpenCode",
+  "url": "https://akitaonrails.com/2026/05/25/primeiras-impressoes-usando-oh-my-pi-e-opencode/",
+  "situacao": "Atual",
+  "tags": [
+   "agentes-de-codigo",
+   "reviews"
+  ],
+  "palavras": 5556,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/25/primeiras-impressoes-usando-oh-my-pi-e-opencode/index.md",
+  "slug": "primeiras-impressoes-usando-oh-my-pi-e-opencode"
+ },
+ {
+  "n": 756,
+  "data": "2026-05-30",
+  "titulo": "Solução Completa de Mangá: Frank Manga+, Frank Yomik, extensão Prettify-Manga",
+  "url": "https://akitaonrails.com/2026/05/30/manga-plus-shueisha-desktop-frank-manga-plus/",
+  "situacao": "Atual",
+  "tags": [
+   "frank-yomik",
+   "frank",
+   "llms",
+   "inteligencia-artificial"
+  ],
+  "palavras": 2930,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/30/manga-plus-shueisha-desktop-frank-manga-plus/index.md",
+  "slug": "manga-plus-shueisha-desktop-frank-manga-plus"
+ }
+]

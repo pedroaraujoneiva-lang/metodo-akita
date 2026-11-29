@@ -1,0 +1,17 @@
+llm/conhecimento/posts/2008-05-07-off-topic-dando-o-sangue-pelo-rails.md
+llm/conhecimento/posts/2012-12-30-off-topic-um-desabafo-iii-refletindo-sobre-2007.md
+llm/conhecimento/posts/2016-08-19-a-comunidade-ruby-e-a-reputacao.md
+llm/conhecimento/posts/2017-02-14-off-topic-carpe-diem-e-os-mitos-da-felicidade.md
+llm/conhecimento/posts/2020-10-23-akitando-86-o-computador-de-turing-e-von-neumann-por-que-calcul.md
+llm/conhecimento/posts/2021-03-06-akitando-93-hello-world-como-voce-nunca-viu-entendendo-c.md
+llm/conhecimento/posts/2021-09-28-akitando-104-rant-empreendendo-com-software-do-jeito-errado.md
+llm/conhecimento/posts/2021-12-08-akitando-110-como-fazer-o-ingresso-com-escalar-conceitos-interm.md
+llm/conhecimento/posts/2023-04-25-akitando-141-conversando-sobre-tdah-autismo-ansiedade-e-depr.md
+llm/conhecimento/posts/2026-03-05-37-dias-de-imersao-em-vibe-coding-conclusao-quanto-a-modelos-d.md
+llm/conhecimento/posts/2026-10-14-treinei-meu-proprio-modelo-de-ia-spoiler-e-so-pra-estudo.md
+llm/conhecimento/posts/2026-10-16-estamos-no-futuro-carros-voam-e-nao-temos-mais-que-fazer-htm.md
+llm/conhecimento/posts/2026-10-22-llm-benchmark-v4-can-my-team-fit-in-a-4x-b300-h200.md
+llm/conhecimento/posts/2026-11-06-adicionando-seguranca-de-verdade-nos-seus-apps-gui-linux-vib.md
+llm/conhecimento/temas/01-fundamentos-b.md
+llm/conhecimento/temas/07-carreira-aprendizado-mercado-a.md
+llm/conhecimento/temas/09-pessoal-offtopic-eventos-a.md

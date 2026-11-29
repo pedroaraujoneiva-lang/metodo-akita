@@ -1,0 +1,475 @@
+[
+ {
+  "n": 717,
+  "data": "2026-03-04",
+  "titulo": "Eu Fiz um Sistema de Data Mining pra Minha Namorada Influencer — Dicas e Truques",
+  "url": "https://akitaonrails.com/2026/03/04/eu-fiz-um-sistema-de-data-mining-pra-minha-namorada-influencer-dicas-e-truques/",
+  "situacao": "Atual",
+  "tags": [
+   "rails",
+   "backend",
+   "llms"
+  ],
+  "palavras": 3172,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/04/eu-fiz-um-sistema-de-data-mining-pra-minha-namorada-influencer-dicas-e-truques/index.md",
+  "slug": "eu-fiz-um-sistema-de-data-mining-pra-minha-namorada-influencer-dicas-e-truques"
+ },
+ {
+  "n": 720,
+  "data": "2026-03-07",
+  "titulo": "Crystal e um wrapper inteligente pro FFmpeg feito em 3 horas | easy-ffmpeg",
+  "url": "https://akitaonrails.com/2026/03/07/crystal-e-um-wrapper-inteligente-pro-ffmpeg-feito-em-3-horas-easy-ffmpeg/",
+  "situacao": "Atual",
+  "tags": [
+   "crystal",
+   "audio-e-video",
+   "vibe-coding"
+  ],
+  "palavras": 755,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/07/crystal-e-um-wrapper-inteligente-pro-ffmpeg-feito-em-3-horas-easy-ffmpeg/index.md",
+  "slug": "crystal-e-um-wrapper-inteligente-pro-ffmpeg-feito-em-3-horas-easy-ffmpeg"
+ },
+ {
+  "n": 721,
+  "data": "2026-03-07",
+  "titulo": "Portando 10 Mil Linhas de Python pra Crystal com Claude: easy-subtitle",
+  "url": "https://akitaonrails.com/2026/03/07/portando-10-mil-linhas-de-python-pra-crystal-com-claude-easy-subtitle/",
+  "situacao": "Atual",
+  "tags": [
+   "crystal",
+   "linguagens-de-programacao",
+   "vibe-coding"
+  ],
+  "palavras": 1238,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/07/portando-10-mil-linhas-de-python-pra-crystal-com-claude-easy-subtitle/index.md",
+  "slug": "portando-10-mil-linhas-de-python-pra-crystal-com-claude-easy-subtitle"
+ },
+ {
+  "n": 722,
+  "data": "2026-03-09",
+  "titulo": "Atacando fraudes via email | Frank FBI",
+  "url": "https://akitaonrails.com/2026/03/09/atacando-fraudes-via-email-frank-fbi/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial",
+   "seguranca"
+  ],
+  "palavras": 2663,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/09/atacando-fraudes-via-email-frank-fbi/index.md",
+  "slug": "atacando-fraudes-via-email-frank-fbi"
+ },
+ {
+  "n": 723,
+  "data": "2026-03-16",
+  "titulo": "Reescrevi o OpenClaw em Rust, funcionou? | FrankClaw",
+  "url": "https://akitaonrails.com/2026/03/16/reescrevi-o-openclaw-em-rust-funcionou-frankclaw/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial",
+   "rust"
+  ],
+  "palavras": 2683,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/16/reescrevi-o-openclaw-em-rust-funcionou-frankclaw/index.md",
+  "slug": "reescrevi-o-openclaw-em-rust-funcionou-frankclaw"
+ },
+ {
+  "n": 724,
+  "data": "2026-03-27",
+  "titulo": "Ensinando a questionar notícias | Frank Investigator",
+  "url": "https://akitaonrails.com/2026/03/27/ensinando-a-questionar-noticias-frank-investigator/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial"
+  ],
+  "palavras": 4561,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/27/ensinando-a-questionar-noticias-frank-investigator/index.md",
+  "slug": "ensinando-a-questionar-noticias-frank-investigator"
+ },
+ {
+  "n": 725,
+  "data": "2026-03-31",
+  "titulo": "Migrando meu Home Server com Claude Code | openSUSE MicroOS",
+  "url": "https://akitaonrails.com/2026/03/31/migrando-meu-home-server-com-claude-code/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "containers",
+   "devops",
+   "seguranca"
+  ],
+  "palavras": 2695,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/31/migrando-meu-home-server-com-claude-code/index.md",
+  "slug": "migrando-meu-home-server-com-claude-code"
+ },
+ {
+  "n": 726,
+  "data": "2026-03-31",
+  "titulo": "Review: Minisforum MS-S1 Max | AMD AI Max+ 395 com 96GB de VRAM",
+  "url": "https://akitaonrails.com/2026/03/31/review-minisforum-ms-s1-max-amd-ai-max-395/",
+  "situacao": "Atual",
+  "tags": [
+   "hardware",
+   "modelos-locais",
+   "performance",
+   "reviews"
+  ],
+  "palavras": 2995,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/31/review-minisforum-ms-s1-max-amd-ai-max-395/index.md",
+  "slug": "review-minisforum-ms-s1-max-amd-ai-max-395"
+ },
+ {
+  "n": 727,
+  "data": "2026-03-31",
+  "titulo": "O código fonte do Claude Code vazou. O que achamos dentro.",
+  "url": "https://akitaonrails.com/2026/03/31/codigo-fonte-do-claude-code-vazou-o-que-achamos-dentro/",
+  "situacao": "Atual",
+  "tags": [
+   "agentes-de-codigo",
+   "seguranca",
+   "engenharia-de-software"
+  ],
+  "palavras": 4994,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/03/31/codigo-fonte-do-claude-code-vazou-o-que-achamos-dentro/index.md",
+  "slug": "codigo-fonte-do-claude-code-vazou-o-que-achamos-dentro"
+ },
+ {
+  "n": 728,
+  "data": "2026-04-01",
+  "titulo": "Meu Cockpit de Sim Racing - Formula FX1",
+  "url": "https://akitaonrails.com/2026/04/01/meu-cockpit-de-sim-racing-formula-fx1/",
+  "situacao": "Atual",
+  "tags": [
+   "games",
+   "hardware",
+   "off-topic"
+  ],
+  "palavras": 5438,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/01/meu-cockpit-de-sim-racing-formula-fx1/index.md",
+  "slug": "meu-cockpit-de-sim-racing-formula-fx1"
+ },
+ {
+  "n": 729,
+  "data": "2026-04-01",
+  "titulo": "Bitcoin no Home Server: Soberania e Privacidade com Coldcard, Sparrow e Fulcrum",
+  "url": "https://akitaonrails.com/2026/04/01/bitcoin-no-home-server-soberania-e-privacidade-com-coldcard-sparrow-e-fulcrum/",
+  "situacao": "Atual",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "homelab",
+   "seguranca"
+  ],
+  "palavras": 3641,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/01/bitcoin-no-home-server-soberania-e-privacidade-com-coldcard-sparrow-e-fulcrum/index.md",
+  "slug": "bitcoin-no-home-server-soberania-e-privacidade-com-coldcard-sparrow-e-fulcrum"
+ },
+ {
+  "n": 730,
+  "data": "2026-04-05",
+  "titulo": "Testando LLMs Open Source e Comerciais - Quem Consegue Bater o Claude Opus?",
+  "url": "https://akitaonrails.com/2026/04/05/testando-llms-open-source-e-comerciais-quem-consegue-bater-o-claude-opus/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "llms",
+   "modelos-locais"
+  ],
+  "palavras": 11773,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/05/testando-llms-open-source-e-comerciais-quem-consegue-bater-o-claude-opus/index.md",
+  "slug": "testando-llms-open-source-e-comerciais-quem-consegue-bater-o-claude-opus"
+ },
+ {
+  "n": 731,
+  "data": "2026-04-05",
+  "titulo": "Transformando YouTube num App de Karaoke | Frank Karaoke",
+  "url": "https://akitaonrails.com/2026/04/05/transformando-youtube-num-app-de-karaoke-frank-karaoke/",
+  "situacao": "Atual",
+  "tags": [
+   "frank",
+   "llms",
+   "inteligencia-artificial",
+   "audio-e-video"
+  ],
+  "palavras": 3485,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/05/transformando-youtube-num-app-de-karaoke-frank-karaoke/index.md",
+  "slug": "transformando-youtube-num-app-de-karaoke-frank-karaoke"
+ },
+ {
+  "n": 732,
+  "data": "2026-04-06",
+  "titulo": "RAG Está Morto? Contexto Longo, Grep e o Fim do Vector DB Obrigatório",
+  "url": "https://akitaonrails.com/2026/04/06/rag-esta-morto-contexto-longo/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "arquitetura-de-software",
+   "bancos-de-dados"
+  ],
+  "palavras": 4860,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/06/rag-esta-morto-contexto-longo/index.md",
+  "slug": "rag-esta-morto-contexto-longo"
+ },
+ {
+  "n": 733,
+  "data": "2026-04-09",
+  "titulo": "20 Anos de Blog: Traduzindo Tudo pra Inglês",
+  "url": "https://akitaonrails.com/2026/04/09/20-anos-de-blog-o-ano-em-que-a-ia-finalmente-me-deixou-traduzir-tudo/",
+  "situacao": "Atual",
+  "tags": [
+   "blog",
+   "pessoal",
+   "off-topic"
+  ],
+  "palavras": 2150,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/09/20-anos-de-blog-o-ano-em-que-a-ia-finalmente-me-deixou-traduzir-tudo/index.md",
+  "slug": "20-anos-de-blog-o-ano-em-que-a-ia-finalmente-me-deixou-traduzir-tudo"
+ },
+ {
+  "n": 734,
+  "data": "2026-04-09",
+  "titulo": "Como a ElevenLabs Não Foi Morta pelo Qwen3 TTS",
+  "url": "https://akitaonrails.com/2026/04/09/como-a-elevenlabs-nao-foi-morta-pelo-qwen3-tts/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "modelos-locais",
+   "reviews"
+  ],
+  "palavras": 7204,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/09/como-a-elevenlabs-nao-foi-morta-pelo-qwen3-tts/index.md",
+  "slug": "como-a-elevenlabs-nao-foi-morta-pelo-qwen3-tts"
+ },
+ {
+  "n": 735,
+  "data": "2026-04-11",
+  "titulo": "Distrobox de Emulação com Claude Code",
+  "url": "https://akitaonrails.com/2026/04/11/distrobox-de-emulacao-com-claude-code/",
+  "situacao": "Atual",
+  "tags": [
+   "emulacao",
+   "containers",
+   "automacao"
+  ],
+  "palavras": 4543,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/11/distrobox-de-emulacao-com-claude-code/index.md",
+  "slug": "distrobox-de-emulacao-com-claude-code"
+ },
+ {
+  "n": 739,
+  "data": "2026-04-18",
+  "titulo": "Omarchy no Thinkpad T14 Gen 6: Mini-Review e Setup Completo",
+  "url": "https://akitaonrails.com/2026/04/18/omarchy-no-thinkpad-t14-gen-6/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux",
+   "hardware",
+   "reviews"
+  ],
+  "palavras": 5472,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/18/omarchy-no-thinkpad-t14-gen-6/index.md",
+  "slug": "omarchy-no-thinkpad-t14-gen-6"
+ },
+ {
+  "n": 740,
+  "data": "2026-04-18",
+  "titulo": "LLM Benchmarks Parte 2: Vale Combinar Múltiplos Modelos no Mesmo Projeto? Claude + GLM??",
+  "url": "https://akitaonrails.com/2026/04/18/llm-benchmarks-parte-2-multiplos-modelos/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 5044,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/18/llm-benchmarks-parte-2-multiplos-modelos/index.md",
+  "slug": "llm-benchmarks-parte-2-multiplos-modelos"
+ },
+ {
+  "n": 741,
+  "data": "2026-04-19",
+  "titulo": "Meus Retrogames de Corrida Favoritos Rodando no Meu Distrobox",
+  "url": "https://akitaonrails.com/2026/04/19/retrogames-de-corrida-favoritos-no-distrobox/",
+  "situacao": "Atual",
+  "tags": [
+   "games",
+   "emulacao",
+   "linux"
+  ],
+  "palavras": 7242,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/19/retrogames-de-corrida-favoritos-no-distrobox/index.md",
+  "slug": "retrogames-de-corrida-favoritos-no-distrobox"
+ },
+ {
+  "n": 742,
+  "data": "2026-04-20",
+  "titulo": "Clean Code pra Agentes de IA",
+  "url": "https://akitaonrails.com/2026/04/20/clean-code-para-agentes-de-ia/",
+  "situacao": "Atual",
+  "tags": [
+   "engenharia-de-software",
+   "agentes-de-codigo"
+  ],
+  "palavras": 3912,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/20/clean-code-para-agentes-de-ia/index.md",
+  "slug": "clean-code-para-agentes-de-ia"
+ },
+ {
+  "n": 743,
+  "data": "2026-04-23",
+  "titulo": "Como Driveclub e shadPS4 Quase Derrotaram a IA e a Mim: Como Aprender",
+  "url": "https://akitaonrails.com/2026/04/23/driveclub-shadps4-e-ia-como-aprender/",
+  "situacao": "Atual",
+  "tags": [
+   "emulacao",
+   "games",
+   "aprendizado"
+  ],
+  "palavras": 8598,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/23/driveclub-shadps4-e-ia-como-aprender/index.md",
+  "slug": "driveclub-shadps4-e-ia-como-aprender"
+ },
+ {
+  "n": 744,
+  "data": "2026-04-24",
+  "titulo": "Benchmark de LLMs pra Coding (Maio 2026): DeepSeek v4, Kimi v2.6, Grok 4.3, GPT 5.5",
+  "url": "https://akitaonrails.com/2026/04/24/llm-benchmarks-parte-3-deepseek-kimi-mimo/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "llms",
+   "agentes-de-codigo"
+  ],
+  "palavras": 8823,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/24/llm-benchmarks-parte-3-deepseek-kimi-mimo/index.md",
+  "slug": "llm-benchmarks-parte-3-deepseek-kimi-mimo"
+ },
+ {
+  "n": 745,
+  "data": "2026-04-25",
+  "titulo": "LLM Benchmarks: Vale a Pena ($$) Misturar 2 Modelos? (Planner + Executor)",
+  "url": "https://akitaonrails.com/2026/04/25/llm-benchmarks-vale-a-pena-misturar-2-modelos/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 5754,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/04/25/llm-benchmarks-vale-a-pena-misturar-2-modelos/index.md",
+  "slug": "llm-benchmarks-vale-a-pena-misturar-2-modelos"
+ },
+ {
+  "n": 746,
+  "data": "2026-05-01",
+  "titulo": "NW-Omarchy: Trazendo Omarchy pro X11 com XLibre",
+  "url": "https://akitaonrails.com/2026/05/01/omarchy-no-xlibre/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux"
+  ],
+  "palavras": 2693,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/01/omarchy-no-xlibre/index.md",
+  "slug": "omarchy-no-xlibre"
+ },
+ {
+  "n": 747,
+  "data": "2026-05-04",
+  "titulo": "LLM Benchmarks: DeepSeek Destravado! Use DeepClaude",
+  "url": "https://akitaonrails.com/2026/05/04/llm-benchmarks-deepseek-unlocked-deepclaude/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 3100,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/04/llm-benchmarks-deepseek-unlocked-deepclaude/index.md",
+  "slug": "llm-benchmarks-deepseek-unlocked-deepclaude"
+ },
+ {
+  "n": 748,
+  "data": "2026-05-14",
+  "titulo": "Terminando Minha Maratona de IA: Sucesso ou Fracasso?",
+  "url": "https://akitaonrails.com/2026/05/14/terminando-maratona-ia-sucesso-ou-fracasso/",
+  "situacao": "Atual",
+  "tags": [
+   "vibe-coding",
+   "agentes-de-codigo",
+   "engenharia-de-software"
+  ],
+  "palavras": 2122,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/14/terminando-maratona-ia-sucesso-ou-fracasso/index.md",
+  "slug": "terminando-maratona-ia-sucesso-ou-fracasso"
+ },
+ {
+  "n": 760,
+  "data": "2026-06-08",
+  "titulo": "Brincando de TUI com LLMs - Ratatui+Bubbletea",
+  "url": "https://akitaonrails.com/2026/06/08/brincando-tui-llms-ratatui-bubbletea/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-usagebar",
+   "ferramentas-de-desenvolvimento",
+   "rust",
+   "open-source"
+  ],
+  "palavras": 2237,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/06/08/brincando-tui-llms-ratatui-bubbletea/index.md",
+  "slug": "brincando-tui-llms-ratatui-bubbletea"
+ },
+ {
+  "n": 762,
+  "data": "2026-06-11",
+  "titulo": "Burlando o bloqueio à API do GitHub no Brasil",
+  "url": "https://akitaonrails.com/2026/06/11/burlando-bloqueio-api-github-brasil/",
+  "situacao": "Atual",
+  "tags": [
+   "ghpending",
+   "redes",
+   "seguranca",
+   "linux"
+  ],
+  "palavras": 1586,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/06/11/burlando-bloqueio-api-github-brasil/index.md",
+  "slug": "burlando-bloqueio-api-github-brasil"
+ },
+ {
+  "n": 830,
+  "data": "2026-10-27",
+  "titulo": "LLM Benchmark para Contadores e Advogados (Experimental - LLMs Open Source)",
+  "url": "https://akitaonrails.com/2026/10/27/llm-benchmark-para-contadores-e-advogados-experimental/",
+  "situacao": "Atual",
+  "tags": [
+   "benchmarks-de-llm",
+   "modelos-locais",
+   "llms",
+   "open-source"
+  ],
+  "palavras": 4520,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/10/27/llm-benchmark-para-contadores-e-advogados-experimental/index.md",
+  "slug": "llm-benchmark-para-contadores-e-advogados-experimental"
+ },
+ {
+  "n": 832,
+  "data": "2026-10-29",
+  "titulo": "Brincando de PC Ports com Colin McRae 1",
+  "url": "https://akitaonrails.com/2026/10/29/brincando-de-pc-ports-com-colin-mcrae-1/",
+  "situacao": "Atual",
+  "tags": [
+   "games",
+   "retrocomputacao",
+   "linux",
+   "engenharia-de-software"
+  ],
+  "palavras": 3414,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/10/29/brincando-de-pc-ports-com-colin-mcrae-1/index.md",
+  "slug": "brincando-de-pc-ports-com-colin-mcrae-1"
+ }
+]

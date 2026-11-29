@@ -1,0 +1,4 @@
+# [Off-Topic] Breaking Bad foi uma startup de muito sucesso
+- **Fonte:** https://akitaonrails.com/2014/03/28/off-topic-breaking-bad-foi-uma-startup-de-muito-sucesso/ · **Data:** 28/03/2014 · **Situação em 2026:** Pessoal · crônica de cultura pop usando a série como metáfora de empreendedorismo.
+- **O que é:** lê Breaking Bad como startup: Walt não abre mão da qualidade, escala por canal de distribuição (Gus como "investidor anjo"), Jesse é o empreendedor amador; empreender é fazer por si mesmo e assumir o resultado.
+- **Ideia útil para a LLM:** qualidade do produto não se negocia nem com pouco recurso; crescer exige canal de distribuição, não só venda orgânica; investimento traz pressão; "boas intenções não importam, resultados importam" [A]. A metáfora glorifica crime e violência; use só as lições de negócio. [D]

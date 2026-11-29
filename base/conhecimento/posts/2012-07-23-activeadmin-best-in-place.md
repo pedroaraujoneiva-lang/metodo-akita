@@ -1,0 +1,4 @@
+# ActiveAdmin + Best in Place
+- **Fonte:** https://akitaonrails.com/2012/07/23/activeadmin-best-in-place/ · **Data:** 23/07/2012 · **Situação em 2026:** Datado · as gems (best_in_place, jquery.purr) e o jQuery ficaram para trás; a ideia de edição "no lugar" para tarefas repetitivas continua útil (hoje com Turbo Frames/Hotwire).
+- **O que é:** Como editar as tags de 860+ posts direto na listagem do ActiveAdmin usando a gem BestInPlace com o atributo virtual `tag_list` do ActsAsTaggableOn, evitando o ciclo abrir → editar → salvar → voltar.
+- **Ideia útil para a LLM:** Quando um usuário administrativo repete uma edição em massa, ofereça edição inline na própria listagem; corta passos por uma ordem de grandeza. [A] Rotas com namespace podem ser passadas como array (`[:admin, post]` vira `admin_post_path(post)`). [A]

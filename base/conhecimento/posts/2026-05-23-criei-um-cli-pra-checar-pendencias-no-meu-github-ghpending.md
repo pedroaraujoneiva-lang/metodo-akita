@@ -1,0 +1,4 @@
+# Criei um CLI pra Checar Pendências no Meu GitHub: ghpending
+- **Fonte:** https://akitaonrails.com/2026/05/23/criei-cli-pra-checar-pendencias-github-ghpending/ · **Data:** 23/05/2026 · **Situação em 2026:** Atual · ferramenta pequena e recente; conferir README.
+- **O que é:** CLI em Rust (~200 linhas, MIT) que lista issues e PRs abertos de vários repositórios do GitHub num digest, buscando em paralelo. Instala por `brew tap akitaonrails/tap && brew install ghpending`, `cargo install ghpending` ou mise; comandos `ghpending add | (sem args) | list | rm`; com `GITHUB_TOKEN=$(gh auth token) ghpending` o limite sobe de 60 para 5.000 requisições/hora.
+- **Ideia útil para a LLM:** quando uma tarefa repetitiva gera atrito (aqui, checar 30 repositórios), uma ferramenta pequena feita sob medida em poucas horas com agente pode valer mais que aprender uma ferramenta de terceiros com fricção [A]; ao chamar a API do GitHub, sempre use token para evitar o limite anônimo [A].

@@ -1,0 +1,1740 @@
+[
+ {
+  "n": 2,
+  "data": "2006-04-11",
+  "titulo": "Rails Manifesto",
+  "url": "https://akitaonrails.com/2006/04/11/rails-manifesto/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "desenvolvimento-web",
+   "engenharia-de-software"
+  ],
+  "palavras": 609,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/04/11/rails-manifesto/index.md",
+  "slug": "rails-manifesto"
+ },
+ {
+  "n": 3,
+  "data": "2006-09-27",
+  "titulo": "Evolução pela Concorrência",
+  "url": "https://akitaonrails.com/2006/09/27/evolução-pela-concorrência/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "engenharia-de-software",
+   "economia",
+   "off-topic"
+  ],
+  "palavras": 1724,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/09/27/evolução-pela-concorrência/index.md",
+  "slug": "evolução-pela-concorrência"
+ },
+ {
+  "n": 9,
+  "data": "2006-10-26",
+  "titulo": "Livro Free: Getting Real, da 37signals",
+  "url": "https://akitaonrails.com/2006/10/26/livro-free-getting-real-da-37signals/",
+  "situacao": "Datado",
+  "tags": [
+   "negocios",
+   "engenharia-de-software",
+   "desenvolvimento-web"
+  ],
+  "palavras": 311,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/10/26/livro-free-getting-real-da-37signals/index.md",
+  "slug": "livro-free-getting-real-da-37signals"
+ },
+ {
+  "n": 10,
+  "data": "2006-10-30",
+  "titulo": "Design Patterns representam defeitos nas Linguagens",
+  "url": "https://akitaonrails.com/2006/10/30/design-patterns-representam-defeitos-nas-linguagens/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "arquitetura-de-software"
+  ],
+  "palavras": 2484,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/10/30/design-patterns-representam-defeitos-nas-linguagens/index.md",
+  "slug": "design-patterns-representam-defeitos-nas-linguagens"
+ },
+ {
+  "n": 11,
+  "data": "2006-11-01",
+  "titulo": "MVC vs Model 2",
+  "url": "https://akitaonrails.com/2006/11/01/mvc-vs-model-2/",
+  "situacao": "Datado",
+  "tags": [
+   "arquitetura-de-software",
+   "desenvolvimento-web",
+   "rails"
+  ],
+  "palavras": 1511,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/11/01/mvc-vs-model-2/index.md",
+  "slug": "mvc-vs-model-2"
+ },
+ {
+  "n": 13,
+  "data": "2006-11-16",
+  "titulo": "Minha Coluna na RubyOnBr: Desenvolvimento Sustentável com Rails",
+  "url": "https://akitaonrails.com/2006/11/16/minha-coluna-na-rubyonbr-desenvolvimento-sustentável-com-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "engenharia-de-software",
+   "gestao"
+  ],
+  "palavras": 178,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/11/16/minha-coluna-na-rubyonbr-desenvolvimento-sustentável-com-rails/index.md",
+  "slug": "minha-coluna-na-rubyonbr-desenvolvimento-sustentável-com-rails"
+ },
+ {
+  "n": 15,
+  "data": "2006-12-05",
+  "titulo": "David Hansson e Opinionated Software",
+  "url": "https://akitaonrails.com/2006/12/05/david-hansson-e-opinionated-software/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "arquitetura-de-software",
+   "bancos-de-dados"
+  ],
+  "palavras": 830,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/12/05/david-hansson-e-opinionated-software/index.md",
+  "slug": "david-hansson-e-opinionated-software"
+ },
+ {
+  "n": 16,
+  "data": "2006-12-06",
+  "titulo": "Minha Coluna na RubyOnBr: Rails, Sucesso pela Arrogância?",
+  "url": "https://akitaonrails.com/2006/12/06/minha-coluna-na-rubyonbr-rails-sucesso-pela-arrogância/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "arquitetura-de-software",
+   "desenvolvimento-web"
+  ],
+  "palavras": 121,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2006/12/06/minha-coluna-na-rubyonbr-rails-sucesso-pela-arrogância/index.md",
+  "slug": "minha-coluna-na-rubyonbr-rails-sucesso-pela-arrogância"
+ },
+ {
+  "n": 37,
+  "data": "2007-07-30",
+  "titulo": "GoF Design Patterns - Sobreviveu ao teste do tempo?",
+  "url": "https://akitaonrails.com/2007/07/30/gof-design-patterns-sobreviveu-ao-teste-do-tempo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "arquitetura-de-software",
+   "engenharia-de-software"
+  ],
+  "palavras": 885,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/07/30/gof-design-patterns-sobreviveu-ao-teste-do-tempo/index.md",
+  "slug": "gof-design-patterns-sobreviveu-ao-teste-do-tempo"
+ },
+ {
+  "n": 40,
+  "data": "2007-08-19",
+  "titulo": "A Falácia do Custo Perdido",
+  "url": "https://akitaonrails.com/2007/08/19/a-falcia-do-custo-perdido/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "arquitetura-de-software",
+   "off-topic"
+  ],
+  "palavras": 417,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/19/a-falcia-do-custo-perdido/index.md",
+  "slug": "a-falcia-do-custo-perdido"
+ },
+ {
+  "n": 44,
+  "data": "2007-09-01",
+  "titulo": "Tradução: Contar é Perda de Tempo",
+  "url": "https://akitaonrails.com/2007/09/01/traduo-contar-perda-de-tempo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 784,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/09/01/traduo-contar-perda-de-tempo/index.md",
+  "slug": "traduo-contar-perda-de-tempo"
+ },
+ {
+  "n": 45,
+  "data": "2007-09-04",
+  "titulo": "100% pure Object-Oriented: The Fallacy",
+  "url": "https://akitaonrails.com/2007/09/04/100-pure-object-oriented-the-fallacy/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "engenharia-de-software"
+  ],
+  "palavras": 991,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/09/04/100-pure-object-oriented-the-fallacy/index.md",
+  "slug": "100-pure-object-oriented-the-fallacy"
+ },
+ {
+  "n": 46,
+  "data": "2007-09-22",
+  "titulo": "GIT: Muito Promissor",
+  "url": "https://akitaonrails.com/2007/09/22/git-muito-promissor/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 1823,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/09/22/git-muito-promissor/index.md",
+  "slug": "git-muito-promissor"
+ },
+ {
+  "n": 47,
+  "data": "2007-09-22",
+  "titulo": "Jogar Pedra em Gato Morto: por que Subversion não presta",
+  "url": "https://akitaonrails.com/2007/09/22/jogar-pedra-em-gato-morto-por-que-subversion-no-presta/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "controle-de-versao",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 1474,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/09/22/jogar-pedra-em-gato-morto-por-que-subversion-no-presta/index.md",
+  "slug": "jogar-pedra-em-gato-morto-por-que-subversion-no-presta"
+ },
+ {
+  "n": 51,
+  "data": "2007-12-02",
+  "titulo": "class Ruby; include Smalltalk; end",
+  "url": "https://akitaonrails.com/2007/12/02/class-ruby-include-smalltalk-end/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "linguagens-de-programacao",
+   "performance"
+  ],
+  "palavras": 767,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/12/02/class-ruby-include-smalltalk-end/index.md",
+  "slug": "class-ruby-include-smalltalk-end"
+ },
+ {
+  "n": 54,
+  "data": "2007-12-21",
+  "titulo": "Cuidado com suas Closures",
+  "url": "https://akitaonrails.com/2007/12/21/cuidado-com-suas-closures/",
+  "situacao": "Datado",
+  "tags": [
+   "linguagens-de-programacao",
+   "ruby",
+   "engenharia-de-software"
+  ],
+  "palavras": 765,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/12/21/cuidado-com-suas-closures/index.md",
+  "slug": "cuidado-com-suas-closures"
+ },
+ {
+  "n": 55,
+  "data": "2007-12-22",
+  "titulo": "Conversando com Avi Bryant - Parte 2",
+  "url": "https://akitaonrails.com/2007/12/22/conversando-com-avi-bryant-parte-2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "entrevistas",
+   "linguagens-de-programacao",
+   "arquitetura-de-software"
+  ],
+  "palavras": 2812,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/12/22/conversando-com-avi-bryant-parte-2/index.md",
+  "slug": "conversando-com-avi-bryant-parte-2"
+ },
+ {
+  "n": 62,
+  "data": "2008-02-10",
+  "titulo": "Tradução: Não sei o que quero, mas sei como conseguir",
+  "url": "https://akitaonrails.com/2008/02/10/tradu-o-n-o-sei-o-que-quero-mas-sei-como-conseguir/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2411,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/10/tradu-o-n-o-sei-o-que-quero-mas-sei-como-conseguir/index.md",
+  "slug": "tradu-o-n-o-sei-o-que-quero-mas-sei-como-conseguir"
+ },
+ {
+  "n": 69,
+  "data": "2008-03-12",
+  "titulo": "Rails serve para grandes aplicações?",
+  "url": "https://akitaonrails.com/2008/03/12/rails-serve-para-grandes-aplica-es/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "arquitetura-de-software",
+   "negocios"
+  ],
+  "palavras": 3919,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/03/12/rails-serve-para-grandes-aplica-es/index.md",
+  "slug": "rails-serve-para-grandes-aplica-es"
+ },
+ {
+  "n": 70,
+  "data": "2008-04-02",
+  "titulo": "Micro Tutorial de Git",
+  "url": "https://akitaonrails.com/2008/04/02/micro-tutorial-de-git/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "controle-de-versao"
+  ],
+  "palavras": 3458,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/02/micro-tutorial-de-git/index.md",
+  "slug": "micro-tutorial-de-git"
+ },
+ {
+  "n": 71,
+  "data": "2008-04-02",
+  "titulo": "Finalmente! Rails mudando de SVN para Git!!",
+  "url": "https://akitaonrails.com/2008/04/02/finalmente-rails-mudando-de-svn-para-git/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "controle-de-versao",
+   "open-source"
+  ],
+  "palavras": 125,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/02/finalmente-rails-mudando-de-svn-para-git/index.md",
+  "slug": "finalmente-rails-mudando-de-svn-para-git"
+ },
+ {
+  "n": 73,
+  "data": "2008-04-10",
+  "titulo": "GitHub Oficialmente Lançado!!",
+  "url": "https://akitaonrails.com/2008/04/10/github-oficialmente-lan-ado/",
+  "situacao": "Histórico",
+  "tags": [
+   "open-source",
+   "controle-de-versao"
+  ],
+  "palavras": 58,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/10/github-oficialmente-lan-ado/index.md",
+  "slug": "github-oficialmente-lan-ado"
+ },
+ {
+  "n": 74,
+  "data": "2008-04-11",
+  "titulo": "MOD_RAILS LANÇADO!!",
+  "url": "https://akitaonrails.com/2008/04/11/mod_rails-lan-ado/",
+  "situacao": "Histórico",
+  "tags": [
+   "rails",
+   "devops",
+   "performance"
+  ],
+  "palavras": 219,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/11/mod_rails-lan-ado/index.md",
+  "slug": "mod_rails-lan-ado"
+ },
+ {
+  "n": 76,
+  "data": "2008-04-13",
+  "titulo": "Off-Topic: Google App Engine e Cloud Computing",
+  "url": "https://akitaonrails.com/2008/04/13/off-topic-google-app-engine-e-cloud-computing/",
+  "situacao": "Datado",
+  "tags": [
+   "cloud",
+   "arquitetura-de-software",
+   "off-topic"
+  ],
+  "palavras": 3090,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/13/off-topic-google-app-engine-e-cloud-computing/index.md",
+  "slug": "off-topic-google-app-engine-e-cloud-computing"
+ },
+ {
+  "n": 78,
+  "data": "2008-04-21",
+  "titulo": "Conversando com Chris Wanstrath (Err the Blog/Github)",
+  "url": "https://akitaonrails.com/2008/04/21/conversando-com-chris-wanstrath-err-the-blog-github/",
+  "situacao": "Atemporal",
+  "tags": [
+   "entrevistas",
+   "open-source",
+   "arquitetura-de-software"
+  ],
+  "palavras": 4962,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/04/21/chatting-with-chris-wanstrath-err-the-blog-github/index.md",
+  "slug": "conversando-com-chris-wanstrath-err-the-blog-github"
+ },
+ {
+  "n": 92,
+  "data": "2008-06-14",
+  "titulo": "Machucando Código por Diversão e Lucro",
+  "url": "https://akitaonrails.com/2008/06/14/machucando-c-digo-por-divers-o-e-lucro/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "engenharia-de-software",
+   "programacao"
+  ],
+  "palavras": 310,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/14/machucando-c-digo-por-divers-o-e-lucro/index.md",
+  "slug": "machucando-c-digo-por-divers-o-e-lucro"
+ },
+ {
+  "n": 98,
+  "data": "2008-07-15",
+  "titulo": "Off Topic: Por que programadores devem jogar Go",
+  "url": "https://akitaonrails.com/2008/07/15/off-topic-por-que-programadores-devem-jogar-go/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "programacao",
+   "games",
+   "off-topic"
+  ],
+  "palavras": 1693,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/15/off-topic-por-que-programadores-devem-jogar-go/index.md",
+  "slug": "off-topic-por-que-programadores-devem-jogar-go"
+ },
+ {
+  "n": 99,
+  "data": "2008-07-21",
+  "titulo": "Tradução: Regras de Otimização",
+  "url": "https://akitaonrails.com/2008/07/21/tradu-o-regras-de-otimiza-o/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "engenharia-de-software",
+   "programacao"
+  ],
+  "palavras": 1061,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/21/tradu-o-regras-de-otimiza-o/index.md",
+  "slug": "tradu-o-regras-de-otimiza-o"
+ },
+ {
+  "n": 100,
+  "data": "2008-07-31",
+  "titulo": "Tradução: Por que você não deve codificar em Português",
+  "url": "https://akitaonrails.com/2008/07/31/tradu-o-por-que-voc-n-o-deve-codificar-em-portugu-s/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "comunicacao"
+  ],
+  "palavras": 992,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/31/tradu-o-por-que-voc-n-o-deve-codificar-em-portugu-s/index.md",
+  "slug": "tradu-o-por-que-voc-n-o-deve-codificar-em-portugu-s"
+ },
+ {
+  "n": 113,
+  "data": "2008-09-27",
+  "titulo": "Conversando com Joshua Peek",
+  "url": "https://akitaonrails.com/2008/09/27/conversando-com-joshua-peek/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "rails",
+   "performance"
+  ],
+  "palavras": 2690,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/09/27/conversando-com-joshua-peek/index.md",
+  "slug": "conversando-com-joshua-peek"
+ },
+ {
+  "n": 116,
+  "data": "2008-10-07",
+  "titulo": "Off-Topic: O Manifesto Ágil, ou Como se Tornar o Google",
+  "url": "https://akitaonrails.com/2008/10/07/off-topic-o-manifesto-gil-ou-como-se-tornar-o-google/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 5448,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/07/off-topic-o-manifesto-gil-ou-como-se-tornar-o-google/index.md",
+  "slug": "off-topic-o-manifesto-gil-ou-como-se-tornar-o-google"
+ },
+ {
+  "n": 122,
+  "data": "2008-11-10",
+  "titulo": "Micro-Tutorial de Ruby - Parte III",
+  "url": "https://akitaonrails.com/2008/11/10/micro-tutorial-de-ruby-parte-iii/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "ruby",
+   "seguranca"
+  ],
+  "palavras": 2337,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/10/micro-tutorial-de-ruby-parte-iii/index.md",
+  "slug": "micro-tutorial-de-ruby-parte-iii"
+ },
+ {
+  "n": 134,
+  "data": "2008-12-16",
+  "titulo": "Off-Topic: Método Científico vs Cargo Cult",
+  "url": "https://akitaonrails.com/2008/12/16/off-topic-m-todo-cient-fico-vs-cargo-cult/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2897,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/12/16/off-topic-m-todo-cient-fico-vs-cargo-cult/index.md",
+  "slug": "off-topic-m-todo-cient-fico-vs-cargo-cult"
+ },
+ {
+  "n": 135,
+  "data": "2008-12-18",
+  "titulo": "Tradução: Dívida Técnica",
+  "url": "https://akitaonrails.com/2008/12/18/tradu-o-d-vida-t-cnica/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 2705,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/12/18/tradu-o-d-vida-t-cnica/index.md",
+  "slug": "tradu-o-d-vida-t-cnica"
+ },
+ {
+  "n": 136,
+  "data": "2009-02-03",
+  "titulo": "Tradução: Scrum Flácido",
+  "url": "https://akitaonrails.com/2009/02/03/tradu-o-scrum-fl-cido/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "testes",
+   "off-topic"
+  ],
+  "palavras": 1988,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/02/03/tradu-o-scrum-fl-cido/index.md",
+  "slug": "tradu-o-scrum-fl-cido"
+ },
+ {
+  "n": 137,
+  "data": "2009-03-30",
+  "titulo": "[Off-Topic] Net Negative Producing Programmer",
+  "url": "https://akitaonrails.com/2009/03/30/off-topic-net-negative-producing-programmer/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "carreira",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 2113,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/03/30/off-topic-net-negative-producing-programmer/index.md",
+  "slug": "off-topic-net-negative-producing-programmer"
+ },
+ {
+  "n": 148,
+  "data": "2009-05-31",
+  "titulo": "[Off-Topic] As 5 disfunções de equipes em código",
+  "url": "https://akitaonrails.com/2009/05/31/off-topic-as-5-disfun--es-de-equipes-em-c-digo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "testes",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 1730,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/31/off-topic-as-5-disfun--es-de-equipes-em-c-digo/index.md",
+  "slug": "off-topic-as-5-disfun--es-de-equipes-em-c-digo"
+ },
+ {
+  "n": 149,
+  "data": "2009-06-05",
+  "titulo": "[Tradução] Conselhos para Gerentes de Desenvolvimento de Software",
+  "url": "https://akitaonrails.com/2009/06/05/tradu--o-conselhos-para-gerentes-de-desenvolvimento-de-software/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "comunicacao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 6523,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/06/05/tradu--o-conselhos-para-gerentes-de-desenvolvimento-de-software/index.md",
+  "slug": "tradu--o-conselhos-para-gerentes-de-desenvolvimento-de-software"
+ },
+ {
+  "n": 151,
+  "data": "2009-07-05",
+  "titulo": "[Off-Topic] Autoridade vs Responsabilidade",
+  "url": "https://akitaonrails.com/2009/07/05/off-topic-autoridade-vs-responsabilidade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 559,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/05/off-topic-autoridade-vs-responsabilidade/index.md",
+  "slug": "off-topic-autoridade-vs-responsabilidade"
+ },
+ {
+  "n": 152,
+  "data": "2009-07-05",
+  "titulo": "[Off-Topic] Contrato de Escopo Negociável",
+  "url": "https://akitaonrails.com/2009/07/05/off-topic-contrato-de-escopo-negoci-vel/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "agile",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 940,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/05/off-topic-contrato-de-escopo-negoci-vel/index.md",
+  "slug": "off-topic-contrato-de-escopo-negoci-vel"
+ },
+ {
+  "n": 153,
+  "data": "2009-07-05",
+  "titulo": "Dicas de Git",
+  "url": "https://akitaonrails.com/2009/07/05/dicas-de-git/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "tutoriais",
+   "aprendizado"
+  ],
+  "palavras": 1716,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/05/dicas-de-git/index.md",
+  "slug": "dicas-de-git"
+ },
+ {
+  "n": 154,
+  "data": "2009-07-07",
+  "titulo": "Screencast: Agilidade, Qualidade e Futuro",
+  "url": "https://akitaonrails.com/2009/07/07/screencast-agilidade-qualidade-e-futuro/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "aprendizado"
+  ],
+  "palavras": 216,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/07/screencast-agilidade-qualidade-e-futuro/index.md",
+  "slug": "screencast-agilidade-qualidade-e-futuro"
+ },
+ {
+  "n": 155,
+  "data": "2009-07-08",
+  "titulo": "[Off-Topic] Agilidade, Caos, Auto-Organização",
+  "url": "https://akitaonrails.com/2009/07/08/off-topic-agilidade-caos-auto-organizacao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "ciencia",
+   "off-topic"
+  ],
+  "palavras": 2956,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/08/off-topic-agilidade-caos-auto-organizacao/index.md",
+  "slug": "off-topic-agilidade-caos-auto-organizacao"
+ },
+ {
+  "n": 156,
+  "data": "2009-07-11",
+  "titulo": "[Off-Topic] Livros de Referência 2008-2009",
+  "url": "https://akitaonrails.com/2009/07/11/off-topic-livros-de-refer-ncia-2008-2009/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "gestao",
+   "agile",
+   "off-topic"
+  ],
+  "palavras": 1650,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/11/off-topic-livros-de-refer-ncia-2008-2009/index.md",
+  "slug": "off-topic-livros-de-refer-ncia-2008-2009"
+ },
+ {
+  "n": 157,
+  "data": "2009-07-18",
+  "titulo": "[Off-Topic] Intervir ou não Intervir? O \"Catch-22\" dos Co-Pilotos",
+  "url": "https://akitaonrails.com/2009/07/18/off-topic-intervir-ou-n-o-intervir-o-catch-22-dos-co-pilotos/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "engenharia-de-software",
+   "comunicacao",
+   "off-topic"
+  ],
+  "palavras": 1643,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/18/off-topic-intervir-ou-n-o-intervir-o-catch-22-dos-co-pilotos/index.md",
+  "slug": "off-topic-intervir-ou-n-o-intervir-o-catch-22-dos-co-pilotos"
+ },
+ {
+  "n": 159,
+  "data": "2009-07-23",
+  "titulo": "[Tradução] O que faz um bom programador?",
+  "url": "https://akitaonrails.com/2009/07/23/tradu--o-o-que-faz-um-bom-programador/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "carreira",
+   "aprendizado",
+   "off-topic"
+  ],
+  "palavras": 2117,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/23/tradu--o-o-que-faz-um-bom-programador/index.md",
+  "slug": "tradu--o-o-que-faz-um-bom-programador"
+ },
+ {
+  "n": 172,
+  "data": "2009-09-26",
+  "titulo": "[Off-Topic] Procurar Raciocinar Faz Bem",
+  "url": "https://akitaonrails.com/2009/09/26/off-topic-procurar-raciocionar-faz-bem/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "agile",
+   "off-topic"
+  ],
+  "palavras": 2574,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/26/off-topic-procurar-raciocionar-faz-bem/index.md",
+  "slug": "off-topic-procurar-raciocionar-faz-bem"
+ },
+ {
+  "n": 181,
+  "data": "2009-11-08",
+  "titulo": "[Off-Topic] Obediência à Autoridade",
+  "url": "https://akitaonrails.com/2009/11/08/off-topic-obediencia-a-autoridade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "gestao",
+   "agile",
+   "off-topic"
+  ],
+  "palavras": 1680,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/08/off-topic-obediencia-a-autoridade/index.md",
+  "slug": "off-topic-obediencia-a-autoridade"
+ },
+ {
+  "n": 186,
+  "data": "2009-11-18",
+  "titulo": "[Off-Topic] Restaurantes e Tecnologia",
+  "url": "https://akitaonrails.com/2009/11/18/off-topic-restaurantes-e-tecnologia/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "engenharia-de-software",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 906,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/18/off-topic-restaurantes-e-tecnologia/index.md",
+  "slug": "off-topic-restaurantes-e-tecnologia"
+ },
+ {
+  "n": 190,
+  "data": "2009-12-10",
+  "titulo": "[Off-Topic] Você não entende nada de Scrum",
+  "url": "https://akitaonrails.com/2009/12/10/off-topic-voce-nao-entende-nada-de-scrum/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 2411,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/12/10/off-topic-voce-nao-entende-nada-de-scrum/index.md",
+  "slug": "off-topic-voce-nao-entende-nada-de-scrum"
+ },
+ {
+  "n": 191,
+  "data": "2009-12-16",
+  "titulo": "[Off Topic] Cuidado com o Kanban-butt",
+  "url": "https://akitaonrails.com/2009/12/16/off-topic-cuidado-com-o-kanban-butt/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 757,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/12/16/off-topic-cuidado-com-o-kanban-butt/index.md",
+  "slug": "off-topic-cuidado-com-o-kanban-butt"
+ },
+ {
+  "n": 192,
+  "data": "2010-01-02",
+  "titulo": "[Off Topic] Dunbar e Cross Functional Teams",
+  "url": "https://akitaonrails.com/2010/01/02/off-topic-dunbar-e-cross-functional-teams/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 829,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/01/02/off-topic-dunbar-e-cross-functional-teams/index.md",
+  "slug": "off-topic-dunbar-e-cross-functional-teams"
+ },
+ {
+  "n": 193,
+  "data": "2010-01-06",
+  "titulo": "Off-Topic: Literatura para Gerentes Ágeis",
+  "url": "https://akitaonrails.com/2010/01/06/off-topic-literatura-para-gerentes-ageis/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "aprendizado",
+   "off-topic"
+  ],
+  "palavras": 1389,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/01/06/off-topic-literatura-para-gerentes-ageis/index.md",
+  "slug": "off-topic-literatura-para-gerentes-ageis"
+ },
+ {
+  "n": 195,
+  "data": "2010-01-30",
+  "titulo": "[Off-Topic] Lendo os Princípios Ágeis",
+  "url": "https://akitaonrails.com/2010/01/30/off-topic-lendo-os-principios-ageis/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2352,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/01/30/off-topic-lendo-os-principios-ageis/index.md",
+  "slug": "off-topic-lendo-os-principios-ageis"
+ },
+ {
+  "n": 199,
+  "data": "2010-04-12",
+  "titulo": "[Off-Topic] O Programador Humilde, por Edsger W. Dijkstra",
+  "url": "https://akitaonrails.com/2010/04/12/off-topic-o-programador-humilde-por-edsger-w-dijkstra/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "linguagens-de-programacao",
+   "off-topic"
+  ],
+  "palavras": 2753,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/04/12/off-topic-o-programador-humilde-por-edsger-w-dijkstra/index.md",
+  "slug": "off-topic-o-programador-humilde-por-edsger-w-dijkstra"
+ },
+ {
+  "n": 200,
+  "data": "2010-05-25",
+  "titulo": "Você já está usando ETAGs, certo?",
+  "url": "https://akitaonrails.com/2010/05/25/voce-ja-esta-usando-etags-certo/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "performance",
+   "desenvolvimento-web"
+  ],
+  "palavras": 1037,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/05/25/voce-ja-esta-usando-etags-certo/index.md",
+  "slug": "voce-ja-esta-usando-etags-certo"
+ },
+ {
+  "n": 206,
+  "data": "2010-06-27",
+  "titulo": "[Off-Topic] Jeff Patton e Megan Fox no mesmo post?",
+  "url": "https://akitaonrails.com/2010/06/27/off-topic-jeff-patton-e-megan-fox-no-mesmo-post/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 234,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/27/off-topic-jeff-patton-e-megan-fox-no-mesmo-post/index.md",
+  "slug": "off-topic-jeff-patton-e-megan-fox-no-mesmo-post"
+ },
+ {
+  "n": 207,
+  "data": "2010-07-01",
+  "titulo": "[Screencast] Entenda Software da Maneira Correta",
+  "url": "https://akitaonrails.com/2010/07/01/screencast-entenda-software-da-maneira-correta/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "agile"
+  ],
+  "palavras": 271,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/07/01/screencast-entenda-software-da-maneira-correta/index.md",
+  "slug": "screencast-entenda-software-da-maneira-correta"
+ },
+ {
+  "n": 210,
+  "data": "2010-07-06",
+  "titulo": "Usando ETAG e Memcached",
+  "url": "https://akitaonrails.com/2010/07/06/usando-etag-e-memcached/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "performance",
+   "backend"
+  ],
+  "palavras": 1241,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/07/06/usando-etag-e-memcached/index.md",
+  "slug": "usando-etag-e-memcached"
+ },
+ {
+  "n": 212,
+  "data": "2010-08-17",
+  "titulo": "[Screencast] Começando com Git",
+  "url": "https://akitaonrails.com/2010/08/17/screencast-comecando-com-git/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "ferramentas-de-desenvolvimento",
+   "tutoriais"
+  ],
+  "palavras": 745,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/08/17/screencast-comecando-com-git/index.md",
+  "slug": "screencast-comecando-com-git"
+ },
+ {
+  "n": 216,
+  "data": "2010-11-25",
+  "titulo": "[Objective-C] Entendendo NSAutoreleasePool",
+  "url": "https://akitaonrails.com/2010/11/25/objective-c-entendendo-nsautoreleasepool/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "performance",
+   "apple",
+   "programacao"
+  ],
+  "palavras": 783,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/11/25/objective-c-entendendo-nsautoreleasepool/index.md",
+  "slug": "objective-c-entendendo-nsautoreleasepool"
+ },
+ {
+  "n": 217,
+  "data": "2010-11-28",
+  "titulo": "[Objective-C] Brincando com Categorias e Blocos",
+  "url": "https://akitaonrails.com/2010/11/28/objective-c-brincando-com-categorias-e-blocos/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "apple",
+   "programacao",
+   "tutoriais"
+  ],
+  "palavras": 1287,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/11/28/objective-c-brincando-com-categorias-e-blocos/index.md",
+  "slug": "objective-c-brincando-com-categorias-e-blocos"
+ },
+ {
+  "n": 218,
+  "data": "2010-12-06",
+  "titulo": "[Objective-C] Method Missing!",
+  "url": "https://akitaonrails.com/2010/12/06/objective-c-method-missing/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "apple",
+   "programacao",
+   "tutoriais"
+  ],
+  "palavras": 1366,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/12/06/objective-c-method-missing/index.md",
+  "slug": "objective-c-method-missing"
+ },
+ {
+  "n": 223,
+  "data": "2011-03-26",
+  "titulo": "[Off-Topic] iOS Development and Open Source Libraries",
+  "url": "https://akitaonrails.com/2011/03/26/off-topic-ios-development-and-open-source-libraries/",
+  "situacao": "Datado",
+  "tags": [
+   "mobile",
+   "apple",
+   "programacao",
+   "off-topic"
+  ],
+  "palavras": 1275,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/03/26/off-topic-ios-development-and-open-source-libraries/index.md",
+  "slug": "off-topic-ios-development-and-open-source-libraries"
+ },
+ {
+  "n": 224,
+  "data": "2011-04-16",
+  "titulo": "Twitter muda de Ruby para Java. Ruby é 3x mais lento que Java.",
+  "url": "https://akitaonrails.com/2011/04/16/twitter-muda-de-ruby-para-java-ruby-e-3x-mais-lento-que-java/",
+  "situacao": "Datado",
+  "tags": [
+   "arquitetura-de-software",
+   "rails",
+   "java"
+  ],
+  "palavras": 2005,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/16/twitter-muda-de-ruby-para-java-ruby-e-3x-mais-lento-que-java/index.md",
+  "slug": "twitter-muda-de-ruby-para-java-ruby-e-3x-mais-lento-que-java"
+ },
+ {
+  "n": 225,
+  "data": "2011-04-16",
+  "titulo": "A Controvérsia CoffeeScript",
+  "url": "https://akitaonrails.com/2011/04/16/a-controversia-coffeescript/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "javascript",
+   "engenharia-de-software"
+  ],
+  "palavras": 2293,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/16/a-controversia-coffeescript/index.md",
+  "slug": "a-controversia-coffeescript"
+ },
+ {
+  "n": 226,
+  "data": "2011-04-17",
+  "titulo": "A Controvérsia Test::Unit vs RSpec/Cucumber",
+  "url": "https://akitaonrails.com/2011/04/17/a-controversia-test-unit-vs-rspec-cucumber/",
+  "situacao": "Datado",
+  "tags": [
+   "testes",
+   "ruby"
+  ],
+  "palavras": 3552,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/17/a-controversia-test-unit-vs-rspec-cucumber/index.md",
+  "slug": "a-controversia-test-unit-vs-rspec-cucumber"
+ },
+ {
+  "n": 227,
+  "data": "2011-04-19",
+  "titulo": "[Off-Topic] Adendo à controvérsia HAML, SASS, Coffeescript: Tamanho do Documento",
+  "url": "https://akitaonrails.com/2011/04/19/off-topic-adendo-a-controversia-haml-sass-coffeescript-tamanho-do-documento/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "engenharia-de-software",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 2193,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/19/off-topic-adendo-a-controversia-haml-sass-coffeescript-tamanho-do-documento/index.md",
+  "slug": "off-topic-adendo-a-controversia-haml-sass-coffeescript-tamanho-do-documento"
+ },
+ {
+  "n": 228,
+  "data": "2011-04-23",
+  "titulo": "[Objective-C] Categories, Static Libraries e Pegadinhas",
+  "url": "https://akitaonrails.com/2011/04/23/objective-c-categories-static-libraries-e-pegadinhas/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "apple",
+   "programacao",
+   "tutoriais"
+  ],
+  "palavras": 1106,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/23/objective-c-categories-static-libraries-and-gotchas/index.md",
+  "slug": "objective-c-categories-static-libraries-e-pegadinhas"
+ },
+ {
+  "n": 229,
+  "data": "2011-04-23",
+  "titulo": "[Objective-C] É um sistema Unix! Eu sei mexer nisso!",
+  "url": "https://akitaonrails.com/2011/04/23/objective-c-e-um-sistema-unix-eu-sei-mexer-nisso/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "apple",
+   "programacao",
+   "tutoriais"
+  ],
+  "palavras": 1088,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/23/objective-c-it's-a-unix-system-i-know-this/index.md",
+  "slug": "objective-c-e-um-sistema-unix-eu-sei-mexer-nisso"
+ },
+ {
+  "n": 230,
+  "data": "2011-04-24",
+  "titulo": "[Objective-C] Distribuindo sua Static Library",
+  "url": "https://akitaonrails.com/2011/04/24/objective-c-distribuindo-sua-static-library/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "apple",
+   "programacao",
+   "tutoriais"
+  ],
+  "palavras": 1600,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/04/24/objective-c-distributing-your-static-library/index.md",
+  "slug": "objective-c-distribuindo-sua-static-library"
+ },
+ {
+  "n": 258,
+  "data": "2012-07-08",
+  "titulo": "[Off-Topic] Steve Jobs, The Lost Inverview",
+  "url": "https://akitaonrails.com/2012/07/08/off-topic-steve-jobs-the-lost-inverview/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 1801,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/08/off-topic-steve-jobs-the-lost-inverview/index.md",
+  "slug": "off-topic-steve-jobs-the-lost-inverview"
+ },
+ {
+  "n": 265,
+  "data": "2012-08-15",
+  "titulo": "[Off-Topic] O Mito do \"Legado\"",
+  "url": "https://akitaonrails.com/2012/08/15/off-topic-o-mito-do-legado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "arquitetura-de-software",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 1379,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/08/15/off-topic-o-mito-do-legado/index.md",
+  "slug": "off-topic-o-mito-do-legado"
+ },
+ {
+  "n": 281,
+  "data": "2013-03-24",
+  "titulo": "Quais são algumas das piores práticas para aplicações Ruby on Rails?",
+  "url": "https://akitaonrails.com/2013/03/24/quais-sao-algumas-das-piores-praticas-para-aplicacoes-ruby-on-rails--2/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "engenharia-de-software",
+   "bancos-de-dados"
+  ],
+  "palavras": 2143,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/03/24/quais-sao-algumas-das-piores-praticas-para-aplicacoes-ruby-on-rails--2/index.md",
+  "slug": "quais-sao-algumas-das-piores-praticas-para-aplicacoes-ruby-on-rails--2"
+ },
+ {
+  "n": 283,
+  "data": "2013-04-05",
+  "titulo": "[Tradução] Estimativa - O Melhor que Podemos Fazer",
+  "url": "https://akitaonrails.com/2013/04/05/traducao-estimativa-o-melhor-que-podemos-fazer/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 3264,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/04/05/traducao-estimativa-o-melhor-que-podemos-fazer/index.md",
+  "slug": "traducao-estimativa-o-melhor-que-podemos-fazer"
+ },
+ {
+  "n": 284,
+  "data": "2013-04-11",
+  "titulo": "Ruby 1.9 e Tail Call Optimization",
+  "url": "https://akitaonrails.com/2013/04/11/ruby-1-9-e-tail-call-optimization/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "ruby",
+   "linguagens-de-programacao",
+   "performance"
+  ],
+  "palavras": 662,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/04/11/ruby-1-9-e-tail-call-optimization/index.md",
+  "slug": "ruby-1-9-e-tail-call-optimization"
+ },
+ {
+  "n": 285,
+  "data": "2013-05-04",
+  "titulo": "[Off-Topic] Blogs are Obsolete. What's Next?",
+  "url": "https://akitaonrails.com/2013/05/04/off-topic-blogs-are-obsolete-what-s-next/",
+  "situacao": "Atemporal",
+  "tags": [
+   "blog",
+   "arquitetura-de-software",
+   "off-topic"
+  ],
+  "palavras": 373,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/04/off-topic-blogs-are-obsolete-what-s-next/index.md",
+  "slug": "off-topic-blogs-are-obsolete-what-s-next"
+ },
+ {
+  "n": 286,
+  "data": "2013-05-10",
+  "titulo": "A Língua Portuguesa-Brasileira Pode Nos Confundir: Standard vs Pattern",
+  "url": "https://akitaonrails.com/2013/05/10/a-lingua-portuguesa-brasileira-e-pessima-standard-vs-pattern/",
+  "situacao": "Atemporal",
+  "tags": [
+   "programacao",
+   "comunicacao",
+   "off-topic"
+  ],
+  "palavras": 739,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/10/a-lingua-portuguesa-brasileira-e-pessima-standard-vs-pattern/index.md",
+  "slug": "a-lingua-portuguesa-brasileira-e-pessima-standard-vs-pattern"
+ },
+ {
+  "n": 288,
+  "data": "2013-05-13",
+  "titulo": "Indo de Ruby 1.8 e Rails 2.3 para Ruby 2.0 e Rails 3.2",
+  "url": "https://akitaonrails.com/2013/05/13/indo-de-ruby-1-8-e-rails-2-3-para-ruby-2-0-e-rails-3-2/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "rails",
+   "ruby",
+   "performance"
+  ],
+  "palavras": 4107,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/13/indo-de-ruby-1-8-e-rails-2-3-para-ruby-2-0-e-rails-3-2/index.md",
+  "slug": "indo-de-ruby-1-8-e-rails-2-3-para-ruby-2-0-e-rails-3-2"
+ },
+ {
+  "n": 290,
+  "data": "2013-05-17",
+  "titulo": "[Tradução] Padrões: excelência vs. mediocridade",
+  "url": "https://akitaonrails.com/2013/05/17/traducao-padroes-excelencia-vs-mediocridade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 644,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/17/traducao-padroes-excelencia-vs-mediocridade/index.md",
+  "slug": "traducao-padroes-excelencia-vs-mediocridade"
+ },
+ {
+  "n": 291,
+  "data": "2013-05-24",
+  "titulo": "Processos e Metodologias não vão te Ajudar",
+  "url": "https://akitaonrails.com/2013/05/24/processos-e-metodologias-nao-vao-te-ajudar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "aprendizado",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 1157,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/24/processos-e-metodologias-nao-vao-te-ajudar/index.md",
+  "slug": "processos-e-metodologias-nao-vao-te-ajudar"
+ },
+ {
+  "n": 294,
+  "data": "2013-05-31",
+  "titulo": "Desmistificando o método Kanban",
+  "url": "https://akitaonrails.com/2013/05/31/desmistificando-o-metodo-kanban/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software"
+  ],
+  "palavras": 982,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/31/desmistificando-o-metodo-kanban/index.md",
+  "slug": "desmistificando-o-metodo-kanban"
+ },
+ {
+  "n": 296,
+  "data": "2013-06-21",
+  "titulo": "Processos, Metodologias e o Cérebro Humano",
+  "url": "https://akitaonrails.com/2013/06/21/processos-metodologias-e-o-cerebro-humano/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "agile",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 2583,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/06/21/processos-metodologias-e-o-cerebro-humano/index.md",
+  "slug": "processos-metodologias-e-o-cerebro-humano"
+ },
+ {
+  "n": 297,
+  "data": "2013-06-28",
+  "titulo": "Introdução à Agilidade",
+  "url": "https://akitaonrails.com/2013/06/28/introducao-a-agilidade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 797,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/06/28/introducao-a-agilidade/index.md",
+  "slug": "introducao-a-agilidade"
+ },
+ {
+  "n": 314,
+  "data": "2013-08-23",
+  "titulo": "[Off-Topic] Estimativas são Promessas. Promessas devem ser cumpridas.",
+  "url": "https://akitaonrails.com/2013/08/23/off-topic-estimativas-sao-promessas-promessas-devem-ser-cumpridas/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 1158,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/23/off-topic-estimativas-sao-promessas-promessas-devem-ser-cumpridas/index.md",
+  "slug": "off-topic-estimativas-sao-promessas-promessas-devem-ser-cumpridas"
+ },
+ {
+  "n": 322,
+  "data": "2013-10-07",
+  "titulo": "[Off-Topic] Desmontando o #noEstimates",
+  "url": "https://akitaonrails.com/2013/10/07/off-topic-desmontando-o-noestimates/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2504,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/10/07/off-topic-noestimates-debunked/index.md",
+  "slug": "off-topic-desmontando-o-noestimates"
+ },
+ {
+  "n": 324,
+  "data": "2013-10-19",
+  "titulo": "[Iniciante] Configurações de ambiente com Dotenv",
+  "url": "https://akitaonrails.com/2013/10/19/iniciante-configuracoes-de-ambiente-com-dotenv/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "seguranca",
+   "tutoriais"
+  ],
+  "palavras": 233,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/10/19/iniciante-configuracoes-de-ambiente-com-dotenv/index.md",
+  "slug": "iniciante-configuracoes-de-ambiente-com-dotenv"
+ },
+ {
+  "n": 328,
+  "data": "2013-11-01",
+  "titulo": "[Off-Topic] Agile feito Errado",
+  "url": "https://akitaonrails.com/2013/11/01/off-topic-agile-feito-errado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 1787,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/11/01/off-topic-agile-feito-errado/index.md",
+  "slug": "off-topic-agile-feito-errado"
+ },
+ {
+  "n": 334,
+  "data": "2014-01-13",
+  "titulo": "[Criptografia] Não use TripleDES/ECB - e uma curiosidade sobre Cipher Key do .Net",
+  "url": "https://akitaonrails.com/2014/01/13/criptografia-nao-use-tripledes-ecb-e-uma-curiosidade-sobre-cipher-key-do-net/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "programacao"
+  ],
+  "palavras": 1063,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/01/13/criptografia-nao-use-tripledes-ecb-e-uma-curiosidade-sobre-cipher-key-do-net/index.md",
+  "slug": "criptografia-nao-use-tripledes-ecb-e-uma-curiosidade-sobre-cipher-key-do-net"
+ },
+ {
+  "n": 335,
+  "data": "2014-01-30",
+  "titulo": "CodeClimate, Qualidade de Código e os Rubistas Sádicos",
+  "url": "https://akitaonrails.com/2014/01/30/codeclimate-qualidade-de-codigo-e-os-rubistas-sadicos/",
+  "situacao": "Datado",
+  "tags": [
+   "engenharia-de-software",
+   "testes",
+   "ruby"
+  ],
+  "palavras": 1113,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/01/30/codeclimate-qualidade-de-codigo-e-os-rubistas-sadicos/index.md",
+  "slug": "codeclimate-qualidade-de-codigo-e-os-rubistas-sadicos"
+ },
+ {
+  "n": 336,
+  "data": "2014-01-31",
+  "titulo": "[Dica Rápida] Timeout no Heroku",
+  "url": "https://akitaonrails.com/2014/01/31/dica-rapida-timeout-no-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "devops",
+   "performance",
+   "rails"
+  ],
+  "palavras": 767,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/01/31/dica-rapida-timeout-no-heroku/index.md",
+  "slug": "dica-rapida-timeout-no-heroku"
+ },
+ {
+  "n": 339,
+  "data": "2014-03-27",
+  "titulo": "[Off-Topic] Lean está Morto, longa vida à Eficiência",
+  "url": "https://akitaonrails.com/2014/03/27/off-topic-lean-esta-morto-longa-vida-a-eficiencia/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 1338,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/03/27/off-topic-lean-esta-morto-longa-vida-a-eficiencia/index.md",
+  "slug": "off-topic-lean-esta-morto-longa-vida-a-eficiencia"
+ },
+ {
+  "n": 344,
+  "data": "2014-05-22",
+  "titulo": "Segurança em Rails",
+  "url": "https://akitaonrails.com/2014/05/22/seguranca-em-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "seguranca",
+   "rails"
+  ],
+  "palavras": 927,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/05/22/seguranca-em-rails/index.md",
+  "slug": "seguranca-em-rails"
+ },
+ {
+  "n": 354,
+  "data": "2014-08-01",
+  "titulo": "[Small Bite] Palestra \"Ruby & GC\" - QConSP 2014 (Nova Gravação!)",
+  "url": "https://akitaonrails.com/2014/08/01/small-bite-palestra-ruby-gc-qconsp-2014-nova-gravacao/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "performance"
+  ],
+  "palavras": 403,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/01/small-bite-palestra-ruby-gc-qconsp-2014-nova-gravacao/index.md",
+  "slug": "small-bite-palestra-ruby-gc-qconsp-2014-nova-gravacao"
+ },
+ {
+  "n": 356,
+  "data": "2014-08-23",
+  "titulo": "[Small Bite] Um pouco tarde: O Grande Debate Sobre TDD",
+  "url": "https://akitaonrails.com/2014/08/23/small-bite-um-pouco-tarde-o-grande-debate-sobre-tdd/",
+  "situacao": "Atemporal",
+  "tags": [
+   "testes",
+   "engenharia-de-software"
+  ],
+  "palavras": 670,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/23/small-bite-um-pouco-tarde-o-grande-debate-sobre-tdd/index.md",
+  "slug": "small-bite-um-pouco-tarde-o-grande-debate-sobre-tdd"
+ },
+ {
+  "n": 360,
+  "data": "2014-08-27",
+  "titulo": "[Small Bite] Brincando com Metasploit",
+  "url": "https://akitaonrails.com/2014/08/27/small-bite-brincando-com-metasploit/",
+  "situacao": "Datado",
+  "tags": [
+   "seguranca",
+   "ruby",
+   "tutoriais"
+  ],
+  "palavras": 439,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/27/small-bite-brincando-com-metasploit/index.md",
+  "slug": "small-bite-brincando-com-metasploit"
+ },
+ {
+  "n": 361,
+  "data": "2014-08-28",
+  "titulo": "[Small Bite] Session Injection Challenge",
+  "url": "https://akitaonrails.com/2014/08/28/small-bite-session-injection-challenge/",
+  "situacao": "Datado",
+  "tags": [
+   "seguranca",
+   "rails",
+   "tutoriais"
+  ],
+  "palavras": 643,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/28/small-bite-session-injection-challenge/index.md",
+  "slug": "small-bite-session-injection-challenge"
+ },
+ {
+  "n": 364,
+  "data": "2014-09-28",
+  "titulo": "[Off-Topic] Agile: a Verdade por trás do Método",
+  "url": "https://akitaonrails.com/2014/09/28/off-topic-agile-a-verdade-por-tras-do-metodo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 1407,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/09/28/off-topic-agile-a-verdade-por-tras-do-metodo/index.md",
+  "slug": "off-topic-agile-a-verdade-por-tras-do-metodo"
+ },
+ {
+  "n": 366,
+  "data": "2014-10-19",
+  "titulo": "O Novo Garoto da Pesada para Servidores Ruby: Raptor!",
+  "url": "https://akitaonrails.com/2014/10/19/o-novo-garoto-da-pesada-para-servidores-ruby-raptor/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "rails",
+   "ruby"
+  ],
+  "palavras": 853,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/10/19/the-new-kid-on-the-block-for-ruby-servers-raptor/index.md",
+  "slug": "o-novo-garoto-da-pesada-para-servidores-ruby-raptor"
+ },
+ {
+  "n": 368,
+  "data": "2014-11-21",
+  "titulo": "[Small Bites/Off-Topic] \"People over Processes\", o que são \"People\"?",
+  "url": "https://akitaonrails.com/2014/11/21/small-bites-off-topic-people-over-processes-o-que-sao-people/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "psicologia",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 826,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/11/21/small-bites-off-topic-people-over-processes-o-que-sao-people/index.md",
+  "slug": "small-bites-off-topic-people-over-processes-o-que-sao-people"
+ },
+ {
+  "n": 373,
+  "data": "2015-01-02",
+  "titulo": "Começando o Ano com um Ruby Drama: RubySpec vs MRI Core Team",
+  "url": "https://akitaonrails.com/2015/01/02/comecando-o-ano-com-um-ruby-drama-rubyspec-vs-mri-core-team/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "testes",
+   "open-source"
+  ],
+  "palavras": 1788,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/01/02/comecando-o-ano-com-um-ruby-drama-rubyspec-vs-mri-core-team/index.md",
+  "slug": "comecando-o-ano-com-um-ruby-drama-rubyspec-vs-mri-core-team"
+ },
+ {
+  "n": 375,
+  "data": "2015-01-07",
+  "titulo": "[Off-Topic] Coletânea \"Processos e Metodologias Não Vão Te Ajudar!\"",
+  "url": "https://akitaonrails.com/2015/01/07/off-topic-coletanea-processos-e-metodologias-nao-vao-te-ajudar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 1174,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/01/07/off-topic-coletanea-processos-e-metodologias-nao-vao-te-ajudar/index.md",
+  "slug": "off-topic-coletanea-processos-e-metodologias-nao-vao-te-ajudar"
+ },
+ {
+  "n": 378,
+  "data": "2015-03-27",
+  "titulo": "[Small Bites] Novidades no Garbage Collector do Ruby 2.2.1",
+  "url": "https://akitaonrails.com/2015/03/27/small-bites-novidades-no-garbage-collector-do-ruby-2-2-1/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "performance",
+   "linguagens-de-programacao"
+  ],
+  "palavras": 977,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/03/27/small-bites-novidades-no-garbage-collector-do-ruby-2-2-1/index.md",
+  "slug": "small-bites-novidades-no-garbage-collector-do-ruby-2-2-1"
+ },
+ {
+  "n": 381,
+  "data": "2015-05-15",
+  "titulo": "[Small Bites] Trocando de SASS para SASSC e colocando no Heroku",
+  "url": "https://akitaonrails.com/2015/05/15/small-bites-trocando-de-sass-para-sassc-e-colocando-no-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "frontend",
+   "performance"
+  ],
+  "palavras": 427,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/05/15/small-bites-trocando-de-sass-para-sassc-e-colocando-no-heroku/index.md",
+  "slug": "small-bites-trocando-de-sass-para-sassc-e-colocando-no-heroku"
+ },
+ {
+  "n": 382,
+  "data": "2015-05-15",
+  "titulo": "[Small Bites] Brincando de Crawlers e algumas Dicas Úteis",
+  "url": "https://akitaonrails.com/2015/05/15/small-bites-brincando-de-crawlers-e-algumas-dicas-uteis/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "performance",
+   "programacao"
+  ],
+  "palavras": 740,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/05/15/small-bites-brincando-de-crawlers-e-algumas-dicas-uteis/index.md",
+  "slug": "small-bites-brincando-de-crawlers-e-algumas-dicas-uteis"
+ },
+ {
+  "n": 383,
+  "data": "2015-05-20",
+  "titulo": "Dynamic Site as fast as a Static Generated One with Raptor",
+  "url": "https://akitaonrails.com/2015/05/20/dynamic-site-as-fast-as-a-static-generated-one-with-raptor/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "rails"
+  ],
+  "palavras": 1831,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/05/20/dynamic-site-as-fast-as-a-static-generated-one-with-raptor/index.md",
+  "slug": "dynamic-site-as-fast-as-a-static-generated-one-with-raptor"
+ },
+ {
+  "n": 385,
+  "data": "2015-06-05",
+  "titulo": "[Primeiros Passos] Brincando de Rust + Ruby/FFI",
+  "url": "https://akitaonrails.com/2015/06/05/primeiros-passos-brincando-de-rust-ruby-ffi/",
+  "situacao": "Datado",
+  "tags": [
+   "rust",
+   "ruby",
+   "performance"
+  ],
+  "palavras": 3399,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/06/05/primeiros-passos-brincando-de-rust-ruby-ffi/index.md",
+  "slug": "primeiros-passos-brincando-de-rust-ruby-ffi"
+ },
+ {
+  "n": 388,
+  "data": "2015-08-25",
+  "titulo": "[Small Bites] Adicionando um CDN ao seu site (a forma fácil!)",
+  "url": "https://akitaonrails.com/2015/08/25/small-bites-adicionando-um-cdn-ao-seu-site-a-forma-facil/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "cloud",
+   "performance"
+  ],
+  "palavras": 882,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/08/25/small-bites-adicionando-um-cdn-ao-seu-site-a-forma-facil/index.md",
+  "slug": "small-bites-adicionando-um-cdn-ao-seu-site-a-forma-facil"
+ },
+ {
+  "n": 391,
+  "data": "2015-10-08",
+  "titulo": "[Heroku] ActiveRecord::ConnectionTimeoutError: Problemas de Max Pool Size, Sidekiq e Octopus",
+  "url": "https://akitaonrails.com/2015/10/08/heroku-activerecord-connectiontimeouterror-problemas-de-max-pool-size-sidekiq-e-octopus/",
+  "situacao": "Datado",
+  "tags": [
+   "bancos-de-dados",
+   "rails",
+   "performance"
+  ],
+  "palavras": 2330,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/08/heroku-activerecord-connectiontimeouterror-problemas-de-max-pool-size-sidekiq-e-octopus/index.md",
+  "slug": "heroku-activerecord-connectiontimeouterror-problemas-de-max-pool-size-sidekiq-e-octopus"
+ },
+ {
+  "n": 393,
+  "data": "2015-10-27",
+  "titulo": "How Fast is Elixir/Phoenix?",
+  "url": "https://akitaonrails.com/2015/10/27/how-fast-is-elixir-phoenix/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "elixir-e-erlang",
+   "bancos-de-dados"
+  ],
+  "palavras": 873,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/27/how-fast-is-elixir-phoenix/index.md",
+  "slug": "how-fast-is-elixir-phoenix"
+ },
+ {
+  "n": 396,
+  "data": "2015-11-03",
+  "titulo": "Minha primeira semana aprendendo Elixir",
+  "url": "https://akitaonrails.com/2015/11/03/minha-primeira-semana-aprendendo-elixir/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "elixir-e-erlang",
+   "programacao"
+  ],
+  "palavras": 2195,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/03/my-first-week-learning-elixir/index.md",
+  "slug": "minha-primeira-semana-aprendendo-elixir"
+ },
+ {
+  "n": 404,
+  "data": "2015-11-25",
+  "titulo": "Elixir 101 - Apresentando a Sintaxe",
+  "url": "https://akitaonrails.com/2015/11/25/elixir-101-apresentando-a-sintaxe/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "elixir-e-erlang",
+   "programacao"
+  ],
+  "palavras": 2153,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/25/elixir-101-introducing-the-syntax/index.md",
+  "slug": "elixir-101-apresentando-a-sintaxe"
+ },
+ {
+  "n": 407,
+  "data": "2015-12-03",
+  "titulo": "Ex Manga Downloadr - Parte 4: Aprendendo Através do Refactoring",
+  "url": "https://akitaonrails.com/2015/12/03/ex-manga-downloadr-parte-4-aprendendo-atraves-do-refactoring/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "engenharia-de-software",
+   "testes"
+  ],
+  "palavras": 1187,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/03/ex-manga-downloadr-part-4-learning-through-refactoring/index.md",
+  "slug": "ex-manga-downloadr-parte-4-aprendendo-atraves-do-refactoring"
+ },
+ {
+  "n": 408,
+  "data": "2015-12-03",
+  "titulo": "A Obrigatória \"Flame War\": Phoenix vs Node.js",
+  "url": "https://akitaonrails.com/2015/12/03/a-obrigatoria-flame-war-phoenix-vs-nodejs/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "elixir-e-erlang",
+   "javascript"
+  ],
+  "palavras": 1413,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/03/the-obligatory-flame-war-phoenix-vs-node-js/index.md",
+  "slug": "a-obrigatoria-flame-war-phoenix-vs-nodejs"
+ },
+ {
+  "n": 409,
+  "data": "2015-12-06",
+  "titulo": "Ex Manga Downloadr - Parte 5: Deixando mais robusto!",
+  "url": "https://akitaonrails.com/2015/12/06/ex-manga-downloadr-parte-5-deixando-mais-robusto/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "engenharia-de-software",
+   "testes"
+  ],
+  "palavras": 803,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/06/ex-manga-downloadr-part-5-making-it-more-robust/index.md",
+  "slug": "ex-manga-downloadr-parte-5-deixando-mais-robusto"
+ }
+]

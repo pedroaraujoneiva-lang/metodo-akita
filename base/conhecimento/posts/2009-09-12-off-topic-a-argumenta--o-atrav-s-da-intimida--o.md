@@ -1,0 +1,4 @@
+# [Off-Topic] A Argumentação através da Intimidação
+- **Fonte:** https://akitaonrails.com/2009/09/12/off-topic-a-argumenta--o-atrav-s-da-intimida--o/ · **Data:** 12/09/2009 · **Situação em 2026:** Atemporal · tradução de Ayn Rand (último capítulo de The Virtue of Selfishness, 1964); a falácia descrita continua comum, inclusive em debates técnicos.
+- **O que é:** descreve a "argumentação por intimidação": em vez de dar razões, ameaça-se o caráter de quem discorda ("só um ignorante usaria X"). A defesa é exigir as razões e julgar só por verdade ou falsidade.
+- **Ideia útil para a LLM:** em discussões técnicas ("ninguém sério usa PHP/monólito/SQL"), peça e dê argumentos, nunca rótulos; julgamento vem depois das razões, não no lugar delas [A, endossado ao traduzir]. A LLM não deve usar esse tom com o PM nem ceder a ele: se o PM ou um terceiro descartar uma opção por rótulo, pergunte "por quê, com que dados?". [D]

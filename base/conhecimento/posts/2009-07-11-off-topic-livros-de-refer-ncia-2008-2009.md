@@ -1,0 +1,4 @@
+# [Off-Topic] Livros de Referência 2008-2009
+- **Fonte:** https://akitaonrails.com/2009/07/11/off-topic-livros-de-refer-ncia-2008-2009/ · **Data:** 11/07/2009 · **Situação em 2026:** Atemporal · lista de leitura de gestão e ciência; boa parte dos livros segue relevante.
+- **O que é:** lista comentada dos livros que ele leu e pretendia ler (Lean, Teoria das Restrições/The Goal, Linked, Black Swan, Wikinomics, Semco/Virando a Própria Mesa, Open-Book Management, Blue Ocean etc.).
+- **Ideia útil para a LLM:** o Akita conecta Agile/Lean → qualidade integrada e zero defeitos (The Goal) → auto-organização (Linked) → gestão de livro aberto → organizações democráticas. [A] Antes de estudar uma especialização como software, entenda produção em geral (Sistema Toyota). [A] Quando o PM pedir leitura de gestão, comece por The Goal, Lean Software Development e Mythical Man-Month. [D]

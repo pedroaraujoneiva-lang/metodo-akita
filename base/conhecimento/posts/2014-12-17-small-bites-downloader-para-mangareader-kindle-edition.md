@@ -1,0 +1,4 @@
+# [Small Bites] Downloader para MangaReader (Kindle Edition)
+- **Fonte:** https://akitaonrails.com/2014/12/17/small-bites-downloader-para-mangareader-kindle-edition/ · **Data:** 17/12/2014 · **Situação em 2026:** Pessoal · projeto hobby (gem manga-downloadr); o site MangaReader e a gem não são referência atual.
+- **O que é:** O Akita cria uma gem em Ruby que baixa mangás do MangaReader em paralelo (Typhoeus/libcurl) e gera PDFs otimizados para o Kindle, retomando de onde parou se a conexão cair; avisa que não funciona no Windows.
+- **Ideia útil para a LLM:** Para downloads em massa, paralelize (o limite vira a banda) e torne o processo retomável (reexecutar continua de onde parou). [A] Ferramentas de linha de comando do Akita miram Linux/macOS. [A] Esse projeto vira o exercício padrão dele para comparar linguagens (Elixir, Crystal, JRuby) em posts seguintes. [D]

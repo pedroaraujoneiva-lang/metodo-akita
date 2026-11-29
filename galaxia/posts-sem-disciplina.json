@@ -1,0 +1,756 @@
+{
+ "IA e agentes de código": [
+  {
+   "n": 835,
+   "titulo": "Fingerprinting: você não consegue enganar o 'algoritmo' como pensa",
+   "url": "https://akitaonrails.com/2026/11/04/fingerprinting-voce-nao-consegue-enganar-o-algoritmo-como-pensa/",
+   "data": "2026-11-04",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Favoritar vídeos aleatórios não apaga seu perfil."
+  },
+  {
+   "n": 660,
+   "titulo": "Destruindo a \"Personalidade\" do ChatGPT 4o",
+   "url": "https://akitaonrails.com/2025/04/28/destruindo-a-personalidade-do-chatgpt-4o/",
+   "data": "2025-04-28",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Mostrei como configurar o ChatGPT 4o para abandonar elogios, conversa fiada e trejeitos pseudo-humanos."
+  },
+  {
+   "n": 692,
+   "titulo": "AI Agents: Instalando LSPs pro Crush",
+   "url": "https://akitaonrails.com/2026/01/21/ai-agents-instalando-lsps-pro-crush/",
+   "data": "2026-01-21",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Documentei meu Crush com Claude, Ollama e LM Studio e criei um script para Arch Linux que usa o Mise para detectar linguagens e instalar automaticamente os LSPs…"
+  },
+  {
+   "n": 701,
+   "titulo": "AI Agents: Qual seria a melhor Linguagem de Programação para LLMs?",
+   "url": "https://akitaonrails.com/2026/02/09/ai-agents-qual-seria-a-melhor-linguagem-de-programacao-para-llms/",
+   "data": "2026-02-09",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Claude e GPT imaginaram uma linguagem mais adequada a LLMs, com AST tipada, efeitos e proveniência."
+  },
+  {
+   "n": 714,
+   "titulo": "RANT: o Akita abriu as pernas pra IA??",
+   "url": "https://akitaonrails.com/2026/02/24/rant-o-akita-abriu-as-pernas-pra-ia/",
+   "data": "2026-02-24",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Uso LLMs para programar desde 2023, mas isso não mudou minha rejeição à AGI com a tecnologia atual nem à substituição total de programadores."
+  },
+  {
+   "n": 717,
+   "titulo": "Eu Fiz um Sistema de Data Mining pra Minha Namorada Influencer — Dicas e Truques",
+   "url": "https://akitaonrails.com/2026/03/04/eu-fiz-um-sistema-de-data-mining-pra-minha-namorada-influencer-dicas-e-truques/",
+   "data": "2026-03-04",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Em três dias, construí um sistema Rails que coleta dados de redes sociais, eventos e concorrentes e os transforma em consultas num bot Discord."
+  },
+  {
+   "n": 727,
+   "titulo": "O código fonte do Claude Code vazou. O que achamos dentro.",
+   "url": "https://akitaonrails.com/2026/03/31/codigo-fonte-do-claude-code-vazou-o-que-achamos-dentro/",
+   "data": "2026-03-31",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Analisei o source map que vazou do Claude Code e encontrei features escondidas, memória em camadas, multiagentes e um DRM baseado em xxHash64."
+  },
+  {
+   "n": 748,
+   "titulo": "Terminando Minha Maratona de IA: Sucesso ou Fracasso?",
+   "url": "https://akitaonrails.com/2026/05/14/terminando-maratona-ia-sucesso-ou-fracasso/",
+   "data": "2026-05-14",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Após mais de 500 horas em 24 repositórios, Akita ranqueia seus experimentos e conclui que Codex e Claude Code sustentam programação diária, mas sem revisão e XP a…"
+  },
+  {
+   "n": 759,
+   "titulo": "Controvérsia de IA em contribuições de projetos de código aberto - minha opinião",
+   "url": "https://akitaonrails.com/2026/06/05/controversia-ia-contribuicoes-projetos-codigo-aberto-minha-opiniao/",
+   "data": "2026-06-05",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "IA em contribuições open source veio para ficar, mesmo trazendo AI slop, regressões e falsos bugs."
+  },
+  {
+   "n": 765,
+   "titulo": "A Controvérsia da LLM Rio 3.5. Plágio?",
+   "url": "https://akitaonrails.com/2026/06/15/controversia-llm-rio-3-5-plagio/",
+   "data": "2026-06-15",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "A evidência pública indica que o checkpoint inicial da Rio 3.5 era uma mescla de Nex-N2-Pro e Qwen, sem crédito à Nex."
+  },
+  {
+   "n": 767,
+   "titulo": "Por que LLMs vão falhar na Sua Empresa?",
+   "url": "https://akitaonrails.com/2026/06/24/por-que-llms-vao-falhar-na-sua-empresa/",
+   "data": "2026-06-24",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "A tese, assumidamente especulativa, é que LLMs amplificam processos onde pessoas terceirizam decisões."
+  },
+  {
+   "n": 776,
+   "titulo": "Usando IA pra resolver meus probleminhas do dia-a-dia",
+   "url": "https://akitaonrails.com/2026/07/12/usando-ia-pra-resolver-meus-probleminhas-do-dia-a-dia/",
+   "data": "2026-07-12",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Um apanhado dos meus pequenos projetos open source: relógio de mesa com widgets, leitores de mangá, email decente, treino de digitação, karaokê de YouTube, ComfyUI em…"
+  },
+  {
+   "n": 791,
+   "titulo": "Entendendo IA Watermark da Anthropic: como burlar",
+   "url": "https://akitaonrails.com/2026/08/16/entendendo-ia-watermark-da-anthropic/",
+   "data": "2026-08-16",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "O Claude agora carimba tudo que escreve com um watermark estatístico invisível, exigência da lei europeia de IA."
+  },
+  {
+   "n": 798,
+   "titulo": "Você é um idiota se acredita nas propagandas enganosas da OpenAI, Anthropic, NVIDIA. Entenda",
+   "url": "https://akitaonrails.com/2026/09/09/propagandas-enganosas-da-openai-anthropic-nvidia/",
+   "data": "2026-09-09",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Nvidia e OpenAI declararam que a AGI chegou, a OpenAI resolveu um problema do milênio na marra e ameaçou a carreira de um matemático, e um funcionário da Anthropic saiu…"
+  },
+  {
+   "n": 802,
+   "titulo": "Por que coisas como TypeSafe IA não me interessam",
+   "url": "https://akitaonrails.com/2026/09/16/por-que-coisas-como-typesafe-ia-nao-me-interessam/",
+   "data": "2026-09-16",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Um punhado de gente apareceu nos comentários perguntando 'você já testou o TypeSafe?'."
+  },
+  {
+   "n": 805,
+   "titulo": "Nova linguagem voltada pra IA acabou de ser lançada: Bend 2",
+   "url": "https://akitaonrails.com/2026/09/19/nova-linguagem-voltada-pra-ia-bend-2/",
+   "data": "2026-09-19",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Bend 2, do pesquisador brasileiro Victor Taelin, chegou prometendo velocidade de C, paralelismo em GPU e provas formais que barram erros de IA."
+  },
+  {
+   "n": 807,
+   "titulo": "Cuidado! Pseudo-Techcrunch tentou me pegar em golpe! E Calendly é uma MERDA",
+   "url": "https://akitaonrails.com/2026/09/22/pseudo-techcrunch-tentou-me-pegar-em-golpe-calendly-e-uma-merda/",
+   "data": "2026-09-22",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Uma conta se passando por jornalista da TechCrunch me mandou DM hoje pedindo reunião, com um link de Calendly que redireciona pra uma tela de autorização OAuth do X."
+  },
+  {
+   "n": 812,
+   "titulo": "Entendendo o Hype do Jev: pra que serve?",
+   "url": "https://akitaonrails.com/2026/10/03/entendendo-o-hype-do-jev-pra-que-serve/",
+   "data": "2026-10-03",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "O Jev é um classificador hospedado, e o choque de '193x mais rápido' só existe porque muita gente usa LLM de chat como classificador caro."
+  },
+  {
+   "n": 818,
+   "titulo": "Auto-publiquei meu próprio Livro/e-book: Competente o Suficiente",
+   "url": "https://akitaonrails.com/2026/10/13/auto-publiquei-meu-proprio-livro-ebook-competente-o-suficiente/",
+   "data": "2026-10-13",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Publiquei meu livro sobre IA, de graça, em EPUB e PDF: os 131 textos de 2026 do blog, quase meio milhão de palavras, reorganizados em 20 capítulos, 10 apêndices,…"
+  },
+  {
+   "n": 821,
+   "titulo": "Estamos no Futuro: Carros voam e não temos mais que fazer HTML/CSS",
+   "url": "https://akitaonrails.com/2026/10/16/estamos-no-futuro-carros-voam-e-nao-temos-mais-que-fazer-html-css/",
+   "data": "2026-10-16",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "O Roadster da Tesla girou no ar enquanto eu redesenhava seis sites em cerca de um dia."
+  },
+  {
+   "n": 624,
+   "titulo": "[Akitando] #135 - ChatGPT Consegue te Substituir? | Entendendo Jobs Assíncronos",
+   "url": "https://akitaonrails.com/2023/01/05/akitando-135-chatgpt-consegue-te-substituir-entendendo-jobs-assincronos/",
+   "data": "2023-01-05",
+   "situacao": "Datado",
+   "tipo": "aula",
+   "por_que": "Akita usa uploads de imagens para mostrar por que Promises não substituem jobs assíncronos com Bull ou Kafka.",
+   "aviso": "Datado: confira se ainda vale hoje antes de aplicar."
+  }
+ ],
+ "Carreira e aprendizado": [
+  {
+   "n": 8,
+   "titulo": "Kathy Sierra: Dilbert e a zona de mediocridade",
+   "url": "https://akitaonrails.com/2006/10/19/kathy-sierra-dilbert-e-a-zona-de-mediocridade/",
+   "data": "2006-10-19",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Kathy Sierra descreve a zona de mediocridade, o espaço dos produtos seguros que ninguém ama."
+  },
+  {
+   "n": 14,
+   "titulo": "Entrevista com Yukihiro Matsumoto: parte IV",
+   "url": "https://akitaonrails.com/2006/11/22/entrevista-com-yukihiro-matsumoto-parte-iv/",
+   "data": "2006-11-22",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Na entrevista, Matz recomenda ler código, aprender linguagens diferentes e priorizar fundamentos."
+  },
+  {
+   "n": 25,
+   "titulo": "Coluna RubyOnbr: Acampamento de Curiosos",
+   "url": "https://akitaonrails.com/2007/04/14/coluna-rubyonbr-acampamento-de-curiosos/",
+   "data": "2007-04-14",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A coluna usa o Camping como ponto de partida para entender ou criar um framework web mínimo."
+  },
+  {
+   "n": 100,
+   "titulo": "Tradução: Por que você não deve codificar em Português",
+   "url": "https://akitaonrails.com/2008/07/31/tradu-o-por-que-voc-n-o-deve-codificar-em-portugu-s/",
+   "data": "2008-07-31",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A tradução defende nomes em inglês para variáveis, funções, classes, campos, bancos e comentários, porque isso facilita manutenção e colaboração internacional."
+  },
+  {
+   "n": 154,
+   "titulo": "Screencast: Agilidade, Qualidade e Futuro",
+   "url": "https://akitaonrails.com/2009/07/07/screencast-agilidade-qualidade-e-futuro/",
+   "data": "2009-07-07",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Em um screencast de uma hora e meia, o autor revisa sua sexta palestra sobre desenvolvimento de software, Agile, Lean e a evolução da gestão rumo às organizações…"
+  },
+  {
+   "n": 156,
+   "titulo": "[Off-Topic] Livros de Referência 2008-2009",
+   "url": "https://akitaonrails.com/2009/07/11/off-topic-livros-de-refer-ncia-2008-2009/",
+   "data": "2009-07-11",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Uma lista de leituras sobre Lean, Agile, gestão, complexidade e ciência revela a trilha que levou o autor a relacionar auto-organização, aprendizado contínuo e…"
+  },
+  {
+   "n": 157,
+   "titulo": "[Off-Topic] Intervir ou não Intervir? O \"Catch-22\" dos Co-Pilotos",
+   "url": "https://akitaonrails.com/2009/07/18/off-topic-intervir-ou-n-o-intervir-o-catch-22-dos-co-pilotos/",
+   "data": "2009-07-18",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A partir de acidentes aéreos, o autor adapta o protocolo PACE a equipes de software: perguntar, alertar, desafiar e intervir quando um gerente ignora riscos graves."
+  },
+  {
+   "n": 181,
+   "titulo": "[Off-Topic] Obediência à Autoridade",
+   "url": "https://akitaonrails.com/2009/11/08/off-topic-obediencia-a-autoridade/",
+   "data": "2009-11-08",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A partir de Asch e Milgram, argumento que conformidade e obediência enfraquecem equipes ágeis e defendo organizações descentralizadas, com líderes e arquitetos…"
+  },
+  {
+   "n": 193,
+   "titulo": "Off-Topic: Literatura para Gerentes Ágeis",
+   "url": "https://akitaonrails.com/2010/01/06/off-topic-literatura-para-gerentes-ageis/",
+   "data": "2010-01-06",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A leitura para gerentes ágeis passa por sistemas complexos, caos e evolução."
+  },
+  {
+   "n": 289,
+   "titulo": "[Off-Topic] Pessoas: Animais Racionais? O id e o ego no marketing",
+   "url": "https://akitaonrails.com/2013/05/14/off-topic-pessoas-animais-racionais-o-id-e-o-ego-no-marketing/",
+   "data": "2013-05-14",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A neurociência sugere que emoções influenciam decisões antes da racionalização."
+  },
+  {
+   "n": 299,
+   "titulo": "Previsivelmente Irracional",
+   "url": "https://akitaonrails.com/2013/07/12/previsivelmente-irracional/",
+   "data": "2013-07-12",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A partir de Dan Ariely, o autor apresenta a Economia Comportamental para mostrar como preços, desonestidade e placebo expõem decisões previsivelmente irracionais, algo…"
+  },
+  {
+   "n": 411,
+   "titulo": "Ping Pong de Erlang (tut15) em Clojure e Elixir",
+   "url": "https://akitaonrails.com/2015/12/09/ping-pong-de-erlang-tut15-em-clojure-e-elixir/",
+   "data": "2015-12-09",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Um exercício de Ping Pong aproxima Erlang, Clojure e Elixir, destacando pattern matching, macros e a AST da BEAM."
+  },
+  {
+   "n": 459,
+   "titulo": "[Off-Topic] Talento é Altamente Supervalorizado: Humanizando Einstein e Matando Deuses",
+   "url": "https://akitaonrails.com/2017/06/08/off-topic-talento-e-altamente-supervalorizado-humanizando-einstein-e-matando-deuses/",
+   "data": "2017-06-08",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "O texto questiona o mito do talento natural e humaniza Einstein ao destacar prática deliberada, acaso e sistemas complexos."
+  },
+  {
+   "n": 522,
+   "titulo": "[Akitando] #37 - A Dimensão do TEMPO para Iniciantes em Programação | Série \"Começando aos 40\"",
+   "url": "https://akitaonrails.com/2019/01/30/akitando-37-a-dimensao-do-tempo-para-iniciantes-em-programacao-serie-comecando-aos-40/",
+   "data": "2019-01-30",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Saltos entre 1985 e 2015 mostram a velocidade das mudanças em linguagens, empresas e plataformas."
+  },
+  {
+   "n": 549,
+   "titulo": "[Akitando] #63 - Não Terceirize suas Decisões! | A Lição MAIS Importante da sua Vida",
+   "url": "https://akitaonrails.com/2019/10/09/akitando-63-nao-terceirize-suas-decisoes-a-licao-mais-importante-da-sua-vida/",
+   "data": "2019-10-09",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Akita defende assumir as próprias decisões, testar hipóteses e aceitar perdas pequenas."
+  }
+ ],
+ "Gestão e agilidade": [
+  {
+   "n": 13,
+   "titulo": "Minha Coluna na RubyOnBr: Desenvolvimento Sustentável com Rails",
+   "url": "https://akitaonrails.com/2006/11/16/minha-coluna-na-rubyonbr-desenvolvimento-sustentável-com-rails/",
+   "data": "2006-11-16",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A coluna percorre processos, metodologias e ferramentas para discutir desenvolvimento sustentável com Rails."
+  },
+  {
+   "n": 44,
+   "titulo": "Tradução: Contar é Perda de Tempo",
+   "url": "https://akitaonrails.com/2007/09/01/traduo-contar-perda-de-tempo/",
+   "data": "2007-09-01",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A tradução critica a contagem de tarefas, estimativas e horas quando ela não orienta decisões."
+  },
+  {
+   "n": 62,
+   "titulo": "Tradução: Não sei o que quero, mas sei como conseguir",
+   "url": "https://akitaonrails.com/2008/02/10/tradu-o-n-o-sei-o-que-quero-mas-sei-como-conseguir/",
+   "data": "2008-02-10",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A tradução separa desenvolvimento iterativo, que espera validar e mudar uma solução, de incremental, que adiciona funcionalidade."
+  },
+  {
+   "n": 148,
+   "titulo": "[Off-Topic] As 5 disfunções de equipes em código",
+   "url": "https://akitaonrails.com/2009/05/31/off-topic-as-5-disfun--es-de-equipes-em-c-digo/",
+   "data": "2009-05-31",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Cinco disfunções de equipes aparecem em anti-padrões como null checks, duplicação, código sem testes e soluções difíceis de entender."
+  },
+  {
+   "n": 155,
+   "titulo": "[Off-Topic] Agilidade, Caos, Auto-Organização",
+   "url": "https://akitaonrails.com/2009/07/08/off-topic-agilidade-caos-auto-organizacao/",
+   "data": "2009-07-08",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "O texto relaciona Agile a sistemas complexos, caos, emergência e leis de potência."
+  },
+  {
+   "n": 172,
+   "titulo": "[Off-Topic] Procurar Raciocinar Faz Bem",
+   "url": "https://akitaonrails.com/2009/09/26/off-topic-procurar-raciocionar-faz-bem/",
+   "data": "2009-09-26",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Programação em par exige piloto e co-piloto ativos, agilidade é accountability, e a discórdia entre Spolsky e Bob Martin vira mote para testar práticas ágeis, entender…"
+  },
+  {
+   "n": 206,
+   "titulo": "[Off-Topic] Jeff Patton e Megan Fox no mesmo post?",
+   "url": "https://akitaonrails.com/2010/06/27/off-topic-jeff-patton-e-megan-fox-no-mesmo-post/",
+   "data": "2010-06-27",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Para sua palestra na Wire 2010, o autor recriou em vídeo o exemplo de iteração e incremento de Jeff Patton, trocando a imagem pixelada do artigo por uma versão mais…"
+  },
+  {
+   "n": 232,
+   "titulo": "[Off-Topic] Opiniões, Verdades, Democracia e Ética",
+   "url": "https://akitaonrails.com/2011/05/04/off-topic-opinioes-verdades-democracia-e-etica/",
+   "data": "2011-05-04",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Akita separa opinião de verdade e democracia de anarquia: equipes podem decidir como implementar uma estratégia, mas devem respeitar princípios invioláveis, ética…"
+  },
+  {
+   "n": 339,
+   "titulo": "[Off-Topic] Lean está Morto, longa vida à Eficiência",
+   "url": "https://akitaonrails.com/2014/03/27/off-topic-lean-esta-morto-longa-vida-a-eficiencia/",
+   "data": "2014-03-27",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Agile e Lean viraram uma indústria de cursos, certificações e ferramentas que obscurece seus princípios."
+  },
+  {
+   "n": 348,
+   "titulo": "[Off-Topic] Alguém importante deixou a comunidade! E agora??",
+   "url": "https://akitaonrails.com/2014/07/06/off-topic-alguem-importante-deixou-a-comunidade-e-agora/",
+   "data": "2014-07-06",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A saída de TJ Holowaychuk não determina o futuro do Node.js."
+  },
+  {
+   "n": 375,
+   "titulo": "[Off-Topic] Coletânea \"Processos e Metodologias Não Vão Te Ajudar!\"",
+   "url": "https://akitaonrails.com/2015/01/07/off-topic-coletanea-processos-e-metodologias-nao-vao-te-ajudar/",
+   "data": "2015-01-07",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A coletânea critica receitas prontas como Agile, Kanban e #noEstimates e defende método científico, ceticismo e estudo contínuo para tomar decisões melhores."
+  },
+  {
+   "n": 608,
+   "titulo": "[Akitando] #119 - Rant: Aprendizado na Beira do Caos | Rated R",
+   "url": "https://akitaonrails.com/2022/05/30/akitando-119-rant-aprendizado-na-beira-do-caos-rated-r/",
+   "data": "2022-05-30",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Cruzo caos, qualidade, Lean, Six Sigma e Agile para explicar por que não existe fórmula de sucesso."
+  }
+ ],
+ "Engenharia de software e web": [
+  {
+   "n": 21,
+   "titulo": "Quick and Clean",
+   "url": "https://akitaonrails.com/2007/02/21/quick-and-clean/",
+   "data": "2007-02-21",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A palestra de Chad Fowler sustenta que Ruby e Rails aceleram bons programadores, mas não corrigem código ruim."
+  },
+  {
+   "n": 78,
+   "titulo": "Conversando com Chris Wanstrath (Err the Blog/Github)",
+   "url": "https://akitaonrails.com/2008/04/21/conversando-com-chris-wanstrath-err-the-blog-github/",
+   "data": "2008-04-21",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Chris Wanstrath conta por que criou o GitHub para facilitar contribuições open source e revela a arquitetura por trás da plataforma, com Git, SSH, memcached, jobs em…"
+  },
+  {
+   "n": 389,
+   "titulo": "[Small Bites] Debugando um Controller pelo Console",
+   "url": "https://akitaonrails.com/2015/08/25/small-bites-debugando-um-controller-pelo-console/",
+   "data": "2015-08-25",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Para investigar um controller Rails complexo, o console pode simular login, CSRF, parâmetros e requests reais."
+  },
+  {
+   "n": 428,
+   "titulo": "Atualizando Meus Posts Antigos Sobre Uploads",
+   "url": "https://akitaonrails.com/2016/07/28/atualizando-meus-posts-antigos-sobre-uploads/",
+   "data": "2016-07-28",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Atualizei minhas recomendações de upload: Cloudinary com Attachinary simplifica direct upload e processamento de imagens, enquanto um CDN como o CloudFront deve servir…"
+  },
+  {
+   "n": 461,
+   "titulo": "Ex Manga Downloadr - Parte 7: Lidando Corretamente com Grandes Coleções",
+   "url": "https://akitaonrails.com/2017/06/16/ex-manga-downloadr-parte-7-lidando-com-grandes-colecoes/",
+   "data": "2017-06-16",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Depois de o Flow levar mais de 3 minutos, troquei-o por Task.async_stream e recuperei os tempos anteriores."
+  },
+  {
+   "n": 466,
+   "titulo": "A Solução de Upload Nativa do Rails 5.2: ActiveStorage",
+   "url": "https://akitaonrails.com/2017/07/07/a-solucao-de-upload-nativa-do-rails-5-2-activestorage/",
+   "data": "2017-07-07",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "O ActiveStorage organiza upload, transformação e entrega de arquivos, mas ainda exige escolhas de infraestrutura."
+  },
+  {
+   "n": 541,
+   "titulo": "[Akitando] #55 - Refletindo sobre RESOLUÇÃO de Problemas | O bug do Premiere",
+   "url": "https://akitaonrails.com/2019/07/16/akitando-55-refletindo-sobre-resolucao-de-problemas-o-bug-do-premiere/",
+   "data": "2019-07-16",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Depois de travar o Premiere durante uma edição pesada, Fabio investiga o problema e encontra uma saída sem trocar de hardware, sistema ou ferramenta."
+  },
+  {
+   "n": 200,
+   "titulo": "Você já está usando ETAGs, certo?",
+   "url": "https://akitaonrails.com/2010/05/25/voce-ja-esta-usando-etags-certo/",
+   "data": "2010-05-25",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "ETAGs fizeram um teste Rails cair de 9ms para 5ms ao evitar a renderização repetida, mas o autor ressalta o custo de consultar o banco e relata um teste frustrante com…"
+  },
+  {
+   "n": 383,
+   "titulo": "Dynamic Site as fast as a Static Generated One with Raptor",
+   "url": "https://akitaonrails.com/2015/05/20/dynamic-site-as-fast-as-a-static-generated-one-with-raptor/",
+   "data": "2015-05-20",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Uma aplicação Rails dinâmica chegou a quase 7.300 requests em 60 segundos, com média de 20 ms no Heroku usando Etags, Memcached e Passenger 5."
+  },
+  {
+   "n": 388,
+   "titulo": "[Small Bites] Adicionando um CDN ao seu site (a forma fácil!)",
+   "url": "https://akitaonrails.com/2015/08/25/small-bites-adicionando-um-cdn-ao-seu-site-a-forma-facil/",
+   "data": "2015-08-25",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Com o Asset Pipeline, adicionar CloudFront a uma aplicação Rails exige criar a distribuição, apontar a origem e liberar o header Origin."
+  },
+  {
+   "n": 703,
+   "titulo": "Enviando Emails sem Spammar | Bastidores do The M.Akita Chronicles",
+   "url": "https://akitaonrails.com/2026/02/17/enviando-emails-sem-spammar-bastidores-do-the-m-akita-chronicles/",
+   "data": "2026-02-17",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Um pipeline de emails com SES evita duplicatas distinguindo rejeições de estados ambíguos: claiming atômico, estados terminais e status unknown."
+  },
+  {
+   "n": 704,
+   "titulo": "Web Scrapping em 2026 | Bastidores do The M.Akita Chronicles",
+   "url": "https://akitaonrails.com/2026/02/18/web-scrapping-em-2026-bastidores-do-the-m-akita-chronicles/",
+   "data": "2026-02-18",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "O scraping saiu de Net::HTTP e chegou ao Chromium com Ferrum e stealth patches para SPAs e sites protegidos."
+  },
+  {
+   "n": 710,
+   "titulo": "Discord como Admin Panel | Bastidores do The M.Akita Chronicles",
+   "url": "https://akitaonrails.com/2026/02/20/discord-como-admin-panel-bastidores-do-the-m-akita-chronicles/",
+   "data": "2026-02-20",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Um bot Discord substituiu o admin web para curadoria, jobs, custos e perguntas à IA."
+  },
+  {
+   "n": 771,
+   "titulo": "Fiz o Fable 5 analisar código do TikTok, Clash of Kings e Gov.br - Entendendo Fingerprint",
+   "url": "https://akitaonrails.com/2026/07/08/fable-5-analisar-codigo-tiktok-clash-of-kings-govbr-fingerprint/",
+   "data": "2026-07-08",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Uma análise estática, feita com o Fable 5, compara o fingerprint opaco do TikTok, o UUID persistente do Clash of Kings e os cuidados de privacidade do gov.br, com…"
+  }
+ ],
+ "Ferramentas e Linux": [
+  {
+   "n": 298,
+   "titulo": "[#IF] Rotação de Logs em Apps Rails",
+   "url": "https://akitaonrails.com/2013/06/28/if-rotacao-de-logs-em-apps-rails/",
+   "data": "2013-06-28",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "No Rails 3, o Logger pode rotacionar logs automaticamente, mantendo até cinco arquivos de 100 MB e evitando discos cheios."
+  },
+  {
+   "n": 542,
+   "titulo": "[Akitando] #56 - Falando um pouco de MAC, LINUX e WINDOWS | Qual eu devo escolher?",
+   "url": "https://akitaonrails.com/2019/07/24/akitando-56-falando-um-pouco-de-mac-linux-e-windows-qual-eu-devo-escolher/",
+   "data": "2019-07-24",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Fabio compara Linux, macOS e Windows pela história e pela experiência de desenvolvimento."
+  },
+  {
+   "n": 618,
+   "titulo": "[Akitando] #129 - Apanhando do Gentoo | Melhor Linux???",
+   "url": "https://akitaonrails.com/2022/10/11/akitando-129-apanhando-do-gentoo-melhor-linux/",
+   "data": "2022-10-11",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Akita instala Gentoo numa máquina virtual, compila o sistema e enfrenta erros causados pela configuração e pela falta de RAM."
+  },
+  {
+   "n": 670,
+   "titulo": "Como Contribuir no Blog do AkitaOnRails usando Docker",
+   "url": "https://akitaonrails.com/2025/08/29/como-contribuir-no-blog-do-akitaonrails-usando-docker/",
+   "data": "2025-08-29",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Mostro como contribuir com o blog usando apenas Docker e Docker Compose, sem instalar Hugo, Go ou Ruby localmente."
+  },
+  {
+   "n": 708,
+   "titulo": "SQLite + Kamal: Deploy de Rails sem Drama | Bastidores do The M.Akita Chronicles",
+   "url": "https://akitaonrails.com/2026/02/20/sqlite-kamal-deploy-de-rails-sem-drama-bastidores-do-the-m-akita-chronicles/",
+   "data": "2026-02-20",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Rails 8, SQLite, SolidQueue, SolidCache e Kamal colocaram uma aplicação completa num VPS de US$12 por mês."
+  },
+  {
+   "n": 603,
+   "titulo": "[Akitando] #114 - O Melhor Setup Dev com Arch e WSL2",
+   "url": "https://akitaonrails.com/2022/02/15/akitando-114-o-melhor-setup-dev-com-arch-e-wsl2/",
+   "data": "2022-02-15",
+   "situacao": "Datado",
+   "tipo": "aula",
+   "por_que": "Akita configura um ambiente de desenvolvimento web com Arch Linux no WSL2, ferramentas modernas e discos virtuais VHDX compartilhados entre distribuições, aproveitando…",
+   "aviso": "Datado: confira se ainda vale hoje antes de aplicar."
+  }
+ ],
+ "Ruby, Rails e Elixir": [
+  {
+   "n": 6,
+   "titulo": "Entrevista com Yukihiro Matsumoto: parte I",
+   "url": "https://akitaonrails.com/2006/10/09/entrevista-com-yukihiro-matsumoto-parte-i/",
+   "data": "2006-10-09",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Matz explica por que Ruby privilegia harmonia, liberdade de escolha e código conciso em vez de uma linguagem perfeita."
+  },
+  {
+   "n": 7,
+   "titulo": "Entrevista com Yukihiro Matsumoto: parte II",
+   "url": "https://akitaonrails.com/2006/10/14/entrevista-com-yukihiro-matsumoto-parte-ii/",
+   "data": "2006-10-14",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Matz mostra como Ruby usa métodos dinâmicos, proxies, callbacks e mix-ins para adaptar bibliotecas e manter o código conciso."
+  },
+  {
+   "n": 12,
+   "titulo": "Entrevista com Yukihiro Matsumoto: parte III",
+   "url": "https://akitaonrails.com/2006/11/07/entrevista-com-yukihiro-matsumoto-parte-iii/",
+   "data": "2006-11-07",
+   "situacao": "Atemporal",
+   "tipo": "referencia",
+   "por_que": "Matz explica como blocos e fechamentos em Ruby abstraem os detalhes dos loops, permitem definir diferentes formas de iteração e customizar métodos, além de capturar e…"
+  },
+  {
+   "n": 49,
+   "titulo": "Ruby Symbols",
+   "url": "https://akitaonrails.com/2007/11/26/ruby-symbols/",
+   "data": "2007-11-26",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Símbolos Ruby funcionam bem como identificadores reutilizáveis, evitando duplicação de strings."
+  },
+  {
+   "n": 64,
+   "titulo": "Tradução: De quem é essa variável, afinal?",
+   "url": "https://akitaonrails.com/2008/02/11/tradu-o-de-quem-essa-vari-vel-afinal/",
+   "data": "2008-02-11",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A tradução compara a ligação de variáveis de instância em Java, Smalltalk e Ruby, do compilador aos bytecodes."
+  },
+  {
+   "n": 75,
+   "titulo": "Off Topic: Nunca confie no TIOBE",
+   "url": "https://akitaonrails.com/2008/04/13/off-topic-nunca-confie-no-tiobe/",
+   "data": "2008-04-13",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Ao examinar a fórmula do TIOBE, o autor mostra como hits de buscadores, duplicatas e ruído distorcem a medida."
+  },
+  {
+   "n": 246,
+   "titulo": "Páginas Estáticas no Rails",
+   "url": "https://akitaonrails.com/2011/11/11/paginas-estaticas-no-rails/",
+   "data": "2011-11-11",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "No Rails, uma rota dinâmica e uma única action eliminam matches repetidos no routes.rb e métodos vazios no controller, mapeando /page/hello diretamente para sua view."
+  },
+  {
+   "n": 268,
+   "titulo": "Ruby é Belo? O Que é Beleza?",
+   "url": "https://akitaonrails.com/2012/09/02/ruby-e-belo-o-que-e-beleza/",
+   "data": "2012-09-02",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "A partir de uma palestra de Richard Seymour, o autor argumenta que beleza não é uma escolha entre forma e função: ela é sentida e depende de conhecimento e experiência."
+  },
+  {
+   "n": 434,
+   "titulo": "A Comunidade Ruby e a Reputação",
+   "url": "https://akitaonrails.com/2016/08/19/a-comunidade-ruby-e-a-reputacao/",
+   "data": "2016-08-19",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Defendo o Rails como uma stack opinativa que reduz complexidade e acelera a entrega."
+  },
+  {
+   "n": 545,
+   "titulo": "[Akitando] #59 - A História de Ruby on Rails | Por que deu certo?",
+   "url": "https://akitaonrails.com/2019/08/21/akitando-59-a-historia-de-ruby-on-rails-por-que-deu-certo/",
+   "data": "2019-08-21",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Fabio reconta a origem do Ruby on Rails e argumenta que seu sucesso veio da combinação de Ruby, convenções, testes, opinião forte e um ecossistema coeso, numa janela…"
+  },
+  {
+   "n": 324,
+   "titulo": "[Iniciante] Configurações de ambiente com Dotenv",
+   "url": "https://akitaonrails.com/2013/10/19/iniciante-configuracoes-de-ambiente-com-dotenv/",
+   "data": "2013-10-19",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "O autor mostra como usar dotenv-rails para separar configurações por ambiente no Rails, manter secrets fora do Git e configurar tokens diferentes para desenvolvimento e…"
+  },
+  {
+   "n": 772,
+   "titulo": "A Resposta sobre Bun em Rust que Andrew Kelly deveria ter feito",
+   "url": "https://akitaonrails.com/2026/07/09/resposta-sobre-bun-em-rust-que-andrew-kelly-deveria-ter-feito/",
+   "data": "2026-07-09",
+   "situacao": "Atual",
+   "tipo": "leitura",
+   "por_que": "Usei Claude Fable 5 e GPT 5.6 Sol como árbitros para comparar Rust e Zig no rewrite do Bun."
+  }
+ ],
+ "Ciência, filosofia e ideias": [
+  {
+   "n": 282,
+   "titulo": "[Off-Topic] Restrições são libertadoras: menos é mais",
+   "url": "https://akitaonrails.com/2013/04/01/off-topic-restricoes-sao-libertadoras-menos-e-mais/",
+   "data": "2013-04-01",
+   "situacao": "Atemporal",
+   "tipo": "leitura",
+   "por_que": "Restrições forçam escolhas, priorização e criatividade, enquanto a abundância pode acomodar e dispersar."
+  },
+  {
+   "n": 493,
+   "titulo": "[Akitando] #9 - 7 Recomendações de Shows para pessoas de Tech",
+   "url": "https://akitaonrails.com/2018/09/11/akitando-9-7-recomendacoes-de-shows-para-pessoas-de-tech/",
+   "data": "2018-09-11",
+   "situacao": "Atemporal",
+   "tipo": "aula",
+   "por_que": "Fabio Akita recomenda sete filmes, séries e documentários sobre a história da computação, de Turing aos anos 2000, e alerta: entretenimento ajuda a despertar interesse,…"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# [Prévia] Rubyconf Brasil 2015 - Call for Papers e Novo Formato!
+- **Fonte:** https://akitaonrails.com/2015/04/28/previa-rubyconf-brasil-2015-call-for-papers-e-novo-formato/ · **Data:** 28/04/2015 · **Situação em 2026:** Histórico · anúncio do novo formato da 8ª edição.
+- **O que é:** com ~1000 participantes e um terço a metade de iniciantes a cada ano, ficou difícil agradar a todos; ele divide o evento em um andar avançado (2 trilhas) e um "Open Floor" com ~10 trilhas, oficinas, cases e espaços patrocinados de conteúdo, aberto a Node.js, React, Elixir, Go e nuvem.
+- **Ideia útil para a LLM:** mude o "time que está ganhando" antes que o formato fique inviável; quando o público se divide em níveis muito diferentes, segmente a oferta em vez de tentar um meio-termo que não serve a ninguém. [A] Patrocínio que gera conteúdo (oficina, tutorial) vale mais que estande de marca. [A] Em 2015 ele já via o desenvolvedor web moderno como poliglota (não só Ruby). [A]

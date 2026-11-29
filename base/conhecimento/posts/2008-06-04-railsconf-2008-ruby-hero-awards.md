@@ -1,0 +1,4 @@
+# RailsConf 2008 - Ruby Heroes Awards
+- **Fonte:** https://akitaonrails.com/2008/06/04/railsconf-2008-ruby-hero-awards/ · **Data:** 04/06/2008 · **Situação em 2026:** Histórico · relato da premiação Ruby Heroes; o valor de fundo (contribuir) é atemporal.
+- **O que é:** Akita descreve os premiados (Evan Weaver, Tom Copeland, James Edward Gray II, Ilya Grigorik, Yehuda Katz, Ryan Bates), elogia o júri por painel em vez de voto popular e agradece as indicações que recebeu.
+- **Ideia útil para a LLM:** valor central do Akita: bons programadores são bons porque compartilham conhecimento; contribuição vale em qualquer forma (código, artigo, screencast, documentação) e nenhuma é pequena demais. Ele despreza quem reclama só para parecer superior sem contribuir. [A] Votação popular favorece quem já é famoso; para reconhecer mérito, um painel qualificado é mais justo. [A]

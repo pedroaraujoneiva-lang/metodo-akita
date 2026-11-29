@@ -1,0 +1,283 @@
+[
+ {
+  "n": 557,
+  "data": "2020-02-05",
+  "titulo": "[Akitando] #70 - Entendendo GIT | (não é um tutorial!)",
+  "url": "https://akitaonrails.com/2020/02/05/akitando-70-entendendo-git-nao-e-um-tutorial/",
+  "situacao": "Atemporal",
+  "tags": [
+   "controle-de-versao",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 10178,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/02/05/akitando-70-entendendo-git-nao-e-um-tutorial/index.md",
+  "slug": "akitando-70-entendendo-git-nao-e-um-tutorial"
+ },
+ {
+  "n": 561,
+  "data": "2020-03-18",
+  "titulo": "[Akitando] #74 - Emacs vs Java | Oracle vs Google",
+  "url": "https://akitaonrails.com/2020/03/18/akitando-74-emacs-vs-java-oracle-vs-google/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "java",
+   "leis-e-regulacao",
+   "akitando"
+  ],
+  "palavras": 5699,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/03/18/akitando-74-emacs-vs-java-oracle-vs-google/index.md",
+  "slug": "akitando-74-emacs-vs-java-oracle-vs-google"
+ },
+ {
+  "n": 569,
+  "data": "2020-06-04",
+  "titulo": "[Akitando] #80 - O Guia +Hardcore de Introdução à COMPUTAÇÃO",
+  "url": "https://akitaonrails.com/2020/06/04/akitando-80-o-guia-hardcore-de-introducao-a-computacao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia-da-computacao",
+   "retrocomputacao",
+   "tutoriais",
+   "akitando"
+  ],
+  "palavras": 14370,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/06/04/akitando-80-o-guia-hardcore-de-introducao-a-computacao/index.md",
+  "slug": "akitando-80-o-guia-hardcore-de-introducao-a-computacao"
+ },
+ {
+  "n": 575,
+  "data": "2020-10-23",
+  "titulo": "[Akitando] #86 - O Computador de Turing e Von Neumann | Por que calculadoras não são computadores?",
+  "url": "https://akitaonrails.com/2020/10/23/akitando-86-o-computador-de-turing-e-von-neumann-por-que-calculadoras-nao-sao-computadores/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia-da-computacao",
+   "historia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 8061,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/10/23/akitando-86-o-computador-de-turing-e-von-neumann-por-que-calculadoras-nao-sao-computadores/index.md",
+  "slug": "akitando-86-o-computador-de-turing-e-von-neumann-por-que-calculadoras-nao-sao-computadores"
+ },
+ {
+  "n": 576,
+  "data": "2020-11-27",
+  "titulo": "[Akitando] #87 Turing Complete, Emuladores e o Chip ARM M1",
+  "url": "https://akitaonrails.com/2020/11/27/akitando-87-turing-complete-emuladores-e-o-chip-arm-m1/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia-da-computacao",
+   "emulacao",
+   "hardware",
+   "akitando"
+  ],
+  "palavras": 4294,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/11/27/akitando-87-turing-complete-emuladores-e-o-chip-arm-m1/index.md",
+  "slug": "akitando-87-turing-complete-emuladores-e-o-chip-arm-m1"
+ },
+ {
+  "n": 580,
+  "data": "2021-01-20",
+  "titulo": "[Akitando] #91 - Qual a REAL diferença entre Arquivos Binário e Texto?? 🤔",
+  "url": "https://akitaonrails.com/2021/01/20/akitando-91-qual-a-real-diferenca-entre-arquivos-binario-e-texto/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 5872,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/01/20/akitando-91-qual-a-real-diferenca-entre-arquivos-binario-e-texto/index.md",
+  "slug": "akitando-91-qual-a-real-diferenca-entre-arquivos-binario-e-texto"
+ },
+ {
+  "n": 582,
+  "data": "2021-03-06",
+  "titulo": "[Akitando] #93 - Hello World Como Você Nunca Viu! | Entendendo C",
+  "url": "https://akitaonrails.com/2021/03/06/akitando-93-hello-world-como-voce-nunca-viu-entendendo-c/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 12892,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/03/06/akitando-93-hello-world-como-voce-nunca-viu-entendendo-c/index.md",
+  "slug": "akitando-93-hello-world-como-voce-nunca-viu-entendendo-c"
+ },
+ {
+  "n": 583,
+  "data": "2021-03-22",
+  "titulo": "[Akitando] #94 - O que vem DEPOIS do Hello World | Consertando meu C",
+  "url": "https://akitaonrails.com/2021/03/22/akitando-94-o-que-vem-depois-do-hello-world-consertando-meu-c/",
+  "situacao": "Atemporal",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 11096,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/03/22/akitando-94-o-que-vem-depois-do-hello-world-consertando-meu-c/index.md",
+  "slug": "akitando-94-o-que-vem-depois-do-hello-world-consertando-meu-c"
+ },
+ {
+  "n": 584,
+  "data": "2021-04-06",
+  "titulo": "[Akitando] #95 - Árvores: O Começo de TUDO | Estruturas de Dados e Algoritmos",
+  "url": "https://akitaonrails.com/2021/04/06/akitando-95-arvores-o-comeco-de-tudo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "ciencia-da-computacao",
+   "bancos-de-dados",
+   "akitando"
+  ],
+  "palavras": 11157,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/04/06/akitando-95-arvores-o-comeco-de-tudo/index.md",
+  "slug": "akitando-95-arvores-o-comeco-de-tudo"
+ },
+ {
+  "n": 585,
+  "data": "2021-04-20",
+  "titulo": "[Akitando] #96 - Estrada do Futuro em 1996 | Meus 19 Anos",
+  "url": "https://akitaonrails.com/2021/04/20/akitando-96-estrada-do-futuro-em-1996-meus-19-anos/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 6382,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/04/20/akitando-96-estrada-do-futuro-em-1996-meus-19-anos/index.md",
+  "slug": "akitando-96-estrada-do-futuro-em-1996-meus-19-anos"
+ },
+ {
+  "n": 586,
+  "data": "2021-05-13",
+  "titulo": "[Akitando] #97 - Só Precisamos de 640 kB de Memória? | 16-bits até 64-bits!",
+  "url": "https://akitaonrails.com/2021/05/13/akitando-97-so-precisamos-de-640-kb-de-memoria-16-bits-ate-64-bits/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia-da-computacao",
+   "historia-da-computacao",
+   "seguranca",
+   "akitando"
+  ],
+  "palavras": 8717,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/05/13/akitando-97-so-precisamos-de-640-kb-de-memoria-16-bits-ate-64-bits/index.md",
+  "slug": "akitando-97-so-precisamos-de-640-kb-de-memoria-16-bits-ate-64-bits"
+ },
+ {
+  "n": 590,
+  "data": "2021-07-06",
+  "titulo": "[Akitando #101] Tudo que Você Queria Saber Sobre Dispositivos de Armazenamento",
+  "url": "https://akitaonrails.com/2021/07/06/akitando-101-tudo-que-voce-queria-saber-sobre-dispositivos-de-armazenamento/",
+  "situacao": "Datado",
+  "tags": [
+   "armazenamento-e-backup",
+   "hardware",
+   "redes",
+   "akitando"
+  ],
+  "palavras": 7765,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/07/06/akitando-101-tudo-que-voce-queria-saber-sobre-dispositivos-de-armazenamento/index.md",
+  "slug": "akitando-101-tudo-que-voce-queria-saber-sobre-dispositivos-de-armazenamento"
+ },
+ {
+  "n": 591,
+  "data": "2021-07-20",
+  "titulo": "[Akitando] #102 - Entendendo Sistemas de Arquivos: FAT",
+  "url": "https://akitaonrails.com/2021/07/20/akitando-102-entendendo-sistemas-de-arquivos-fat/",
+  "situacao": "Atemporal",
+  "tags": [
+   "armazenamento-e-backup",
+   "algoritmos-e-estruturas-de-dados",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 5786,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/07/20/akitando-102-entendendo-sistemas-de-arquivos-fat/index.md",
+  "slug": "akitando-102-entendendo-sistemas-de-arquivos-fat"
+ },
+ {
+  "n": 592,
+  "data": "2021-08-03",
+  "titulo": "[Akitando] #103 - Todos os Sistemas de Arquivos: de FAT a ZFS",
+  "url": "https://akitaonrails.com/2021/08/03/akitando-103-todos-os-sistemas-de-arquivos-de-fat-a-zfs/",
+  "situacao": "Atemporal",
+  "tags": [
+   "armazenamento-e-backup",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 7177,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/08/03/akitando-103-todos-os-sistemas-de-arquivos-de-fat-a-zfs/index.md",
+  "slug": "akitando-103-todos-os-sistemas-de-arquivos-de-fat-a-zfs"
+ },
+ {
+  "n": 599,
+  "data": "2021-12-08",
+  "titulo": "[Akitando] #110 - Como fazer o Ingresso.com escalar? | Conceitos Intermediários de Web",
+  "url": "https://akitaonrails.com/2021/12/08/akitando-110-como-fazer-o-ingresso-com-escalar-conceitos-intermediarios-de-web/",
+  "situacao": "Atemporal",
+  "tags": [
+   "desenvolvimento-web",
+   "performance",
+   "sistemas-distribuidos",
+   "akitando"
+  ],
+  "palavras": 9322,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/12/08/akitando-110-como-fazer-o-ingresso-com-escalar-conceitos-intermediarios-de-web/index.md",
+  "slug": "akitando-110-como-fazer-o-ingresso-com-escalar-conceitos-intermediarios-de-web"
+ },
+ {
+  "n": 605,
+  "data": "2022-03-23",
+  "titulo": "[Akitando] #116 - De 5 Tera a 25 Giga | Compressão de Dados e Multimídia",
+  "url": "https://akitaonrails.com/2022/03/23/akitando-116-de-5-tera-a-25-giga-compressao-de-dados-e-multimidia/",
+  "situacao": "Atemporal",
+  "tags": [
+   "audio-e-video",
+   "algoritmos-e-estruturas-de-dados",
+   "akitando"
+  ],
+  "palavras": 12284,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/03/23/akitando-116-de-5-tera-a-25-giga-compressao-de-dados-e-multimidia/index.md",
+  "slug": "akitando-116-de-5-tera-a-25-giga-compressao-de-dados-e-multimidia"
+ },
+ {
+  "n": 606,
+  "data": "2022-04-15",
+  "titulo": "[Akitando] #117 - Linguagem Compilada vs Interpretada | Qual é melhor?",
+  "url": "https://akitaonrails.com/2022/04/15/akitando-117-linguagem-compilada-vs-interpretada-qual-e-melhor/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 12658,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/04/15/akitando-117-linguagem-compilada-vs-interpretada-qual-e-melhor/index.md",
+  "slug": "akitando-117-linguagem-compilada-vs-interpretada-qual-e-melhor"
+ },
+ {
+  "n": 607,
+  "data": "2022-05-09",
+  "titulo": "[Akitando] #118 - Fiz um servidor de \"SQL\"?? | Entendendo Banco de Dados",
+  "url": "https://akitaonrails.com/2022/05/09/akitando-118-fiz-um-servidor-de-sql-entendendo-banco-de-dados/",
+  "situacao": "Atemporal",
+  "tags": [
+   "bancos-de-dados",
+   "algoritmos-e-estruturas-de-dados",
+   "javascript",
+   "akitando"
+  ],
+  "palavras": 13316,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/05/09/akitando-118-fiz-um-servidor-de-sql-entendendo-banco-de-dados/index.md",
+  "slug": "akitando-118-fiz-um-servidor-de-sql-entendendo-banco-de-dados"
+ }
+]

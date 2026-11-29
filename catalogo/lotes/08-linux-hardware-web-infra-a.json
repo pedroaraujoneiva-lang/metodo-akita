@@ -1,0 +1,809 @@
+[
+ {
+  "n": 19,
+  "data": "2007-01-27",
+  "titulo": "Off Topic: \"Here's to the crazy ones ...\"",
+  "url": "https://akitaonrails.com/2007/01/27/off-topic-heres-to-the-crazy-ones/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "filosofia",
+   "negocios",
+   "off-topic"
+  ],
+  "palavras": 436,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/01/27/off-topic-heres-to-the-crazy-ones/index.md",
+  "slug": "off-topic-heres-to-the-crazy-ones"
+ },
+ {
+  "n": 23,
+  "data": "2007-03-14",
+  "titulo": "Off Topic: Um Desabafo",
+  "url": "https://akitaonrails.com/2007/03/14/off-topic-um-desabafo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "open-source",
+   "off-topic"
+  ],
+  "palavras": 2523,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/03/14/off-topic-um-desabafo/index.md",
+  "slug": "off-topic-um-desabafo"
+ },
+ {
+  "n": 24,
+  "data": "2007-04-14",
+  "titulo": "Off Topic: Seja Arrogante!",
+  "url": "https://akitaonrails.com/2007/04/14/off-topic-seja-arrogante/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "produtividade",
+   "off-topic"
+  ],
+  "palavras": 3228,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/04/14/off-topic-seja-arrogante/index.md",
+  "slug": "off-topic-seja-arrogante"
+ },
+ {
+  "n": 31,
+  "data": "2007-06-13",
+  "titulo": "Off Topic: Steve Jobs, Discurso em Stanford, 2005",
+  "url": "https://akitaonrails.com/2007/06/13/off-topic-steve-jobs-discurso-em-stanford-2005/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "filosofia",
+   "pessoal",
+   "off-topic"
+  ],
+  "palavras": 2362,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/06/13/off-topic-steve-jobs-discurso-em-stanford-2005/index.md",
+  "slug": "off-topic-steve-jobs-discurso-em-stanford-2005"
+ },
+ {
+  "n": 34,
+  "data": "2007-06-30",
+  "titulo": "Primeiro Aniversário",
+  "url": "https://akitaonrails.com/2007/06/30/primeiro-aniversario/",
+  "situacao": "Atemporal",
+  "tags": [
+   "pessoal",
+   "carreira",
+   "produtividade"
+  ],
+  "palavras": 864,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/06/30/primeiro-aniversario/index.md",
+  "slug": "primeiro-aniversario"
+ },
+ {
+  "n": 35,
+  "data": "2007-07-08",
+  "titulo": "Hanselminutes: Entrevista com David Hansson e Martin Fowler",
+  "url": "https://akitaonrails.com/2007/07/08/hanselminutes-entrevista-com-david-hansson-e-martin-fowler/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "desenvolvimento-web",
+   "frontend"
+  ],
+  "palavras": 3492,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/07/08/hanselminutes-entrevista-com-david-hansson-e-martin-fowler/index.md",
+  "slug": "hanselminutes-entrevista-com-david-hansson-e-martin-fowler"
+ },
+ {
+  "n": 56,
+  "data": "2008-01-01",
+  "titulo": "Conversando com Adrian Holovaty",
+  "url": "https://akitaonrails.com/2008/01/01/conversando-com-adrian-holovaty/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "desenvolvimento-web"
+  ],
+  "palavras": 4573,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/01/01/conversando-com-adrian-holovaty/index.md",
+  "slug": "conversando-com-adrian-holovaty"
+ },
+ {
+  "n": 59,
+  "data": "2008-01-19",
+  "titulo": "Off Topic: \"I am Legend\" - HORRÍVEL!",
+  "url": "https://akitaonrails.com/2008/01/19/off-topic-i-am-legend-horrvel/",
+  "situacao": "Pessoal",
+  "tags": [
+   "cinema-e-cultura-pop",
+   "reviews",
+   "off-topic"
+  ],
+  "palavras": 858,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/01/19/off-topic-i-am-legend-horrvel/index.md",
+  "slug": "off-topic-i-am-legend-horrvel"
+ },
+ {
+  "n": 65,
+  "data": "2008-02-18",
+  "titulo": "Conversando com Scott Hanselman",
+  "url": "https://akitaonrails.com/2008/02/18/conversando-com-scott-hanselman/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "microsoft",
+   "desenvolvimento-web"
+  ],
+  "palavras": 2553,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/18/chatting-with-scott-hanselman/index.md",
+  "slug": "conversando-com-scott-hanselman"
+ },
+ {
+  "n": 158,
+  "data": "2009-07-19",
+  "titulo": "[Off-Topic] Comprei meu primeiro Mac, e agora?",
+  "url": "https://akitaonrails.com/2009/07/19/off-topic-comprei-meu-primeiro-mac-e-agora/",
+  "situacao": "Datado",
+  "tags": [
+   "apple",
+   "ferramentas-de-desenvolvimento",
+   "aprendizado",
+   "off-topic"
+  ],
+  "palavras": 8030,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/19/off-topic-comprei-meu-primeiro-mac-e-agora/index.md",
+  "slug": "off-topic-comprei-meu-primeiro-mac-e-agora"
+ },
+ {
+  "n": 187,
+  "data": "2009-11-18",
+  "titulo": "Conversando com Luke Kanies",
+  "url": "https://akitaonrails.com/2009/11/18/conversando-com-luke-kanies/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "devops",
+   "automacao"
+  ],
+  "palavras": 2728,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/18/chatting-with-luke-kaines/index.md",
+  "slug": "conversando-com-luke-kanies"
+ },
+ {
+  "n": 188,
+  "data": "2009-11-18",
+  "titulo": "Conversando com Adam Jacob",
+  "url": "https://akitaonrails.com/2009/11/18/conversando-com-adam-jacob/",
+  "situacao": "Datado",
+  "tags": [
+   "entrevistas",
+   "devops",
+   "automacao"
+  ],
+  "palavras": 5385,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/18/chatting-with-adam-jacob/index.md",
+  "slug": "conversando-com-adam-jacob"
+ },
+ {
+  "n": 215,
+  "data": "2010-10-31",
+  "titulo": "[Off-Topic] Dicas de Mac para Palestrantes",
+  "url": "https://akitaonrails.com/2010/10/31/off-topic-dicas-de-mac-para-palestrantes/",
+  "situacao": "Histórico",
+  "tags": [
+   "comunicacao",
+   "apple",
+   "off-topic"
+  ],
+  "palavras": 1965,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/10/31/off-topic-dicas-de-mac-para-palestrantes/index.md",
+  "slug": "off-topic-dicas-de-mac-para-palestrantes"
+ },
+ {
+  "n": 222,
+  "data": "2011-02-20",
+  "titulo": "[Off-Topic] Desmistificando a Microsoft do \"Mal\"",
+  "url": "https://akitaonrails.com/2011/02/20/off-topic-desmistificando-a-microsoft-do-mal/",
+  "situacao": "Atemporal",
+  "tags": [
+   "leis-e-regulacao",
+   "microsoft",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 2368,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/02/20/off-topic-desmistificando-a-microsoft-do-mal/index.md",
+  "slug": "off-topic-desmistificando-a-microsoft-do-mal"
+ },
+ {
+  "n": 249,
+  "data": "2012-04-09",
+  "titulo": "Screencasts Liberados Gratuitamente!",
+  "url": "https://akitaonrails.com/2012/04/09/screencasts-liberados-gratuitamente/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 274,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/04/09/screencasts-liberados-gratuitamente/index.md",
+  "slug": "screencasts-liberados-gratuitamente"
+ },
+ {
+  "n": 252,
+  "data": "2012-04-20",
+  "titulo": "[Off-Topic] Comprei meu primeiro Mac, e agora? (Edição 2012)",
+  "url": "https://akitaonrails.com/2012/04/20/off-topic-comprei-meu-primeiro-mac-e-agora-edicao-2012/",
+  "situacao": "Datado",
+  "tags": [
+   "apple",
+   "produtividade",
+   "tutoriais",
+   "off-topic"
+  ],
+  "palavras": 1267,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/04/20/off-topic-comprei-meu-primeiro-mac-e-agora-edicao-2012/index.md",
+  "slug": "off-topic-comprei-meu-primeiro-mac-e-agora-edicao-2012"
+ },
+ {
+  "n": 253,
+  "data": "2012-05-08",
+  "titulo": "[Off-Topic] Lendo com legendas sobre Kanjis em páginas japonesas",
+  "url": "https://akitaonrails.com/2012/05/08/lendo-com-legendas-sobre-kanjis-em-paginas-japonesas/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "ferramentas-de-desenvolvimento",
+   "off-topic"
+  ],
+  "palavras": 614,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/05/08/off-topic-reading-with-subtitles-over-kanjis-in-japanese-webpages/index.md",
+  "slug": "lendo-com-legendas-sobre-kanjis-em-paginas-japonesas"
+ },
+ {
+  "n": 282,
+  "data": "2013-04-01",
+  "titulo": "[Off-Topic] Restrições são libertadoras: menos é mais",
+  "url": "https://akitaonrails.com/2013/04/01/off-topic-restricoes-sao-libertadoras-menos-e-mais/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "produtividade",
+   "off-topic"
+  ],
+  "palavras": 927,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/04/01/off-topic-restricoes-sao-libertadoras-menos-e-mais/index.md",
+  "slug": "off-topic-restricoes-sao-libertadoras-menos-e-mais"
+ },
+ {
+  "n": 348,
+  "data": "2014-07-06",
+  "titulo": "[Off-Topic] Alguém importante deixou a comunidade! E agora??",
+  "url": "https://akitaonrails.com/2014/07/06/off-topic-alguem-importante-deixou-a-comunidade-e-agora/",
+  "situacao": "Atemporal",
+  "tags": [
+   "open-source",
+   "filosofia",
+   "gestao",
+   "off-topic"
+  ],
+  "palavras": 2535,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/06/off-topic-alguem-importante-deixou-a-comunidade-e-agora/index.md",
+  "slug": "off-topic-alguem-importante-deixou-a-comunidade-e-agora"
+ },
+ {
+  "n": 352,
+  "data": "2014-07-28",
+  "titulo": "[Small Bites] Vagrant + Ubuntu 14.04 + Chef Solo",
+  "url": "https://akitaonrails.com/2014/07/28/small-bites-vagrant-ubuntu-14-04-chef-solo/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "devops",
+   "linux",
+   "automacao"
+  ],
+  "palavras": 941,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/28/small-bites-vagrant-ubuntu-14-04-chef-solo/index.md",
+  "slug": "small-bites-vagrant-ubuntu-14-04-chef-solo"
+ },
+ {
+  "n": 353,
+  "data": "2014-07-31",
+  "titulo": "[Small Bites] IDEs e Editores, como escolher?",
+  "url": "https://akitaonrails.com/2014/07/31/small-bites-ides-e-editores-como-escolher/",
+  "situacao": "Datado",
+  "tags": [
+   "ferramentas-de-desenvolvimento",
+   "produtividade"
+  ],
+  "palavras": 4021,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/31/small-bites-ides-e-editores-como-escolher/index.md",
+  "slug": "small-bites-ides-e-editores-como-escolher"
+ },
+ {
+  "n": 392,
+  "data": "2015-10-13",
+  "titulo": "Novo Layout (versão 2015)",
+  "url": "https://akitaonrails.com/2015/10/13/novo-layout-versao-2015/",
+  "situacao": "Datado",
+  "tags": [
+   "blog",
+   "produtividade"
+  ],
+  "palavras": 417,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/13/novo-layout-versao-2015/index.md",
+  "slug": "novo-layout-versao-2015"
+ },
+ {
+  "n": 397,
+  "data": "2015-11-10",
+  "titulo": "Situação Brasil: No Macs for the Rest of Us",
+  "url": "https://akitaonrails.com/2015/11/10/situacao-brasil-no-macs-for-the-rest-of-us/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "apple",
+   "hardware",
+   "off-topic"
+  ],
+  "palavras": 2711,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/10/situacao-brasil-no-macs-for-the-rest-of-us/index.md",
+  "slug": "situacao-brasil-no-macs-for-the-rest-of-us"
+ },
+ {
+  "n": 417,
+  "data": "2016-03-31",
+  "titulo": "[Off-Topic] Uma Nova Era para a Microsoft",
+  "url": "https://akitaonrails.com/2016/03/31/off-topic-uma-nova-era-para-a-microsoft/",
+  "situacao": "Datado",
+  "tags": [
+   "microsoft",
+   "ferramentas-de-desenvolvimento",
+   "mercado-de-tecnologia",
+   "off-topic"
+  ],
+  "palavras": 2125,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/03/31/off-topic-uma-nova-era-para-a-microsoft/index.md",
+  "slug": "off-topic-uma-nova-era-para-a-microsoft"
+ },
+ {
+  "n": 418,
+  "data": "2016-04-12",
+  "titulo": "O Ano do Linux no Desktop, pela Microsoft??",
+  "url": "https://akitaonrails.com/2016/04/12/o-ano-do-linux-no-desktop-pela-microsoft/",
+  "situacao": "Datado",
+  "tags": [
+   "microsoft",
+   "linux",
+   "ferramentas-de-desenvolvimento",
+   "off-topic"
+  ],
+  "palavras": 1452,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/04/12/the-year-of-linux-on-the-desktop-by-microsoft/index.md",
+  "slug": "o-ano-do-linux-no-desktop-pela-microsoft"
+ },
+ {
+  "n": 420,
+  "data": "2016-04-22",
+  "titulo": "[Off-Topic] Software Livre: Exercício de CAPITALISMO",
+  "url": "https://akitaonrails.com/2016/04/22/off-topic-software-livre-exercicio-de-capitalismo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "open-source",
+   "economia",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 2383,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/04/22/off-topic-software-livre-exercicio-de-capitalismo/index.md",
+  "slug": "off-topic-software-livre-exercicio-de-capitalismo"
+ },
+ {
+  "n": 427,
+  "data": "2016-07-26",
+  "titulo": "O Ano do Linux no Desktop - Está Usável!",
+  "url": "https://akitaonrails.com/2016/07/26/o-ano-do-linux-no-desktop-esta-usavel/",
+  "situacao": "Datado",
+  "tags": [
+   "microsoft",
+   "linux",
+   "ferramentas-de-desenvolvimento",
+   "off-topic"
+  ],
+  "palavras": 1321,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/07/26/the-year-of-linux-on-the-desktop-it-s-usable/index.md",
+  "slug": "o-ano-do-linux-no-desktop-esta-usavel"
+ },
+ {
+  "n": 428,
+  "data": "2016-07-28",
+  "titulo": "Atualizando Meus Posts Antigos Sobre Uploads",
+  "url": "https://akitaonrails.com/2016/07/28/atualizando-meus-posts-antigos-sobre-uploads/",
+  "situacao": "Datado",
+  "tags": [
+   "cloud",
+   "desenvolvimento-web"
+  ],
+  "palavras": 1655,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/07/28/updating-my-old-posts-on-uploads/index.md",
+  "slug": "atualizando-meus-posts-antigos-sobre-uploads"
+ },
+ {
+  "n": 430,
+  "data": "2016-08-09",
+  "titulo": "Moving away from Slack into Rocket.chat. Good Enough.",
+  "url": "https://akitaonrails.com/2016/08/09/moving-away-from-slack-into-rocket-chat-good-enough/",
+  "situacao": "Pessoal",
+  "tags": [
+   "reviews",
+   "devops",
+   "bancos-de-dados"
+  ],
+  "palavras": 3587,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/09/moving-away-from-slack-into-rocket-chat-good-enough/index.md",
+  "slug": "moving-away-from-slack-into-rocket-chat-good-enough"
+ },
+ {
+  "n": 432,
+  "data": "2016-08-12",
+  "titulo": "Hackeando o Mattermost Team Edition",
+  "url": "https://akitaonrails.com/2016/08/12/hackeando-o-mattermost-team-edition/",
+  "situacao": "Datado",
+  "tags": [
+   "bancos-de-dados",
+   "automacao"
+  ],
+  "palavras": 597,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/12/hacking-mattermost-team-edition/index.md",
+  "slug": "hackeando-o-mattermost-team-edition"
+ },
+ {
+  "n": 433,
+  "data": "2016-08-13",
+  "titulo": "Escolhendo MatterMost no lugar de Rocket.chat e Slack",
+  "url": "https://akitaonrails.com/2016/08/13/escolhendo-mattermost-no-lugar-de-rocket-chat-e-slack/",
+  "situacao": "Pessoal",
+  "tags": [
+   "reviews",
+   "containers"
+  ],
+  "palavras": 2270,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/13/choosing-mattermost-over-rocket-chat-and-slack/index.md",
+  "slug": "escolhendo-mattermost-no-lugar-de-rocket-chat-e-slack"
+ },
+ {
+  "n": 435,
+  "data": "2016-09-21",
+  "titulo": "Ubuntu 16.04 LTS Xenial no Vagrant com Vmware Fusion",
+  "url": "https://akitaonrails.com/2016/09/21/ubuntu-16-04-lts-xenial-no-vagrant-com-vmware-fusion/",
+  "situacao": "Obsoleto",
+  "tags": [
+   "linux",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 812,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/09/21/ubuntu-16-04-lts-xenial-on-vagrant-on-vmware-fusion/index.md",
+  "slug": "ubuntu-16-04-lts-xenial-no-vagrant-com-vmware-fusion"
+ },
+ {
+  "n": 449,
+  "data": "2017-01-06",
+  "titulo": "Customizando o Fedora 25 para Desenvolvedores",
+  "url": "https://akitaonrails.com/2017/01/06/customizando-o-fedora-25-para-desenvolvedores/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 2012,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/01/06/customizing-fedora-25-for-developers/index.md",
+  "slug": "customizando-o-fedora-25-para-desenvolvedores"
+ },
+ {
+  "n": 450,
+  "data": "2017-01-10",
+  "titulo": "Arch Linux: A Melhor Distro de Todas",
+  "url": "https://akitaonrails.com/2017/01/10/arch-linux-a-melhor-distro-de-todas/",
+  "situacao": "Pessoal",
+  "tags": [
+   "linux",
+   "reviews"
+  ],
+  "palavras": 2773,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/01/10/arch-linux-best-distro-ever/index.md",
+  "slug": "arch-linux-a-melhor-distro-de-todas"
+ },
+ {
+  "n": 451,
+  "data": "2017-01-12",
+  "titulo": "Off-Topic: Por que Estamos Todos Migrando para Longe da Apple?",
+  "url": "https://akitaonrails.com/2017/01/12/off-topic-por-que-estamos-todos-migrando-para-longe-da-apple/",
+  "situacao": "Pessoal",
+  "tags": [
+   "apple",
+   "mercado-de-tecnologia",
+   "pessoal",
+   "off-topic"
+  ],
+  "palavras": 1874,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/01/12/off-topic-why-are-we-all-moving-away-from-apple/index.md",
+  "slug": "off-topic-por-que-estamos-todos-migrando-para-longe-da-apple"
+ },
+ {
+  "n": 453,
+  "data": "2017-01-31",
+  "titulo": "Do MacBook Pro para o Dell XPS: Arch Linux para Usuários Criativos",
+  "url": "https://akitaonrails.com/2017/01/31/do-macbook-pro-para-o-dell-xps-arch-linux-para-usuarios-criativos/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "apple",
+   "hardware"
+  ],
+  "palavras": 2706,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/01/31/from-the-macbook-pro-to-the-dell-xps-arch-linux-for-creative-pro-users/index.md",
+  "slug": "do-macbook-pro-para-o-dell-xps-arch-linux-para-usuarios-criativos"
+ },
+ {
+  "n": 455,
+  "data": "2017-03-14",
+  "titulo": "Habilitando a GPU Optimus NVIDIA no Dell XPS 15 com Linux (até na Bateria)",
+  "url": "https://akitaonrails.com/2017/03/14/habilitando-a-gpu-optimus-nvidia-no-dell-xps-15-com-linux/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "hardware"
+  ],
+  "palavras": 1077,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/03/14/enabling-optimus-nvidia-gpu-on-the-dell-xps-15-with-linux-even-on-battery/index.md",
+  "slug": "habilitando-a-gpu-optimus-nvidia-no-dell-xps-15-com-linux"
+ },
+ {
+  "n": 462,
+  "data": "2017-06-21",
+  "titulo": "Começando com Blender",
+  "url": "https://akitaonrails.com/2017/06/21/comecando-com-blender/",
+  "situacao": "Datado",
+  "tags": [
+   "tutoriais",
+   "aprendizado",
+   "audio-e-video",
+   "off-topic"
+  ],
+  "palavras": 1864,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/21/starting-with-blender/index.md",
+  "slug": "comecando-com-blender"
+ },
+ {
+  "n": 472,
+  "data": "2017-10-24",
+  "titulo": "Substituindo rvm, rbenv, nvm e outros pelo asdf",
+  "url": "https://akitaonrails.com/2017/10/24/substituindo-rvm-rbenv-nvm-e-outros-pelo-asdf/",
+  "situacao": "Datado",
+  "tags": [
+   "ferramentas-de-desenvolvimento",
+   "automacao"
+  ],
+  "palavras": 544,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/10/24/replacing-rvm-rbenv-nvm-etc-for-asdf/index.md",
+  "slug": "substituindo-rvm-rbenv-nvm-e-outros-pelo-asdf"
+ },
+ {
+  "n": 477,
+  "data": "2017-11-21",
+  "titulo": "Da Microsoft para a Apple e de Volta",
+  "url": "https://akitaonrails.com/2017/11/21/da-microsoft-para-a-apple-e-de-volta/",
+  "situacao": "Datado",
+  "tags": [
+   "apple",
+   "microsoft",
+   "hardware"
+  ],
+  "palavras": 5891,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/11/21/from-microsoft-to-apple-and-back-again/index.md",
+  "slug": "da-microsoft-para-a-apple-e-de-volta"
+ },
+ {
+  "n": 482,
+  "data": "2018-04-29",
+  "titulo": "Rodando Arch Linux sobre o Windows 10!",
+  "url": "https://akitaonrails.com/2018/04/29/rodando-arch-linux-sobre-o-windows-10/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "microsoft",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 1904,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/04/29/running-arch-linux-over-windows-10/index.md",
+  "slug": "rodando-arch-linux-sobre-o-windows-10"
+ },
+ {
+  "n": 492,
+  "data": "2018-09-06",
+  "titulo": "[Akitando] #8 - Procure o que você Ama ... SÓ QUE NÃO!",
+  "url": "https://akitaonrails.com/2018/09/06/akitando-8-procure-o-que-voce-ama-so-que-nao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "produtividade",
+   "psicologia",
+   "akitando"
+  ],
+  "palavras": 3327,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/06/akitando-8-procure-o-que-voce-ama-so-que-nao/index.md",
+  "slug": "akitando-8-procure-o-que-voce-ama-so-que-nao"
+ },
+ {
+  "n": 497,
+  "data": "2018-09-25",
+  "titulo": "[Akitando] #13 - Consertando Justice League",
+  "url": "https://akitaonrails.com/2018/09/25/akitando-13-consertando-justice-league/",
+  "situacao": "Pessoal",
+  "tags": [
+   "cinema-e-cultura-pop",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 1664,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/25/akitando-13-consertando-justice-league/index.md",
+  "slug": "akitando-13-consertando-justice-league"
+ },
+ {
+  "n": 498,
+  "data": "2018-09-27",
+  "titulo": "[Akitando] #14 - Consertando The Last Jedi",
+  "url": "https://akitaonrails.com/2018/09/27/akitando-14-consertando-the-last-jedi/",
+  "situacao": "Pessoal",
+  "tags": [
+   "cinema-e-cultura-pop",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 1792,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/27/akitando-14-consertando-the-last-jedi/index.md",
+  "slug": "akitando-14-consertando-the-last-jedi"
+ },
+ {
+  "n": 515,
+  "data": "2018-11-29",
+  "titulo": "[Akitando] #30 - Minha Máquina do Tempo | Meus Sites de Anime",
+  "url": "https://akitaonrails.com/2018/11/29/akitando-30-minha-maquina-do-tempo-meus-sites-de-anime/",
+  "situacao": "Pessoal",
+  "tags": [
+   "retrocomputacao",
+   "anime-e-manga",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 3086,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/11/29/akitando-30-minha-maquina-do-tempo-meus-sites-de-anime/index.md",
+  "slug": "akitando-30-minha-maquina-do-tempo-meus-sites-de-anime"
+ },
+ {
+  "n": 533,
+  "data": "2019-04-10",
+  "titulo": "[Akitando] #47 - Entendendo \"Devops\" para Iniciantes em Programação (Parte 1) | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/04/10/akitando-47-entendendo-devops-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40/",
+  "situacao": "Datado",
+  "tags": [
+   "devops",
+   "automacao",
+   "cloud",
+   "akitando"
+  ],
+  "palavras": 7753,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/04/10/akitando-47-entendendo-devops-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40/index.md",
+  "slug": "akitando-47-entendendo-devops-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40"
+ },
+ {
+  "n": 534,
+  "data": "2019-04-17",
+  "titulo": "[Akitando] #48 - Entendendo \"Devops\" para Iniciantes em Programação (Parte 2) | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/04/17/akitando-48-entendendo-devops-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40/",
+  "situacao": "Datado",
+  "tags": [
+   "devops",
+   "containers",
+   "cloud",
+   "akitando"
+  ],
+  "palavras": 6529,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/04/17/akitando-48-entendendo-devops-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40/index.md",
+  "slug": "akitando-48-entendendo-devops-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40"
+ },
+ {
+  "n": 540,
+  "data": "2019-07-12",
+  "titulo": "[Akitando] #54 - O Guia DEFINITIVO de UBUNTU para Devs Iniciantes",
+  "url": "https://akitaonrails.com/2019/07/12/akitando-54-o-guia-definitivo-de-ubuntu-para-devs-iniciantes/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "ferramentas-de-desenvolvimento",
+   "tutoriais",
+   "akitando"
+  ],
+  "palavras": 13231,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/07/12/akitando-54-o-guia-definitivo-de-ubuntu-para-devs-iniciantes/index.md",
+  "slug": "akitando-54-o-guia-definitivo-de-ubuntu-para-devs-iniciantes"
+ },
+ {
+  "n": 542,
+  "data": "2019-07-24",
+  "titulo": "[Akitando] #56 - Falando um pouco de MAC, LINUX e WINDOWS | Qual eu devo escolher?",
+  "url": "https://akitaonrails.com/2019/07/24/akitando-56-falando-um-pouco-de-mac-linux-e-windows-qual-eu-devo-escolher/",
+  "situacao": "Datado",
+  "tags": [
+   "apple",
+   "microsoft",
+   "linux",
+   "akitando"
+  ],
+  "palavras": 9615,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/07/24/akitando-56-falando-um-pouco-de-mac-linux-e-windows-qual-eu-devo-escolher/index.md",
+  "slug": "akitando-56-falando-um-pouco-de-mac-linux-e-windows-qual-eu-devo-escolher"
+ },
+ {
+  "n": 544,
+  "data": "2019-08-07",
+  "titulo": "[Akitando] #58 - Aniversário de UM ANO!! | Bastidores do Canal",
+  "url": "https://akitaonrails.com/2019/08/07/akitando-58-aniversario-de-um-ano-bastidores-do-canal/",
+  "situacao": "Pessoal",
+  "tags": [
+   "blog",
+   "audio-e-video",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 4415,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/08/07/akitando-58-aniversario-de-um-ano-bastidores-do-canal/index.md",
+  "slug": "akitando-58-aniversario-de-um-ano-bastidores-do-canal"
+ },
+ {
+  "n": 546,
+  "data": "2019-09-04",
+  "titulo": "[Akitando] #60 - Entendendo WSL 2 | E uma curta história sobre Windows NT",
+  "url": "https://akitaonrails.com/2019/09/04/akitando-60-entendendo-wsl-2-e-uma-curta-historia-sobre-windows-nt/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "microsoft",
+   "ferramentas-de-desenvolvimento",
+   "akitando"
+  ],
+  "palavras": 13009,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/09/04/akitando-60-entendendo-wsl-2-e-uma-curta-historia-sobre-windows-nt/index.md",
+  "slug": "akitando-60-entendendo-wsl-2-e-uma-curta-historia-sobre-windows-nt"
+ },
+ {
+  "n": 548,
+  "data": "2019-09-26",
+  "titulo": "[Akitando] #62 - Aprendendo \"Fotografês\" | Brinquedos de Miami",
+  "url": "https://akitaonrails.com/2019/09/26/akitando-62-aprendendo-fotografes-brinquedos-de-miami/",
+  "situacao": "Datado",
+  "tags": [
+   "audio-e-video",
+   "hardware",
+   "akitando"
+  ],
+  "palavras": 6473,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/09/26/akitando-62-aprendendo-fotografes-brinquedos-de-miami/index.md",
+  "slug": "akitando-62-aprendendo-fotografes-brinquedos-de-miami"
+ },
+ {
+  "n": 560,
+  "data": "2020-03-04",
+  "titulo": "[Akitando] #73 - RANT: A Realidade do \"Software Livre\"",
+  "url": "https://akitaonrails.com/2020/03/04/akitando-73-rant-a-realidade-do-software-livre/",
+  "situacao": "Datado",
+  "tags": [
+   "open-source",
+   "leis-e-regulacao",
+   "negocios",
+   "akitando"
+  ],
+  "palavras": 7100,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/03/04/akitando-73-rant-a-realidade-do-software-livre/index.md",
+  "slug": "akitando-73-rant-a-realidade-do-software-livre"
+ }
+]

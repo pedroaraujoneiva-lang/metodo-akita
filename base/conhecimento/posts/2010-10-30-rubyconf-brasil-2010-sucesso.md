@@ -1,0 +1,4 @@
+# RubyConf Brasil 2010 - Sucesso!
+- **Fonte:** https://akitaonrails.com/2010/10/30/rubyconf-brasil-2010-sucesso/ · **Data:** 30/10/2010 · **Situação em 2026:** Histórico · retrospectiva da primeira RubyConf Brasil (700+ pessoas).
+- **O que é:** balanço do evento: troca de local (Frei Caneca, mais central, menor), call for papers aberto que elevou o nível técnico, custos otimizados (ingresso de R$ 150 contra R$ 400 em 2008) e o único fracasso total: o Wi-Fi terceirizado.
+- **Ideia útil para a LLM:** em rede para muitas pessoas, o gargalo costuma ser o equipamento que gerencia centenas de conexões simultâneas (roteadores/pontos de acesso), não a banda do link. [A] Repetir um projeto por vários anos permite cortar custo sem perder qualidade, aprendendo com cada edição. [A] Chamada aberta de propostas trouxe palestras mais avançadas que a curadoria fechada. [A]

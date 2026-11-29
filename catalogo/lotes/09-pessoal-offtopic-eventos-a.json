@@ -1,0 +1,1833 @@
+[
+ {
+  "n": 41,
+  "data": "2007-08-23",
+  "titulo": "Off Topic: Inimigos da Razão",
+  "url": "https://akitaonrails.com/2007/08/23/off-topic-inimigos-da-razo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "ciencia",
+   "psicologia",
+   "off-topic"
+  ],
+  "palavras": 1604,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/23/off-topic-inimigos-da-razo/index.md",
+  "slug": "off-topic-inimigos-da-razo"
+ },
+ {
+  "n": 43,
+  "data": "2007-08-29",
+  "titulo": "Off Topic: Pálido Ponto Azul",
+  "url": "https://akitaonrails.com/2007/08/29/off-topic-plido-ponto-azul/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 633,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/29/off-topic-plido-ponto-azul/index.md",
+  "slug": "off-topic-plido-ponto-azul"
+ },
+ {
+  "n": 68,
+  "data": "2008-03-01",
+  "titulo": "Off Topic: Somos Matematicamente Ignorantes",
+  "url": "https://akitaonrails.com/2008/03/01/off-topic-somos-matematicamente-ignorantes/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 5531,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/03/01/off-topic-somos-matematicamente-ignorantes/index.md",
+  "slug": "off-topic-somos-matematicamente-ignorantes"
+ },
+ {
+  "n": 80,
+  "data": "2008-05-07",
+  "titulo": "Off-Topic: Dando o Sangue pelo Rails!",
+  "url": "https://akitaonrails.com/2008/05/07/off-topic-dando-o-sangue-pelo-rails/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008",
+   "off-topic"
+  ],
+  "palavras": 1008,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/05/07/off-topic-dando-o-sangue-pelo-rails/index.md",
+  "slug": "off-topic-dando-o-sangue-pelo-rails"
+ },
+ {
+  "n": 81,
+  "data": "2008-05-16",
+  "titulo": "Off-Topic: Dando o Sangue pelo Rails! Parte 2",
+  "url": "https://akitaonrails.com/2008/05/16/off-topic-dando-o-sangue-pelo-rails-parte-2/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008",
+   "off-topic"
+  ],
+  "palavras": 257,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/05/16/off-topic-dando-o-sangue-pelo-rails-parte-2/index.md",
+  "slug": "off-topic-dando-o-sangue-pelo-rails-parte-2"
+ },
+ {
+  "n": 84,
+  "data": "2008-06-02",
+  "titulo": "AkitaOnRails na RailsConf 2008 - Preview",
+  "url": "https://akitaonrails.com/2008/06/02/akitaonrails-na-railsconf-2008-preview/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 72,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/02/akitaonrails-na-railsconf-2008-preview/index.md",
+  "slug": "akitaonrails-na-railsconf-2008-preview"
+ },
+ {
+  "n": 85,
+  "data": "2008-06-04",
+  "titulo": "RailsConf 2008 - Rails 2.1 Released!",
+  "url": "https://akitaonrails.com/2008/06/04/railsconf-2008-rails-2-1-released/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 1248,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/04/railsconf-2008-rails-2-1-released/index.md",
+  "slug": "railsconf-2008-rails-2-1-released"
+ },
+ {
+  "n": 86,
+  "data": "2008-06-04",
+  "titulo": "RailsConf 2008 - Phusion Passenger Enterprise Edition Unleashed!",
+  "url": "https://akitaonrails.com/2008/06/04/railsconf-2008-phusion-passenger-enterprise-edition-unleashed/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 2605,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/04/railsconf-2008-phusion-passenger-enterprise-edition-unleashed/index.md",
+  "slug": "railsconf-2008-phusion-passenger-enterprise-edition-unleashed"
+ },
+ {
+  "n": 87,
+  "data": "2008-06-04",
+  "titulo": "RailsConf 2008 - Ruby Heroes Awards",
+  "url": "https://akitaonrails.com/2008/06/04/railsconf-2008-ruby-hero-awards/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 1860,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/04/railsconf-2008-ruby-hero-awards/index.md",
+  "slug": "railsconf-2008-ruby-hero-awards"
+ },
+ {
+  "n": 88,
+  "data": "2008-06-04",
+  "titulo": "RailsConf 2008: A Controvérsia MagLev",
+  "url": "https://akitaonrails.com/2008/06/04/railsconf-2008-a-controv-rsia-maglev/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 2985,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/04/railsconf-2008-a-controv-rsia-maglev/index.md",
+  "slug": "railsconf-2008-a-controv-rsia-maglev"
+ },
+ {
+  "n": 89,
+  "data": "2008-06-05",
+  "titulo": "RailsConf 2008 - Rails Scales!",
+  "url": "https://akitaonrails.com/2008/06/05/railsconf-2008-rails-scales/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 1725,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/05/railsconf-2008-rails-scales/index.md",
+  "slug": "railsconf-2008-rails-scales"
+ },
+ {
+  "n": 90,
+  "data": "2008-06-05",
+  "titulo": "RailsConf 2008 - DHH vs Spolsky, epilogue",
+  "url": "https://akitaonrails.com/2008/06/05/railsconf-2008-dhh-vs-spolsky-epilogue/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 2327,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/05/railsconf-2008-dhh-vs-spolsky-epilogue/index.md",
+  "slug": "railsconf-2008-dhh-vs-spolsky-epilogue"
+ },
+ {
+  "n": 91,
+  "data": "2008-06-05",
+  "titulo": "RailsConf 2008 - Memories",
+  "url": "https://akitaonrails.com/2008/06/05/railsconf-2008-memories/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 1708,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/05/railsconf-2008-memories/index.md",
+  "slug": "railsconf-2008-memories"
+ },
+ {
+  "n": 94,
+  "data": "2008-06-24",
+  "titulo": "RailsConf 2008 - Video Interview with Phusion",
+  "url": "https://akitaonrails.com/2008/06/24/railsconf-2008-video-interview-with-phusion/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2008"
+  ],
+  "palavras": 190,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/24/railsconf-2008-video-interview-with-phusion/index.md",
+  "slug": "railsconf-2008-video-interview-with-phusion"
+ },
+ {
+  "n": 96,
+  "data": "2008-07-04",
+  "titulo": "Está chegando a hora! Rails Summit Brazil 2008!",
+  "url": "https://akitaonrails.com/2008/07/04/est-chegando-a-hora-rails-summit-brazil-2008/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 520,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/04/est-chegando-a-hora-rails-summit-brazil-2008/index.md",
+  "slug": "est-chegando-a-hora-rails-summit-brazil-2008"
+ },
+ {
+  "n": 97,
+  "data": "2008-07-13",
+  "titulo": "RAILS SUMMIT LATIN AMERICA 2008",
+  "url": "https://akitaonrails.com/2008/07/13/rails-summit-latin-america-2008/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 816,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/07/13/rails-summit-latin-america-2008/index.md",
+  "slug": "rails-summit-latin-america-2008"
+ },
+ {
+  "n": 101,
+  "data": "2008-08-01",
+  "titulo": "Largada para o Maior Evento de Rails da América Latina!",
+  "url": "https://akitaonrails.com/2008/08/01/largada-para-o-maior-evento-de-rails-da-am-rica-latina/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 823,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/01/largada-para-o-maior-evento-de-rails-da-am-rica-latina/index.md",
+  "slug": "largada-para-o-maior-evento-de-rails-da-am-rica-latina"
+ },
+ {
+  "n": 102,
+  "data": "2008-08-06",
+  "titulo": "Rails Summit na Linux Magazine!",
+  "url": "https://akitaonrails.com/2008/08/06/rails-summit-na-linux-magazine/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 80,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/06/rails-summit-na-linux-magazine/index.md",
+  "slug": "rails-summit-na-linux-magazine"
+ },
+ {
+  "n": 103,
+  "data": "2008-08-20",
+  "titulo": "Rails Summit: Pagamento por Boleto",
+  "url": "https://akitaonrails.com/2008/08/20/rails-summit-pagamento-por-boleto/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 97,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/20/rails-summit-pagamento-por-boleto/index.md",
+  "slug": "rails-summit-pagamento-por-boleto"
+ },
+ {
+  "n": 104,
+  "data": "2008-08-22",
+  "titulo": "Rails Summit: now really for Latin America!",
+  "url": "https://akitaonrails.com/2008/08/22/rails-summit-now-really-for-latin-america/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 220,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/22/rails-summit-now-really-for-latin-america/index.md",
+  "slug": "rails-summit-now-really-for-latin-america"
+ },
+ {
+  "n": 105,
+  "data": "2008-08-27",
+  "titulo": "Palestrante Rails Summit: Carlos Villela",
+  "url": "https://akitaonrails.com/2008/08/27/palestrante-rails-summit-carlos-villela/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 403,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/27/palestrante-rails-summit-carlos-villela/index.md",
+  "slug": "palestrante-rails-summit-carlos-villela"
+ },
+ {
+  "n": 106,
+  "data": "2008-08-29",
+  "titulo": "Palestrante Rails Summit: Fabio Kung",
+  "url": "https://akitaonrails.com/2008/08/29/palestrante-rails-summit-fabio-kung/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 846,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/29/palestrante-rails-summit-fabio-kung/index.md",
+  "slug": "palestrante-rails-summit-fabio-kung"
+ },
+ {
+  "n": 107,
+  "data": "2008-08-29",
+  "titulo": "Palestrante Rails Summit: Vinicius Teles",
+  "url": "https://akitaonrails.com/2008/08/29/palestrante-rails-summit-vinicius-teles/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 188,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/08/29/palestrante-rails-summit-vinicius-teles/index.md",
+  "slug": "palestrante-rails-summit-vinicius-teles"
+ },
+ {
+  "n": 108,
+  "data": "2008-09-03",
+  "titulo": "Rails Summit: Preço Promocional chegando ao fim",
+  "url": "https://akitaonrails.com/2008/09/03/rails-summit-pre-o-promocional-chegando-ao-fim/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 81,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/09/03/rails-summit-pre-o-promocional-chegando-ao-fim/index.md",
+  "slug": "rails-summit-pre-o-promocional-chegando-ao-fim"
+ },
+ {
+  "n": 109,
+  "data": "2008-09-03",
+  "titulo": "Palestrante Rails Summit: Danilo Sato",
+  "url": "https://akitaonrails.com/2008/09/03/palestrante-rails-summit-danilo-sato/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 767,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/09/03/palestrante-rails-summit-danilo-sato/index.md",
+  "slug": "palestrante-rails-summit-danilo-sato"
+ },
+ {
+  "n": 110,
+  "data": "2008-09-10",
+  "titulo": "Rails Summit: Promoção para Estudantes por Tempo Limitado!",
+  "url": "https://akitaonrails.com/2008/09/10/rails-summit-promo-o-para-estudantes-por-tempo-limitado/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 280,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/09/10/rails-summit-promo-o-para-estudantes-por-tempo-limitado/index.md",
+  "slug": "rails-summit-promo-o-para-estudantes-por-tempo-limitado"
+ },
+ {
+  "n": 112,
+  "data": "2008-09-26",
+  "titulo": "Rails Summit: Apoio",
+  "url": "https://akitaonrails.com/2008/09/26/rails-summit-apoio/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 104,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/09/26/rails-summit-apoio/index.md",
+  "slug": "rails-summit-apoio"
+ },
+ {
+  "n": 114,
+  "data": "2008-10-06",
+  "titulo": "Rails Summit: Semana que vem! (fotos)",
+  "url": "https://akitaonrails.com/2008/10/06/rails-summit-semana-que-vem/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 337,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/06/rails-summit-semana-que-vem/index.md",
+  "slug": "rails-summit-semana-que-vem"
+ },
+ {
+  "n": 115,
+  "data": "2008-10-06",
+  "titulo": "Rails Summit: Next Week! (photos)",
+  "url": "https://akitaonrails.com/2008/10/06/rails-summit-next-week-photos/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 289,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/06/rails-summit-next-week-photos/index.md",
+  "slug": "rails-summit-next-week-photos"
+ },
+ {
+  "n": 118,
+  "data": "2008-10-10",
+  "titulo": "Rails Summit: Últimos Dias!",
+  "url": "https://akitaonrails.com/2008/10/10/rails-summit-ltimos-dias/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 301,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/10/rails-summit-ltimos-dias/index.md",
+  "slug": "rails-summit-ltimos-dias"
+ },
+ {
+  "n": 119,
+  "data": "2008-10-10",
+  "titulo": "Palestrante Rails Summit: George Guimarães",
+  "url": "https://akitaonrails.com/2008/10/10/palestrante-rails-summit-george-guimar-es/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 822,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/10/palestrante-rails-summit-george-guimar-es/index.md",
+  "slug": "palestrante-rails-summit-george-guimar-es"
+ },
+ {
+  "n": 120,
+  "data": "2008-10-14",
+  "titulo": "Rails Summit: é amanhã, preparem-se!",
+  "url": "https://akitaonrails.com/2008/10/14/rails-summit-amanh-preparem-se/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 300,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/14/rails-summit-amanh-preparem-se/index.md",
+  "slug": "rails-summit-amanh-preparem-se"
+ },
+ {
+  "n": 121,
+  "data": "2008-10-20",
+  "titulo": "Rails Summit: Sucesso = Comunidade",
+  "url": "https://akitaonrails.com/2008/10/20/rails-summit-sucesso-comunidade/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 5211,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/10/20/rails-summit-sucesso-comunidade/index.md",
+  "slug": "rails-summit-sucesso-comunidade"
+ },
+ {
+  "n": 126,
+  "data": "2008-11-12",
+  "titulo": "Rails Summit: Blogosfera",
+  "url": "https://akitaonrails.com/2008/11/12/rails-summit-blogosfera/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2008"
+  ],
+  "palavras": 1336,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/12/rails-summit-blogosfera/index.md",
+  "slug": "rails-summit-blogosfera"
+ },
+ {
+  "n": 127,
+  "data": "2008-11-19",
+  "titulo": "Rails Podcast Brasil, Especial QCon - Yehuda Katz",
+  "url": "https://akitaonrails.com/2008/11/19/rails-podcast-brasil-especial-qcon-yehuda-katz/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 450,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/19/rails-podcast-brasil-qcon-special-yehuda-katz/index.md",
+  "slug": "rails-podcast-brasil-especial-qcon-yehuda-katz"
+ },
+ {
+  "n": 128,
+  "data": "2008-11-19",
+  "titulo": "Entrevista com Jan Lehnardt e Chris Anderson do CouchDB",
+  "url": "https://akitaonrails.com/2008/11/19/entrevista-com-jan-lehnardt-e-chris-anderson-do-couchdb/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 479,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/19/rails-podcast-brasil-qcon-special-jan-lenhardt-and-chris-anderson-from-couchdb/index.md",
+  "slug": "entrevista-com-jan-lehnardt-e-chris-anderson-do-couchdb"
+ },
+ {
+  "n": 129,
+  "data": "2008-11-21",
+  "titulo": "Rails Podcast Brasil, Especial QCon - John Straw (YellowPages.com) e Matt Aimonetti (Merb)",
+  "url": "https://akitaonrails.com/2008/11/21/rails-podcast-brasil-especial-qcon-john-straw-yellowpages-com-e-matt-aimonetti-merb/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 532,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/21/rails-podcast-brasil-qcon-special-john-straw-yellowpages-com-and-matt-aimonetti-merb/index.md",
+  "slug": "rails-podcast-brasil-especial-qcon-john-straw-yellowpages-com-e-matt-aimonetti-merb"
+ },
+ {
+  "n": 130,
+  "data": "2008-11-21",
+  "titulo": "Rails Podcast Brasil, QCon Special - Nick Sieger (JRuby) e Francesco Cesarini (Erlang)",
+  "url": "https://akitaonrails.com/2008/11/21/rails-podcast-brasil-qcon-special-nick-sieger-jruby-e-francesco-cesarini-erlang/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 253,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/21/rails-podcast-brasil-qcon-special-nick-sieger-jruby-and-francesco-cesarini-erlang/index.md",
+  "slug": "rails-podcast-brasil-qcon-special-nick-sieger-jruby-e-francesco-cesarini-erlang"
+ },
+ {
+  "n": 131,
+  "data": "2008-11-22",
+  "titulo": "QCon Special - Encerrando os Trabalhos",
+  "url": "https://akitaonrails.com/2008/11/22/qcon-special-encerrando-os-trabalhos/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 272,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/22/qcon-special-signing-off/index.md",
+  "slug": "qcon-special-encerrando-os-trabalhos"
+ },
+ {
+  "n": 132,
+  "data": "2008-11-22",
+  "titulo": "Rails Podcast Brasil, Especial QCon - Ola Bini (JRuby, Ioke)",
+  "url": "https://akitaonrails.com/2008/11/22/rails-podcast-brasil-especial-qcon-ola-bini-jruby-ioke/",
+  "situacao": "Histórico",
+  "tags": [
+   "qcon2008"
+  ],
+  "palavras": 293,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/11/22/rails-podcast-brasil-qcon-special-ola-bini-jruby-ioke/index.md",
+  "slug": "rails-podcast-brasil-especial-qcon-ola-bini-jruby-ioke"
+ },
+ {
+  "n": 140,
+  "data": "2009-05-02",
+  "titulo": "Indo para a RailsConf 2009",
+  "url": "https://akitaonrails.com/2009/05/02/indo-para-a-railsconf-2009/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 275,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/02/going-to-railsconf-2009/index.md",
+  "slug": "indo-para-a-railsconf-2009"
+ },
+ {
+  "n": 141,
+  "data": "2009-05-06",
+  "titulo": "RailsConf 09 - Tio Bob Martin",
+  "url": "https://akitaonrails.com/2009/05/06/railsconf-09-tio-bob-martin/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 105,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/06/railsconf-09-uncle-bob-martin/index.md",
+  "slug": "railsconf-09-tio-bob-martin"
+ },
+ {
+  "n": 142,
+  "data": "2009-05-07",
+  "titulo": "RailsConf 09 - Tio Bob - Profissionalismo",
+  "url": "https://akitaonrails.com/2009/05/07/railsconf-09-tio-bob-profissionalismo/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 200,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/07/railsconf-09-uncle-bob-professionalism/index.md",
+  "slug": "railsconf-09-tio-bob-profissionalismo"
+ },
+ {
+  "n": 143,
+  "data": "2009-05-08",
+  "titulo": "RailsConf 09 - DHH - O Segredo da Produtividade",
+  "url": "https://akitaonrails.com/2009/05/08/railsconf-09-dhh-o-segredo-da-produtividade/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 128,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/08/railsconf-09-dhh-the-secret-of-productivity/index.md",
+  "slug": "railsconf-09-dhh-o-segredo-da-produtividade"
+ },
+ {
+  "n": 144,
+  "data": "2009-05-08",
+  "titulo": "RailsConf 09 - Recado do Peter Cooper para o Ruby Inside Brasil",
+  "url": "https://akitaonrails.com/2009/05/08/railsconf-09-recado-do-peter-cooper-para-o-ruby-inside-brasil/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 109,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/08/railsconf-09-message-from-peter-cooper-to-ruby-inside-brazil/index.md",
+  "slug": "railsconf-09-recado-do-peter-cooper-para-o-ruby-inside-brasil"
+ },
+ {
+  "n": 145,
+  "data": "2009-05-08",
+  "titulo": "RailsConf 09 - Entrevistas Exclusivas em Áudio",
+  "url": "https://akitaonrails.com/2009/05/08/railsconf-09-entrevistas-exclusivas-em-audio/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 879,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/08/railsconf-09-exclusive-audio-interviews/index.md",
+  "slug": "railsconf-09-entrevistas-exclusivas-em-audio"
+ },
+ {
+  "n": 146,
+  "data": "2009-05-08",
+  "titulo": "RailsConf 09 - Mensagem do Bryan Liles (TATFT) para o Brasil",
+  "url": "https://akitaonrails.com/2009/05/08/railsconf-09-mensagem-do-bryan-liles-tatft-para-o-brasil/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 96,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/08/railsconf-09-message-from-bryan-liles-tatft-to-brazil/index.md",
+  "slug": "railsconf-09-mensagem-do-bryan-liles-tatft-para-o-brasil"
+ },
+ {
+  "n": 147,
+  "data": "2009-05-11",
+  "titulo": "RailsConf 09 - Ninh, Grosenbach e Bui",
+  "url": "https://akitaonrails.com/2009/05/11/railsconf-09-ninh-grosenbach-e-bui/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2009"
+  ],
+  "palavras": 152,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/05/11/railsconf-09-ninh-grosenbach-bui/index.md",
+  "slug": "railsconf-09-ninh-grosenbach-e-bui"
+ },
+ {
+  "n": 160,
+  "data": "2009-07-30",
+  "titulo": "Rails Summit Latin America 2009",
+  "url": "https://akitaonrails.com/2009/07/30/rails-summit-latin-america-2009/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 485,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/07/30/rails-summit-latin-america-2009/index.md",
+  "slug": "rails-summit-latin-america-2009"
+ },
+ {
+  "n": 163,
+  "data": "2009-09-08",
+  "titulo": "[Off-Topic] O Culto da Moral Cinzenta",
+  "url": "https://akitaonrails.com/2009/09/08/off-topic-o-culto-da-moral-cinzenta/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "psicologia",
+   "off-topic"
+  ],
+  "palavras": 1457,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/08/off-topic-o-culto-da-moral-cinzenta/index.md",
+  "slug": "off-topic-o-culto-da-moral-cinzenta"
+ },
+ {
+  "n": 166,
+  "data": "2009-09-16",
+  "titulo": "[Rails Summit 2009] Teaser Trailer",
+  "url": "https://akitaonrails.com/2009/09/16/rails-summit-2009-teaser-trailer/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 433,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/16/rails-summit-2009-teaser-trailer/index.md",
+  "slug": "rails-summit-2009-teaser-trailer"
+ },
+ {
+  "n": 167,
+  "data": "2009-09-17",
+  "titulo": "[Rails Summit 2009] Palestrante Leonardo Borges",
+  "url": "https://akitaonrails.com/2009/09/17/rails-summit-2009-palestrante-leonardo-borges/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 1002,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/17/rails-summit-2009-palestrante-leonardo-borges/index.md",
+  "slug": "rails-summit-2009-palestrante-leonardo-borges"
+ },
+ {
+  "n": 168,
+  "data": "2009-09-17",
+  "titulo": "[Rails Summit 2009] O Trailer mais Esperado!",
+  "url": "https://akitaonrails.com/2009/09/17/rails-summit-2009-o-trailer-mais-esperado/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 87,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/17/rails-summit-2009-o-trailer-mais-esperado/index.md",
+  "slug": "rails-summit-2009-o-trailer-mais-esperado"
+ },
+ {
+  "n": 169,
+  "data": "2009-09-18",
+  "titulo": "[Rails Summit 2009] Palestrante Bryan Liles",
+  "url": "https://akitaonrails.com/2009/09/18/rails-summit-2009-palestrante-bryan-liles/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 462,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/18/rails-summit-2009-palestrante-bryan-liles/index.md",
+  "slug": "rails-summit-2009-palestrante-bryan-liles"
+ },
+ {
+  "n": 170,
+  "data": "2009-09-21",
+  "titulo": "[Rails Summit 2009] Palestrante Carlos Brando",
+  "url": "https://akitaonrails.com/2009/09/21/rails-summit-2009-palestrante-carlos-brando/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 1390,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/21/rails-summit-2009-palestrante-carlos-brando/index.md",
+  "slug": "rails-summit-2009-palestrante-carlos-brando"
+ },
+ {
+  "n": 171,
+  "data": "2009-09-23",
+  "titulo": "[Rails Summit 2009] Palestrante Matt Aimonetti",
+  "url": "https://akitaonrails.com/2009/09/23/rails-summit-2009-palestrante-matt-aimonetti/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 1115,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/23/rails-summit-2009-palestrante-matt-aimonetti/index.md",
+  "slug": "rails-summit-2009-palestrante-matt-aimonetti"
+ },
+ {
+  "n": 173,
+  "data": "2009-09-27",
+  "titulo": "[Rails Summit 2009] Palestrante Ilya Grigorik",
+  "url": "https://akitaonrails.com/2009/09/27/rails-summit-2009-palestrante-ilya-grigorik/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 1215,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/09/27/rails-summit-2009-palestrante-ilya-grigorik/index.md",
+  "slug": "rails-summit-2009-palestrante-ilya-grigorik"
+ },
+ {
+  "n": 174,
+  "data": "2009-10-01",
+  "titulo": "[Rails Summit 2009] Palestrante Nando Vieira",
+  "url": "https://akitaonrails.com/2009/10/01/rails-summit-2009-palestrante-nando-vieira/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 848,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/01/rails-summit-2009-palestrante-nando-vieira/index.md",
+  "slug": "rails-summit-2009-palestrante-nando-vieira"
+ },
+ {
+  "n": 175,
+  "data": "2009-10-06",
+  "titulo": "[Rails Summit 2009] Palestrante Arthur Zapparoli",
+  "url": "https://akitaonrails.com/2009/10/06/rails-summit-2009-palestrante-arthur-zapparoli/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 777,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/06/rails-summit-2009-palestrante-arthur-zapparoli/index.md",
+  "slug": "rails-summit-2009-palestrante-arthur-zapparoli"
+ },
+ {
+  "n": 176,
+  "data": "2009-10-08",
+  "titulo": "[Rails Summit 2009] ThoughtWorks pousa no Brasil",
+  "url": "https://akitaonrails.com/2009/10/08/rails-summit-2009-thoughtworks-pousa-no-brasil/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 458,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/08/rails-summit-2009-thoughtworks-pousa-no-brasil/index.md",
+  "slug": "rails-summit-2009-thoughtworks-pousa-no-brasil"
+ },
+ {
+  "n": 177,
+  "data": "2009-10-17",
+  "titulo": "[Rails Summit 2009] Retrospectiva",
+  "url": "https://akitaonrails.com/2009/10/17/rails-summit-2009-retrospectiva/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2009"
+  ],
+  "palavras": 2748,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/17/rails-summit-2009-retrospectiva/index.md",
+  "slug": "rails-summit-2009-retrospectiva"
+ },
+ {
+  "n": 178,
+  "data": "2009-10-27",
+  "titulo": "[Rails Summit 2010] Iniciando o Planejamento",
+  "url": "https://akitaonrails.com/2009/10/27/rails-summit-2010-iniciando-o-planejamento/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2010"
+  ],
+  "palavras": 1079,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/27/rails-summit-2010-iniciando-o-planejamento/index.md",
+  "slug": "rails-summit-2010-iniciando-o-planejamento"
+ },
+ {
+  "n": 179,
+  "data": "2009-10-30",
+  "titulo": "[Rails Summit 2010] Commence Planning",
+  "url": "https://akitaonrails.com/2009/10/30/rails-summit-2010-commence-planning/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2010"
+  ],
+  "palavras": 494,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/10/30/rails-summit-2010-commence-planning/index.md",
+  "slug": "rails-summit-2010-commence-planning"
+ },
+ {
+  "n": 182,
+  "data": "2009-11-08",
+  "titulo": "[Off-Topic] Celulares e Aviões",
+  "url": "https://akitaonrails.com/2009/11/08/off-topic-celulares-e-avioes/",
+  "situacao": "Atemporal",
+  "tags": [
+   "viagens",
+   "psicologia",
+   "off-topic"
+  ],
+  "palavras": 656,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/08/off-topic-celulares-e-avioes/index.md",
+  "slug": "off-topic-celulares-e-avioes"
+ },
+ {
+  "n": 183,
+  "data": "2009-11-10",
+  "titulo": "Rubistas.com.br",
+  "url": "https://akitaonrails.com/2009/11/10/rubistas-com-br/",
+  "situacao": "Histórico",
+  "tags": [
+   "railssummit2010"
+  ],
+  "palavras": 183,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2009/11/10/rubistas-com-br/index.md",
+  "slug": "rubistas-com-br"
+ },
+ {
+  "n": 198,
+  "data": "2010-03-07",
+  "titulo": "[Off-Topic] Penn & Teller e Larry Flynt, sobre Liberdade",
+  "url": "https://akitaonrails.com/2010/03/07/off-topic-penn-and-teller-e-larry-flynt-sobre-liberdade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "politica",
+   "off-topic"
+  ],
+  "palavras": 1067,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/03/07/off-topic-penn-and-teller-e-larry-flynt-sobre-liberdade/index.md",
+  "slug": "off-topic-penn-and-teller-e-larry-flynt-sobre-liberdade"
+ },
+ {
+  "n": 201,
+  "data": "2010-06-16",
+  "titulo": "[RailsConf 2010] - Video Entrevista - Robert Martin",
+  "url": "https://akitaonrails.com/2010/06/16/railsconf-2010-video-entrevista-robert-martin/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2010"
+  ],
+  "palavras": 476,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/16/railsconf-2010-video-entrevista-robert-martin/index.md",
+  "slug": "railsconf-2010-video-entrevista-robert-martin"
+ },
+ {
+  "n": 202,
+  "data": "2010-06-17",
+  "titulo": "[RailsConf 2010] - Video Entrevistas - Parte 1",
+  "url": "https://akitaonrails.com/2010/06/17/railsconf-2010-video-entrevistas-parte-1/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2010"
+  ],
+  "palavras": 756,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/17/railsconf-2010-video-entrevistas-parte-1/index.md",
+  "slug": "railsconf-2010-video-entrevistas-parte-1"
+ },
+ {
+  "n": 203,
+  "data": "2010-06-17",
+  "titulo": "[RailsConf 2010] - Video Entrevistas - Parte 2",
+  "url": "https://akitaonrails.com/2010/06/17/railsconf-2010-video-entrevistas-parte-2/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2010"
+  ],
+  "palavras": 678,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/17/railsconf-2010-video-entrevistas-parte-2/index.md",
+  "slug": "railsconf-2010-video-entrevistas-parte-2"
+ },
+ {
+  "n": 204,
+  "data": "2010-06-17",
+  "titulo": "[RailsConf 2010] - Video Entrevista - David Hansson",
+  "url": "https://akitaonrails.com/2010/06/17/railsconf-2010-video-entrevista-david-hansson/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2010"
+  ],
+  "palavras": 192,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/17/railsconf-2010-video-entrevista-david-hansson/index.md",
+  "slug": "railsconf-2010-video-entrevista-david-hansson"
+ },
+ {
+  "n": 205,
+  "data": "2010-06-17",
+  "titulo": "[RailsConf 2010] - Viagem e Evento",
+  "url": "https://akitaonrails.com/2010/06/17/railsconf-2010-viagem-e-evento/",
+  "situacao": "Histórico",
+  "tags": [
+   "railsconf2010"
+  ],
+  "palavras": 2731,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/06/17/railsconf-2010-viagem-e-evento/index.md",
+  "slug": "railsconf-2010-viagem-e-evento"
+ },
+ {
+  "n": 208,
+  "data": "2010-07-05",
+  "titulo": "What happened to Rails Summit Latin America?",
+  "url": "https://akitaonrails.com/2010/07/05/what-happened-to-rails-summit-latin-america/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2010"
+  ],
+  "palavras": 422,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/07/05/what-happened-to-rails-summit-latin-america/index.md",
+  "slug": "what-happened-to-rails-summit-latin-america"
+ },
+ {
+  "n": 209,
+  "data": "2010-07-05",
+  "titulo": "O que aconteceu com o Rails Summit?",
+  "url": "https://akitaonrails.com/2010/07/05/o-que-aconteceu-com-o-rails-summit/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2010"
+  ],
+  "palavras": 593,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/07/05/o-que-aconteceu-com-o-rails-summit/index.md",
+  "slug": "o-que-aconteceu-com-o-rails-summit"
+ },
+ {
+  "n": 213,
+  "data": "2010-09-03",
+  "titulo": "O RubyConf Brasil está Chegando!",
+  "url": "https://akitaonrails.com/2010/09/03/o-rubyconf-brasil-esta-chegando/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2010"
+  ],
+  "palavras": 687,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/09/03/o-rubyconf-brasil-esta-chegando/index.md",
+  "slug": "o-rubyconf-brasil-esta-chegando"
+ },
+ {
+  "n": 214,
+  "data": "2010-10-30",
+  "titulo": "RubyConf Brasil 2010 - Sucesso!",
+  "url": "https://akitaonrails.com/2010/10/30/rubyconf-brasil-2010-sucesso/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2010"
+  ],
+  "palavras": 1122,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2010/10/30/rubyconf-brasil-2010-sucesso/index.md",
+  "slug": "rubyconf-brasil-2010-sucesso"
+ },
+ {
+  "n": 221,
+  "data": "2011-02-04",
+  "titulo": "[Off-Topic] The Fountainhead: Defesa de Howard Roark",
+  "url": "https://akitaonrails.com/2011/02/04/off-topic-the-fountainhead-defesa-de-howard-roark/",
+  "situacao": "Atemporal",
+  "tags": [
+   "cinema-e-cultura-pop",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 663,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/02/04/off-topic-the-fountainhead-defesa-de-howard-roark/index.md",
+  "slug": "off-topic-the-fountainhead-defesa-de-howard-roark"
+ },
+ {
+  "n": 233,
+  "data": "2011-07-11",
+  "titulo": "Indo para a RubyKaigi 2011 - Fechando um Ciclo",
+  "url": "https://akitaonrails.com/2011/07/11/indo-para-a-rubykaigi-2011-fechando-um-ciclo/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubykaigi2011"
+  ],
+  "palavras": 834,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/07/11/indo-para-a-rubykaigi-2011-fechando-um-ciclo/index.md",
+  "slug": "indo-para-a-rubykaigi-2011-fechando-um-ciclo"
+ },
+ {
+  "n": 234,
+  "data": "2011-07-23",
+  "titulo": "Em breve: Jornada ao Japão",
+  "url": "https://akitaonrails.com/2011/07/23/em-breve-jornada-ao-japao/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubykaigi2011"
+  ],
+  "palavras": 141,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/07/23/em-breve-jornada-ao-japao/index.md",
+  "slug": "em-breve-jornada-ao-japao"
+ },
+ {
+  "n": 235,
+  "data": "2011-07-26",
+  "titulo": "[Jornada ao Japão #1] Explorando a Cidade de Tóquio",
+  "url": "https://akitaonrails.com/2011/07/26/jornada-ao-japao-1-explorando-a-cidade-de-toquio/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubykaigi2011"
+  ],
+  "palavras": 7822,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/07/26/journey-to-japan-1-exploring-tokyo-city/index.md",
+  "slug": "jornada-ao-japao-1-explorando-a-cidade-de-toquio"
+ },
+ {
+  "n": 236,
+  "data": "2011-08-05",
+  "titulo": "[Jornada ao Japão #2] A RubyKaigi Final",
+  "url": "https://akitaonrails.com/2011/08/05/jornada-ao-japao-2-a-rubykaigi-final/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubykaigi2011"
+  ],
+  "palavras": 6448,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/08/05/journey-to-japan-2-the-final-rubykaigi/index.md",
+  "slug": "jornada-ao-japao-2-a-rubykaigi-final"
+ },
+ {
+  "n": 237,
+  "data": "2011-09-19",
+  "titulo": "RubyConf Brasil 2011 está chegando!",
+  "url": "https://akitaonrails.com/2011/09/19/rubyconf-brasil-2011-esta-chegando/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 243,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/09/19/rubyconf-brasil-2011-esta-chegando/index.md",
+  "slug": "rubyconf-brasil-2011-esta-chegando"
+ },
+ {
+  "n": 241,
+  "data": "2011-10-14",
+  "titulo": "RubyConf Brasil 2011 - Palestrantes Internacionais",
+  "url": "https://akitaonrails.com/2011/10/14/rubyconf-brasil-2011-palestrantes-internacionais/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 1952,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/10/14/rubyconf-brasil-2011-palestrantes-internacionais/index.md",
+  "slug": "rubyconf-brasil-2011-palestrantes-internacionais"
+ },
+ {
+  "n": 242,
+  "data": "2011-10-26",
+  "titulo": "RubyConf Brasil 2011 - Palestrantes Brasileiros",
+  "url": "https://akitaonrails.com/2011/10/26/rubyconf-brasil-2011-palestrantes-brasileiros/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 2700,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/10/26/rubyconf-brasil-2011-palestrantes-brasileiros/index.md",
+  "slug": "rubyconf-brasil-2011-palestrantes-brasileiros"
+ },
+ {
+  "n": 243,
+  "data": "2011-10-31",
+  "titulo": "RubyConf Brasil 2011 - Lightning Talks e Twitter Streams",
+  "url": "https://akitaonrails.com/2011/10/31/rubyconf-brasil-2011-lightning-talks-e-twitter-streams/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 340,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/10/31/rubyconf-brasil-2011-lightning-talks-e-twitter-streams/index.md",
+  "slug": "rubyconf-brasil-2011-lightning-talks-e-twitter-streams"
+ },
+ {
+  "n": 244,
+  "data": "2011-11-03",
+  "titulo": "Primeiro Dia de RubyConf Brasil 2011",
+  "url": "https://akitaonrails.com/2011/11/03/primeiro-dia-de-rubyconf-brasil-2011/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 193,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/11/03/primeiro-dia-de-rubyconf-brasil-2011/index.md",
+  "slug": "primeiro-dia-de-rubyconf-brasil-2011"
+ },
+ {
+  "n": 245,
+  "data": "2011-11-07",
+  "titulo": "RubyConf Brasil 2011 - Grande Sucesso!",
+  "url": "https://akitaonrails.com/2011/11/07/rubyconf-brasil-2011-grande-sucesso/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2011"
+  ],
+  "palavras": 367,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/11/07/rubyconf-brasil-2011-grande-sucesso/index.md",
+  "slug": "rubyconf-brasil-2011-grande-sucesso"
+ },
+ {
+  "n": 247,
+  "data": "2011-11-28",
+  "titulo": "[Jornada ao Japão #3] Entrevistas Exclusivas em Vídeo",
+  "url": "https://akitaonrails.com/2011/11/28/jornada-ao-japao-3-entrevistas-exclusivas-em-video/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubykaigi2011"
+  ],
+  "palavras": 660,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/11/28/journey-to-japan-3-exclusive-video-interviews/index.md",
+  "slug": "jornada-ao-japao-3-entrevistas-exclusivas-em-video"
+ },
+ {
+  "n": 250,
+  "data": "2012-04-10",
+  "titulo": "RubyConf Brasil 2012 - Call for Papers",
+  "url": "https://akitaonrails.com/2012/04/10/rubyconf-brasil-2012-call-for-papers/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2012"
+  ],
+  "palavras": 334,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/04/10/rubyconf-brasil-2012-call-for-papers/index.md",
+  "slug": "rubyconf-brasil-2012-call-for-papers"
+ },
+ {
+  "n": 259,
+  "data": "2012-07-11",
+  "titulo": "Inscrições Abertas para a Rubyconf Brasil 2012!",
+  "url": "https://akitaonrails.com/2012/07/11/inscricoes-abertas-para-a-rubyconf-brasil-2012/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2012"
+  ],
+  "palavras": 476,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/07/11/inscricoes-abertas-para-a-rubyconf-brasil-2012/index.md",
+  "slug": "inscricoes-abertas-para-a-rubyconf-brasil-2012"
+ },
+ {
+  "n": 266,
+  "data": "2012-08-20",
+  "titulo": "RubyConf Brasil 2012 - Falta só 10 dias!",
+  "url": "https://akitaonrails.com/2012/08/20/rubyconf-brasil-2012-falta-so-10-dias/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2012"
+  ],
+  "palavras": 97,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/08/20/rubyconf-brasil-2012-falta-so-10-dias/index.md",
+  "slug": "rubyconf-brasil-2012-falta-so-10-dias"
+ },
+ {
+  "n": 267,
+  "data": "2012-09-01",
+  "titulo": "RubyConf Brasil 2012 - Encerramento!",
+  "url": "https://akitaonrails.com/2012/09/01/rubyconf-brasil-2012-encerramento/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2012"
+  ],
+  "palavras": 226,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/09/01/rubyconf-brasil-2012-it-s-a-wrap/index.md",
+  "slug": "rubyconf-brasil-2012-encerramento"
+ },
+ {
+  "n": 273,
+  "data": "2012-11-06",
+  "titulo": "Viagem a São Francisco (Parte 3) - Pessoas e Turismo",
+  "url": "https://akitaonrails.com/2012/11/06/viagem-a-sao-francisco-parte-3-pessoas-e-turismo/",
+  "situacao": "Pessoal",
+  "tags": [
+   "viagens",
+   "pessoal"
+  ],
+  "palavras": 4199,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/11/06/viagem-a-sao-francisco-parte-3-pessoas-e-turismo/index.md",
+  "slug": "viagem-a-sao-francisco-parte-3-pessoas-e-turismo"
+ },
+ {
+  "n": 274,
+  "data": "2012-11-20",
+  "titulo": "Viagem à Europa (Parte 1) - Amsterdã, Holanda",
+  "url": "https://akitaonrails.com/2012/11/20/viagem-a-europa-parte-1-amsterda-holanda/",
+  "situacao": "Pessoal",
+  "tags": [
+   "viagens"
+  ],
+  "palavras": 4170,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2012/11/20/viagem-a-europa-parte-1-amsterda-holanda/index.md",
+  "slug": "viagem-a-europa-parte-1-amsterda-holanda"
+ },
+ {
+  "n": 301,
+  "data": "2013-08-08",
+  "titulo": "Rubyconf Brasil 2013: Conheça Hal Fulton",
+  "url": "https://akitaonrails.com/2013/08/08/rubyconf-brasil-2013-conheca-hal-fulton/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 664,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/08/rubyconf-brasil-2013-conheca-hal-fulton/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-hal-fulton"
+ },
+ {
+  "n": 302,
+  "data": "2013-08-09",
+  "titulo": "Rubyconf Brasil 2013: Conheça Pablo Astigarraga",
+  "url": "https://akitaonrails.com/2013/08/09/rubyconf-brasil-2013-conheca-pablo-astigarraga/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 566,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/09/rubyconf-brasil-2013-conheca-pablo-astigarraga/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-pablo-astigarraga"
+ },
+ {
+  "n": 303,
+  "data": "2013-08-11",
+  "titulo": "Rubyconf Brasil 2013: Conheça Caike Souza",
+  "url": "https://akitaonrails.com/2013/08/11/rubyconf-brasil-2013-conheca-caike-souza/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 574,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/11/rubyconf-brasil-2013-conheca-caike-souza/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-caike-souza"
+ },
+ {
+  "n": 304,
+  "data": "2013-08-12",
+  "titulo": "Rubyconf Brasil 2013: Conheça Carlos (Chester) Nascimento",
+  "url": "https://akitaonrails.com/2013/08/12/rubyconf-brasil-2013-conheca-carlos-chester-nascimento/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 987,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/12/rubyconf-brasil-2013-conheca-carlos-chester-nascimento/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-carlos-chester-nascimento"
+ },
+ {
+  "n": 305,
+  "data": "2013-08-13",
+  "titulo": "Rubyconf Brasil 2013: Jaime Andrés Dávila",
+  "url": "https://akitaonrails.com/2013/08/13/rubyconf-brasil-2013-jaime-andres-davila/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 530,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/13/rubyconf-brasil-2013-jaime-andres-davila/index.md",
+  "slug": "rubyconf-brasil-2013-jaime-andres-davila"
+ },
+ {
+  "n": 306,
+  "data": "2013-08-14",
+  "titulo": "Rubyconf Brasil 2013: Conheça Hongli Lai",
+  "url": "https://akitaonrails.com/2013/08/14/rubyconf-brasil-2013-conheca-hongli-lai/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 1034,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/14/rubyconf-brasil-2013-conheca-hongli-lai/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-hongli-lai"
+ },
+ {
+  "n": 307,
+  "data": "2013-08-15",
+  "titulo": "Rubyconf Brasil 2013: Sua Primeira Vez em São Paulo, Brasil",
+  "url": "https://akitaonrails.com/2013/08/15/rubyconf-brasil-2013-sua-primeira-vez-em-sao-paulo-brasil/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 2175,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/15/rubyconf-brasil-2013-your-first-time-in-sao-paulo-brazil/index.md",
+  "slug": "rubyconf-brasil-2013-sua-primeira-vez-em-sao-paulo-brasil"
+ },
+ {
+  "n": 308,
+  "data": "2013-08-15",
+  "titulo": "Rubyconf Brasil 2013: Conheça Danilo Sato",
+  "url": "https://akitaonrails.com/2013/08/15/rubyconf-brasil-2013-conheca-danilo-sato/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 508,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/15/rubyconf-brasil-2013-conheca-danilo-sato/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-danilo-sato"
+ },
+ {
+  "n": 309,
+  "data": "2013-08-16",
+  "titulo": "Rubyconf Brasil 2013: Conheça Rodrigo Caffo",
+  "url": "https://akitaonrails.com/2013/08/16/rubyconf-brasil-2013-conheca-rodrigo-caffo/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 453,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/16/rubyconf-brasil-2013-conheca-rodrigo-caffo/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-rodrigo-caffo"
+ },
+ {
+  "n": 310,
+  "data": "2013-08-19",
+  "titulo": "Rubyconf Brasil 2013: Vinheta de Abertura",
+  "url": "https://akitaonrails.com/2013/08/19/rubyconf-brasil-2013-vinheta-de-abertura/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 399,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/19/rubyconf-brasil-2013-vinheta-de-abertura/index.md",
+  "slug": "rubyconf-brasil-2013-vinheta-de-abertura"
+ },
+ {
+  "n": 311,
+  "data": "2013-08-19",
+  "titulo": "Rubyconf Brasil 2013: Conheça Eduardo Shiota",
+  "url": "https://akitaonrails.com/2013/08/19/rubyconf-brasil-2013-conheca-eduardo-shiota/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 549,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/19/rubyconf-brasil-2013-conheca-eduardo-shiota/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-eduardo-shiota"
+ },
+ {
+  "n": 312,
+  "data": "2013-08-22",
+  "titulo": "Rubyconf Brasil 2013: Conheça Bruno AbstractJ",
+  "url": "https://akitaonrails.com/2013/08/22/rubyconf-brasil-2013-conheca-bruno-abstractj/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 727,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/22/rubyconf-brasil-2013-conheca-bruno-abstractj/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-bruno-abstractj"
+ },
+ {
+  "n": 313,
+  "data": "2013-08-23",
+  "titulo": "Rubyconf Brasil 2013: Conheça William PotHix",
+  "url": "https://akitaonrails.com/2013/08/23/rubyconf-brasil-2013-conheca-william-pothix/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 446,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/23/rubyconf-brasil-2013-conheca-william-pothix/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-william-pothix"
+ },
+ {
+  "n": 315,
+  "data": "2013-08-24",
+  "titulo": "Rubyconf Brasil 2013: Lembrando de _Why. Engenharia vs Arte",
+  "url": "https://akitaonrails.com/2013/08/24/rubyconf-brasil-2013-lembrando-de-_why/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 1287,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/24/rubyconf-brasil-2013-lembrando-de-_why/index.md",
+  "slug": "rubyconf-brasil-2013-lembrando-de-_why"
+ },
+ {
+  "n": 316,
+  "data": "2013-08-26",
+  "titulo": "Rubyconf Brasil 2013: Conheça Carlos Galdino",
+  "url": "https://akitaonrails.com/2013/08/26/rubyconf-brasil-2013-conheca-carlos-galdino/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 457,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/26/rubyconf-brasil-2013-conheca-carlos-galdino/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-carlos-galdino"
+ },
+ {
+  "n": 317,
+  "data": "2013-08-27",
+  "titulo": "Rubyconf Brasil 2013: Conheça Luis Cipriani",
+  "url": "https://akitaonrails.com/2013/08/27/rubyconf-brasil-2013-conheca-luis-cipriani/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 534,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/27/rubyconf-brasil-2013-conheca-luis-cipriani/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-luis-cipriani"
+ },
+ {
+  "n": 318,
+  "data": "2013-08-28",
+  "titulo": "Rubyconf Brasil 2013: Conheça Halan Pinheiro",
+  "url": "https://akitaonrails.com/2013/08/28/rubyconf-brasil-2013-conheca-halan-pinheiro/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 559,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/28/rubyconf-brasil-2013-conheca-halan-pinheiro/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-halan-pinheiro"
+ },
+ {
+  "n": 319,
+  "data": "2013-08-29",
+  "titulo": "Rubyconf Brasil 2013: Conheça Tiago Bastos e Eduardo Gurgel",
+  "url": "https://akitaonrails.com/2013/08/29/rubyconf-brasil-2013-conheca-tiago-bastos-e-eduardo-gurgel/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 435,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/08/29/rubyconf-brasil-2013-conheca-tiago-bastos-e-eduardo-gurgel/index.md",
+  "slug": "rubyconf-brasil-2013-conheca-tiago-bastos-e-eduardo-gurgel"
+ },
+ {
+  "n": 320,
+  "data": "2013-09-08",
+  "titulo": "Rubyconf Brasil 2013 - Fechamento",
+  "url": "https://akitaonrails.com/2013/09/08/rubyconf-brasil-2013-fechamento/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2013"
+  ],
+  "palavras": 1411,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/09/08/rubyconf-brasil-2013-fechamento/index.md",
+  "slug": "rubyconf-brasil-2013-fechamento"
+ },
+ {
+  "n": 323,
+  "data": "2013-10-07",
+  "titulo": "Rubyconf Brasil 2014 - Datas Confirmadas!",
+  "url": "https://akitaonrails.com/2013/10/07/rubyconf-brasil-2014-datas-confirmadas/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2014"
+  ],
+  "palavras": 144,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/10/07/rubyconf-brasil-2014-dates-are-set/index.md",
+  "slug": "rubyconf-brasil-2014-datas-confirmadas"
+ },
+ {
+  "n": 326,
+  "data": "2013-10-30",
+  "titulo": "[Off-Topic] Matemática, Trolls, Haters e Discussões de Internet",
+  "url": "https://akitaonrails.com/2013/10/30/off-topic-matematica-trolls-haters-e-discussoes-de-internet/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia",
+   "psicologia",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 2679,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/10/30/off-topic-matematica-trolls-haters-e-discussoes-de-internet/index.md",
+  "slug": "off-topic-matematica-trolls-haters-e-discussoes-de-internet"
+ },
+ {
+  "n": 357,
+  "data": "2014-08-24",
+  "titulo": "[Off-Topic] Primeira Vez em São Paulo, O Que Fazer?",
+  "url": "https://akitaonrails.com/2014/08/24/off-topic-primeira-vez-em-sao-paulo-o-que-fazer/",
+  "situacao": "Pessoal",
+  "tags": [
+   "viagens",
+   "pessoal",
+   "off-topic"
+  ],
+  "palavras": 1519,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/24/off-topic-first-time-in-sao-paulo-what-to-do/index.md",
+  "slug": "off-topic-primeira-vez-em-sao-paulo-o-que-fazer"
+ },
+ {
+  "n": 380,
+  "data": "2015-04-28",
+  "titulo": "[Prévia] Rubyconf Brasil 2015 - Call for Papers e Novo Formato!",
+  "url": "https://akitaonrails.com/2015/04/28/previa-rubyconf-brasil-2015-call-for-papers-e-novo-formato/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2015"
+  ],
+  "palavras": 859,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/04/28/previa-rubyconf-brasil-2015-call-for-papers-e-novo-formato/index.md",
+  "slug": "previa-rubyconf-brasil-2015-call-for-papers-e-novo-formato"
+ },
+ {
+  "n": 390,
+  "data": "2015-10-07",
+  "titulo": "Rubyconf Brasil 2015 \"Novo Formato\" - Sucesso!",
+  "url": "https://akitaonrails.com/2015/10/07/rubyconf-brasil-2015-novo-formato-sucesso/",
+  "situacao": "Histórico",
+  "tags": [
+   "rubyconfbr2015"
+  ],
+  "palavras": 1103,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/07/rubyconf-brasil-2015-novo-formato-sucesso/index.md",
+  "slug": "rubyconf-brasil-2015-novo-formato-sucesso"
+ },
+ {
+  "n": 419,
+  "data": "2016-04-20",
+  "titulo": "[Off-Topic] Se Você Precisa de \"Validação\", Provavelmente está Errado",
+  "url": "https://akitaonrails.com/2016/04/20/off-topic-se-voce-precisa-de-validacao-provavelmente-esta-errado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "pessoal",
+   "off-topic"
+  ],
+  "palavras": 4792,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/04/20/off-topic-se-voce-precisa-de-validacao-provavelmente-esta-errado/index.md",
+  "slug": "off-topic-se-voce-precisa-de-validacao-provavelmente-esta-errado"
+ },
+ {
+  "n": 436,
+  "data": "2016-09-26",
+  "titulo": "Os Próximos 10 Anos",
+  "url": "https://akitaonrails.com/2016/09/26/os-proximos-10-anos/",
+  "situacao": "Atemporal",
+  "tags": [
+   "pessoal",
+   "filosofia"
+  ],
+  "palavras": 2093,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/09/26/the-next-10-years/index.md",
+  "slug": "os-proximos-10-anos"
+ },
+ {
+  "n": 439,
+  "data": "2016-10-20",
+  "titulo": "Iniciativa THE CONF",
+  "url": "https://akitaonrails.com/2016/10/20/iniciativa-the-conf/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 2563,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/20/iniciativa-the-conf/index.md",
+  "slug": "iniciativa-the-conf"
+ },
+ {
+  "n": 454,
+  "data": "2017-02-14",
+  "titulo": "[Off-Topic] Carpe Diem e os Mitos da Felicidade",
+  "url": "https://akitaonrails.com/2017/02/14/off-topic-carpe-diem-e-os-mitos-da-felicidade/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "pessoal",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 2467,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/02/14/off-topic-carpe-diem-e-os-mitos-da-felicidade/index.md",
+  "slug": "off-topic-carpe-diem-e-os-mitos-da-felicidade"
+ },
+ {
+  "n": 470,
+  "data": "2017-10-02",
+  "titulo": "The Conf 2017 - Relatório da Edição",
+  "url": "https://akitaonrails.com/2017/10/02/the-conf-2017-relatorio-da-edicao/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 1938,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/10/02/the-conf-2017-edition-report/index.md",
+  "slug": "the-conf-2017-relatorio-da-edicao"
+ },
+ {
+  "n": 476,
+  "data": "2017-11-13",
+  "titulo": "The Conf 2017 - Todas as Gravações",
+  "url": "https://akitaonrails.com/2017/11/13/the-conf-2017-todas-as-gravacoes/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 421,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/11/13/the-conf-2017-all-the-recordings/index.md",
+  "slug": "the-conf-2017-todas-as-gravacoes"
+ },
+ {
+  "n": 483,
+  "data": "2018-07-26",
+  "titulo": "Off-Topic: A Lamentável Evolução da Sociedade Moderna",
+  "url": "https://akitaonrails.com/2018/07/26/off-topic-a-lamentavel-evolucao-da-sociedade-moderna/",
+  "situacao": "Atemporal",
+  "tags": [
+   "politica",
+   "filosofia",
+   "psicologia",
+   "off-topic"
+  ],
+  "palavras": 2296,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/07/26/off-topic-the-pity-evolution-of-modern-society/index.md",
+  "slug": "off-topic-a-lamentavel-evolucao-da-sociedade-moderna"
+ },
+ {
+  "n": 484,
+  "data": "2018-08-10",
+  "titulo": "[Akitando] #1 - Akitando em Seoul - Parte 1",
+  "url": "https://akitaonrails.com/2018/08/10/akitando-1-akitando-em-seoul-parte-1/",
+  "situacao": "Pessoal",
+  "tags": [
+   "viagens",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 1694,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/08/10/akitando-1-akitando-em-seoul-parte-1/index.md",
+  "slug": "akitando-1-akitando-em-seoul-parte-1"
+ },
+ {
+  "n": 486,
+  "data": "2018-08-16",
+  "titulo": "[Akitando] #2 - Akitando em Seoul - Parte 2",
+  "url": "https://akitaonrails.com/2018/08/16/akitando-2-akitando-em-seoul-parte-2/",
+  "situacao": "Pessoal",
+  "tags": [
+   "viagens",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 2108,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/08/16/akitando-2-akitando-em-seoul-parte-2/index.md",
+  "slug": "akitando-2-akitando-em-seoul-parte-2"
+ },
+ {
+  "n": 487,
+  "data": "2018-08-21",
+  "titulo": "[Akitando] #3 - Por que a Coréia do Sul é tão grande em Criptomoedas?",
+  "url": "https://akitaonrails.com/2018/08/21/akitando-3-por-que-a-coreia-do-sul-e-tao-grande-em-criptomoedas/",
+  "situacao": "Pessoal",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "politica",
+   "games",
+   "akitando"
+  ],
+  "palavras": 2398,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/08/21/akitando-3-por-que-a-coreia-do-sul-e-tao-grande-em-criptomoedas/index.md",
+  "slug": "akitando-3-por-que-a-coreia-do-sul-e-tao-grande-em-criptomoedas"
+ },
+ {
+  "n": 488,
+  "data": "2018-08-23",
+  "titulo": "[Akitando] #4 - Blockchain Week Seoul: Entendendo ICOs",
+  "url": "https://akitaonrails.com/2018/08/23/akitando-4-blockchain-week-seoul-entendendo-icos/",
+  "situacao": "Datado",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "leis-e-regulacao",
+   "akitando"
+  ],
+  "palavras": 2434,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/08/23/akitando-4-blockchain-week-seoul-entendendo-icos/index.md",
+  "slug": "akitando-4-blockchain-week-seoul-entendendo-icos"
+ },
+ {
+  "n": 494,
+  "data": "2018-09-13",
+  "titulo": "[Akitando] #10 - 9 Dicas para Palestrantes: Venda sua Caneta!",
+  "url": "https://akitaonrails.com/2018/09/13/akitando-10-9-dicas-para-palestrantes-venda-sua-caneta/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf",
+   "akitando"
+  ],
+  "palavras": 1903,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/13/akitando-10-9-dicas-para-palestrantes-venda-sua-caneta/index.md",
+  "slug": "akitando-10-9-dicas-para-palestrantes-venda-sua-caneta"
+ },
+ {
+  "n": 504,
+  "data": "2018-10-23",
+  "titulo": "[Akitando] #20 - Malta: A Ilha do Blockchain",
+  "url": "https://akitaonrails.com/2018/10/23/akitando-20-malta-a-ilha-do-blockchain/",
+  "situacao": "Datado",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "leis-e-regulacao",
+   "akitando"
+  ],
+  "palavras": 3055,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/10/23/akitando-20-malta-a-ilha-do-blockchain/index.md",
+  "slug": "akitando-20-malta-a-ilha-do-blockchain"
+ },
+ {
+  "n": 506,
+  "data": "2018-10-30",
+  "titulo": "[Akitando] #22 - Blockchains servem pra Eleições?",
+  "url": "https://akitaonrails.com/2018/10/30/akitando-22-blockchains-servem-pra-eleicoes/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf",
+   "akitando"
+  ],
+  "palavras": 2649,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/10/30/akitando-22-blockchains-servem-pra-eleicoes/index.md",
+  "slug": "akitando-22-blockchains-servem-pra-eleicoes"
+ },
+ {
+  "n": 507,
+  "data": "2018-10-31",
+  "titulo": "The Conf 2018 - Relatório da Edição",
+  "url": "https://akitaonrails.com/2018/10/31/the-conf-2018-relatorio-da-edicao/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 1563,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/10/31/the-conf-2018-edition-report/index.md",
+  "slug": "the-conf-2018-relatorio-da-edicao"
+ },
+ {
+  "n": 516,
+  "data": "2018-12-05",
+  "titulo": "[Akitando] #31 - Manifesto Anti-Parasita: Seja um Criador",
+  "url": "https://akitaonrails.com/2018/12/05/akitando-31-manifesto-anti-parasita-seja-um-criador/",
+  "situacao": "Atemporal",
+  "tags": [
+   "filosofia",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 3400,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/12/05/akitando-31-manifesto-anti-parasita-seja-um-criador/index.md",
+  "slug": "akitando-31-manifesto-anti-parasita-seja-um-criador"
+ },
+ {
+  "n": 529,
+  "data": "2019-03-19",
+  "titulo": "THE CONF 2019 - Call for Papers está no Ar!",
+  "url": "https://akitaonrails.com/2019/03/19/the-conf-2019-call-for-papers-esta-no-ar/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 658,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/03/19/the-conf-2019-call-for-papers-esta-no-ar/index.md",
+  "slug": "the-conf-2019-call-for-papers-esta-no-ar"
+ },
+ {
+  "n": 552,
+  "data": "2019-10-25",
+  "titulo": "The Conf 2019 Edition Report",
+  "url": "https://akitaonrails.com/2019/10/25/the-conf-2019-edition-report/",
+  "situacao": "Histórico",
+  "tags": [
+   "theconf"
+  ],
+  "palavras": 1215,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/10/25/the-conf-2019-edition-report/index.md",
+  "slug": "the-conf-2019-edition-report"
+ },
+ {
+  "n": 630,
+  "data": "2023-04-25",
+  "titulo": "[Akitando #141] Conversando sobre TDAH, Autismo, Ansiedade e Depressão | Tirando a Camisa de Força",
+  "url": "https://akitaonrails.com/2023/04/25/akitando-141-conversando-sobre-tdah-autismo-ansiedade-e-depressao-tirando-a-camisa-de-forca/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "pessoal",
+   "akitando"
+  ],
+  "palavras": 10947,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/04/25/akitando-141-conversando-sobre-tdah-autismo-ansiedade-e-depressao-tirando-a-camisa-de-forca/index.md",
+  "slug": "akitando-141-conversando-sobre-tdah-autismo-ansiedade-e-depressao-tirando-a-camisa-de-forca"
+ },
+ {
+  "n": 768,
+  "data": "2026-07-01",
+  "titulo": "Off-Topic: Não tenha esperança com Política - Como se tornar imune",
+  "url": "https://akitaonrails.com/2026/07/01/rant-nao-tenha-esperanca-com-politica-como-se-tornar-imune/",
+  "situacao": "Atual",
+  "tags": [
+   "politica",
+   "pessoal"
+  ],
+  "palavras": 3720,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/01/rant-nao-tenha-esperanca-com-politica-como-se-tornar-imune/index.md",
+  "slug": "rant-nao-tenha-esperanca-com-politica-como-se-tornar-imune"
+ }
+]

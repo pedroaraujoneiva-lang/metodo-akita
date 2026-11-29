@@ -1,0 +1,234 @@
+[
+ {
+  "n": 610,
+  "data": "2022-07-01",
+  "titulo": "[Akitando] #121 - Introdução a Redes: Como Dados viram Ondas? | Parte 1",
+  "url": "https://akitaonrails.com/2022/07/01/akitando-121-entendendo-transferencia-de-sinais-digitais-introducao-a-redes-parte-1/",
+  "situacao": "Atemporal",
+  "tags": [
+   "redes",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 7209,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/07/01/akitando-121-entendendo-transferencia-de-sinais-digitais-introducao-a-redes-parte-1/index.md",
+  "slug": "akitando-121-entendendo-transferencia-de-sinais-digitais-introducao-a-redes-parte-1"
+ },
+ {
+  "n": 611,
+  "data": "2022-07-13",
+  "titulo": "[Akitando] #122 - Detecção e Correção de Erros | Introdução a Redes Parte 2",
+  "url": "https://akitaonrails.com/2022/07/13/akitando-122-detecao-e-correcao-de-erros-introducao-a-redes-parte-2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "redes",
+   "armazenamento-e-backup",
+   "akitando"
+  ],
+  "palavras": 5886,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/07/13/akitando-122-detecao-e-correcao-de-erros-introducao-a-redes-parte-2/index.md",
+  "slug": "akitando-122-detecao-e-correcao-de-erros-introducao-a-redes-parte-2"
+ },
+ {
+  "n": 612,
+  "data": "2022-07-23",
+  "titulo": "[Akitando] #123 - Como sua Internet Funciona | Introdução a Redes Parte 3",
+  "url": "https://akitaonrails.com/2022/07/23/akitando-123-como-sua-internet-funciona-introducao-a-redes-parte-3/",
+  "situacao": "Atemporal",
+  "tags": [
+   "redes",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 7836,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/07/23/akitando-123-como-sua-internet-funciona-introducao-a-redes-parte-3/index.md",
+  "slug": "akitando-123-como-sua-internet-funciona-introducao-a-redes-parte-3"
+ },
+ {
+  "n": 613,
+  "data": "2022-08-04",
+  "titulo": "[Akitando] #124 - Como Funciona Sockets, Cliente, Servidor e a Web? | Introdução a Redes Parte 4",
+  "url": "https://akitaonrails.com/2022/08/04/akitando-124-como-funciona-sockets-cliente-servidor-e-a-web-introducao-a-redes-parte-4/",
+  "situacao": "Atemporal",
+  "tags": [
+   "redes",
+   "backend",
+   "javascript",
+   "akitando"
+  ],
+  "palavras": 8198,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/08/04/akitando-124-como-funciona-sockets-cliente-servidor-e-a-web-introducao-a-redes-parte-4/index.md",
+  "slug": "akitando-124-como-funciona-sockets-cliente-servidor-e-a-web-introducao-a-redes-parte-4"
+ },
+ {
+  "n": 614,
+  "data": "2022-08-17",
+  "titulo": "[Akitando] #125 - Burlando Proxies e Firewalls | Introdução a Redes Parte 5 - SSH",
+  "url": "https://akitaonrails.com/2022/08/17/akitando-125-burlando-proxies-e-firewalls-introducao-a-redes-parte-5-ssh/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "redes",
+   "backend",
+   "akitando"
+  ],
+  "palavras": 6390,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/08/17/akitando-125-burlando-proxies-e-firewalls-introducao-a-redes-parte-5-ssh/index.md",
+  "slug": "akitando-125-burlando-proxies-e-firewalls-introducao-a-redes-parte-5-ssh"
+ },
+ {
+  "n": 615,
+  "data": "2022-08-29",
+  "titulo": "[Akitando] #126 - Criando uma Rede Segura | Introdução a Redes Parte 6 - VPN e NAS",
+  "url": "https://akitaonrails.com/2022/08/29/akitando-126-criando-uma-rede-segura-introducao-a-redes-parte-6-vpn-e-nas/",
+  "situacao": "Atemporal",
+  "tags": [
+   "homelab",
+   "redes",
+   "armazenamento-e-backup",
+   "akitando"
+  ],
+  "palavras": 8711,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/08/29/akitando-126-criando-uma-rede-segura-introducao-a-redes-parte-6-vpn-e-nas/index.md",
+  "slug": "akitando-126-criando-uma-rede-segura-introducao-a-redes-parte-6-vpn-e-nas"
+ },
+ {
+  "n": 616,
+  "data": "2022-09-12",
+  "titulo": "[Akitando] #127 - Como Funciona o Boot de um Linux? | O que tem num LiveCD?",
+  "url": "https://akitaonrails.com/2022/09/12/akitando-127-como-funciona-o-boot-de-um-linux-o-que-tem-num-livecd/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linux",
+   "tutoriais",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 8155,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/09/12/akitando-127-como-funciona-o-boot-de-um-linux-o-que-tem-num-livecd/index.md",
+  "slug": "akitando-127-como-funciona-o-boot-de-um-linux-o-que-tem-num-livecd"
+ },
+ {
+  "n": 622,
+  "data": "2022-12-12",
+  "titulo": "[Akitando] #133 - Tornando sua App Web Mais Rápida! | 4 Técnicas de Otimização",
+  "url": "https://akitaonrails.com/2022/12/12/akitando-133-tornando-sua-app-web-mais-rapida-4-tecnicas-de-otimizacao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "desenvolvimento-web",
+   "sistemas-distribuidos",
+   "akitando"
+  ],
+  "palavras": 8890,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/12/12/akitando-133-tornando-sua-app-web-mais-rapida-4-tecnicas-de-otimizacao/index.md",
+  "slug": "akitando-133-tornando-sua-app-web-mais-rapida-4-tecnicas-de-otimizacao"
+ },
+ {
+  "n": 633,
+  "data": "2023-07-22",
+  "titulo": "[Akitando] #143 - Discutindo sobre Banco de Dados - Dos primórdios a Big Data",
+  "url": "https://akitaonrails.com/2023/07/22/akitando-143-discutindo-sobre-banco-de-dados-dos-primordios-a-big-data/",
+  "situacao": "Atemporal",
+  "tags": [
+   "bancos-de-dados",
+   "sistemas-distribuidos",
+   "cloud",
+   "akitando"
+  ],
+  "palavras": 16142,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/07/22/akitando-143-discutindo-sobre-banco-de-dados-dos-primordios-a-big-data/index.md",
+  "slug": "akitando-143-discutindo-sobre-banco-de-dados-dos-primordios-a-big-data"
+ },
+ {
+  "n": 647,
+  "data": "2025-04-17",
+  "titulo": "Configurando meu NAS Synology com NFS no Linux",
+  "url": "https://akitaonrails.com/2025/04/17/configurando-meu-nas-synology-com-nfs-no-linux/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "linux",
+   "redes"
+  ],
+  "palavras": 2119,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/17/configurando-meu-nas-synology-com-nfs-no-linux/index.md",
+  "slug": "configurando-meu-nas-synology-com-nfs-no-linux"
+ },
+ {
+  "n": 667,
+  "data": "2025-05-19",
+  "titulo": "História da Computação e Retro Dev no YouTube",
+  "url": "https://akitaonrails.com/2025/05/19/historia-da-computacao-e-retro-dev-no-youtube/",
+  "situacao": "Atual",
+  "tags": [
+   "historia-da-computacao",
+   "retrocomputacao",
+   "emulacao",
+   "off-topic"
+  ],
+  "palavras": 2171,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/19/historia-da-computacao-e-retro-dev-no-youtube/index.md",
+  "slug": "historia-da-computacao-e-retro-dev-no-youtube"
+ },
+ {
+  "n": 675,
+  "data": "2025-09-09",
+  "titulo": "Acessando meu Home Server com Domínio de Verdade",
+  "url": "https://akitaonrails.com/2025/09/09/acessando-meu-home-server-com-dominio-de-verdade/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "redes",
+   "containers"
+  ],
+  "palavras": 1479,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/09/acessando-meu-home-server-com-dominio-de-verdade/index.md",
+  "slug": "acessando-meu-home-server-com-dominio-de-verdade"
+ },
+ {
+  "n": 775,
+  "data": "2026-07-12",
+  "titulo": "Notícias Quânticas: Majorana 2 e entendendo Shor",
+  "url": "https://akitaonrails.com/2026/07/12/noticias-quanticas-majorana-2-e-entendendo-shor/",
+  "situacao": "Atual",
+  "tags": [
+   "computacao-quantica",
+   "ciencia"
+  ],
+  "palavras": 1712,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/12/noticias-quanticas-majorana-2-e-entendendo-shor/index.md",
+  "slug": "noticias-quanticas-majorana-2-e-entendendo-shor"
+ },
+ {
+  "n": 792,
+  "data": "2026-08-16",
+  "titulo": "O que significa o Paper do Google sobre Vulnerabilidade Quântica",
+  "url": "https://akitaonrails.com/2026/08/16/o-que-significa-o-paper-do-google-sobre-vulnerabilidade-quantica/",
+  "situacao": "Atual",
+  "tags": [
+   "computacao-quantica",
+   "bitcoin-e-criptomoedas",
+   "seguranca"
+  ],
+  "palavras": 5317,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/16/o-que-significa-o-paper-do-google-sobre-vulnerabilidade-quantica/index.md",
+  "slug": "o-que-significa-o-paper-do-google-sobre-vulnerabilidade-quantica"
+ },
+ {
+  "n": 794,
+  "data": "2026-08-19",
+  "titulo": "Guia de Sobrevivência para uma Internet Censurada",
+  "url": "https://akitaonrails.com/2026/08/19/guia-de-sobrevivencia-para-uma-internet-censurada/",
+  "situacao": "Atual",
+  "tags": [
+   "redes",
+   "seguranca",
+   "leis-e-regulacao"
+  ],
+  "palavras": 4124,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/19/guia-de-sobrevivencia-para-uma-internet-censurada/index.md",
+  "slug": "guia-de-sobrevivencia-para-uma-internet-censurada"
+ }
+]

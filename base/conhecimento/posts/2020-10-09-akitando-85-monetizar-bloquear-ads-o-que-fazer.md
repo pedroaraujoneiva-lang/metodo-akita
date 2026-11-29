@@ -1,0 +1,12 @@
+# [Akitando] #85 - Monetizar? Bloquear ADs? O que Fazer?
+- **Fonte:** https://akitaonrails.com/2020/10/09/akitando-85-monetizar-bloquear-ads-o-que-fazer/ · **Data:** 09/10/2020 · **Situação em 2026:** Histórico · decisão sobre o canal em 2020; ferramentas citadas mudaram (YouTube Vanced foi encerrado em 2022 [C]), mas o raciocínio sobre incentivos e conteúdo vale.
+- **O que é:** Como o YouTube já exibia anúncios nos vídeos não monetizados (1 em cada 3 espectadores, segundo enquete), Akita liga a monetização e promete doar 100% da receita a projetos educacionais de universidades públicas, com a Codeminer dobrando o valor por alguns meses. Mostra dados: ~4 milhões de views e 800 mil horas em 2020, 120 mil dos 170 mil inscritos vindos naquele ano (virada com os vídeos de COVID e "Aprendendo a Aprender").
+- **Ideia útil para a LLM:**
+  - Teste as "boas práticas" que todo mundo repete (vídeo de 10 minutos, um por semana) contra seus próprios dados; para ele, nenhuma fez diferença, só conteúdo de qualidade que faz o público voltar. [A] Para o PM: valide premissas de produto com métricas, não com conselho genérico. [D]
+  - Conteúdo fraco obriga clickbait, e clickbait atrai o pior público e afasta o bom. "Batom em porco" não resolve. [A]
+  - Produto feito primeiro para o usuário mais exigente (ele mesmo) e atemporal sustenta crescimento por retenção, mesmo com pausas. [A]
+  - Não depender da receita dá liberdade: sem incentivo financeiro, não há motivo para agradar ou fazer clickbait. [A] Avalie conflitos de incentivo antes de aceitar patrocínio. [D]
+  - "Coloque seu dinheiro onde está sua boca": se você não aposta na própria causa, não espere que outros apostem. [A]
+  - Plataformas priorizam o que gera mais receita para elas (espaço de recomendação é limitado). [A]
+  - Bloquear anúncios: ele usa Pi-hole num Raspberry Pi (filtro DNS) e extensão de bloqueio; desconfie de APKs de terceiros fora da loja, ou compile do código-fonte. [A]
+- **Correção:** no fim ele pede para divulgar a "professores de universidades particulares", mas antes disse que o foco são universidades públicas; provavelmente quis dizer públicas. [D]

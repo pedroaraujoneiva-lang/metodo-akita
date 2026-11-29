@@ -1,0 +1,4 @@
+# [Small Bites] Trocando de SASS para SASSC e colocando no Heroku
+- **Fonte:** https://akitaonrails.com/2015/05/15/small-bites-trocando-de-sass-para-sassc-e-colocando-no-heroku/ · **Data:** 15/05/2015 · **Situação em 2026:** Obsoleto · Ruby Sass foi descontinuado (2019), libsass/sassc também foram depreciados; hoje o padrão é Dart Sass (gem `dartsass-rails`) ou CSS nativo. `heroku-buildpack-multi` deu lugar a buildpacks múltiplos nativos.
+- **O que é:** trocar `sass-rails` (Sass em Ruby, lento) por `sassc-rails` (libsass em C) para acelerar o deploy, configurando buildpacks extras no Heroku.
+- **Ideia útil para a LLM:** quando uma etapa de build é lenta por ferramenta antiga, troque pela implementação mantida e mais rápida, conferindo compatibilidade antes (ele cita tabela de 98,5%). [A] Em 2026: use Dart Sass ou dispense pré-processador. [C]

@@ -1,0 +1,412 @@
+[
+ {
+  "n": 602,
+  "data": "2022-01-29",
+  "titulo": "[Akitando] #113 - A Forma Ideal de Projetos Web | Os 12 Fatores",
+  "url": "https://akitaonrails.com/2022/01/29/akitando-113-a-forma-ideal-de-projetos-web-os-12-fatores/",
+  "situacao": "Atemporal",
+  "tags": [
+   "arquitetura-de-software",
+   "devops",
+   "desenvolvimento-web",
+   "akitando"
+  ],
+  "palavras": 5999,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/01/29/akitando-113-a-forma-ideal-de-projetos-web-os-12-fatores/index.md",
+  "slug": "akitando-113-a-forma-ideal-de-projetos-web-os-12-fatores"
+ },
+ {
+  "n": 608,
+  "data": "2022-05-30",
+  "titulo": "[Akitando] #119 - Rant: Aprendizado na Beira do Caos | Rated R",
+  "url": "https://akitaonrails.com/2022/05/30/akitando-119-rant-aprendizado-na-beira-do-caos-rated-r/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 10650,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/05/30/akitando-119-rant-aprendizado-na-beira-do-caos-rated-r/index.md",
+  "slug": "akitando-119-rant-aprendizado-na-beira-do-caos-rated-r"
+ },
+ {
+  "n": 609,
+  "data": "2022-06-13",
+  "titulo": "[Akitando] #120 - Discutindo Gestão",
+  "url": "https://akitaonrails.com/2022/06/13/akitando-120-discutindo-gestao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "agile",
+   "akitando"
+  ],
+  "palavras": 9519,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/06/13/akitando-120-discutindo-gestao/index.md",
+  "slug": "akitando-120-discutindo-gestao"
+ },
+ {
+  "n": 619,
+  "data": "2022-10-25",
+  "titulo": "[Akitando] #130 - Rant: Projetos, TESTES e Estimativa??? | Rated-R",
+  "url": "https://akitaonrails.com/2022/10/25/akitando-130-rant-projetos-testes-e-estimativa-rated-r/",
+  "situacao": "Atemporal",
+  "tags": [
+   "testes",
+   "engenharia-de-software",
+   "agile",
+   "akitando"
+  ],
+  "palavras": 9545,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/10/25/akitando-130-rant-projetos-testes-e-estimativa-rated-r/index.md",
+  "slug": "akitando-130-rant-projetos-testes-e-estimativa-rated-r"
+ },
+ {
+  "n": 620,
+  "data": "2022-11-08",
+  "titulo": "[Akitando] #131 - Sua Segurança é uma DROGA | Gerenciadores de Senhas, 2FA, Encriptação",
+  "url": "https://akitaonrails.com/2022/11/08/akitando-131-sua-seguranca-e-uma-droga-gerenciadores-de-senhas-2fa-encriptacao/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "produtividade",
+   "akitando"
+  ],
+  "palavras": 7521,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/11/08/akitando-131-sua-seguranca-e-uma-droga-gerenciadores-de-senhas-2fa-encriptacao/index.md",
+  "slug": "akitando-131-sua-seguranca-e-uma-droga-gerenciadores-de-senhas-2fa-encriptacao"
+ },
+ {
+  "n": 625,
+  "data": "2023-01-18",
+  "titulo": "[Akitando] #136 - Python? Java? Rust? Qual a Diferença? | Discutindo Linguagens",
+  "url": "https://akitaonrails.com/2023/01/18/akitando-136-python-java-rust-qual-a-diferenca-discutindo-linguagens/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 8657,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/01/18/akitando-136-python-java-rust-qual-a-diferenca-discutindo-linguagens/index.md",
+  "slug": "akitando-136-python-java-rust-qual-a-diferenca-discutindo-linguagens"
+ },
+ {
+  "n": 626,
+  "data": "2023-02-01",
+  "titulo": "[Akitando] #137 - Games em Máquina Virtual com GPU Passthrough | Entendendo QEMU, KVM, Libvirt",
+  "url": "https://akitaonrails.com/2023/02/01/akitando-137-games-em-maquina-virtual-com-gpu-passthrough-entendendo-qemu-kvm-libvirt/",
+  "situacao": "Atemporal",
+  "tags": [
+   "games",
+   "hardware",
+   "performance",
+   "akitando"
+  ],
+  "palavras": 12650,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/02/01/akitando-137-games-em-maquina-virtual-com-gpu-passthrough-entendendo-qemu-kvm-libvirt/index.md",
+  "slug": "akitando-137-games-em-maquina-virtual-com-gpu-passthrough-entendendo-qemu-kvm-libvirt"
+ },
+ {
+  "n": 634,
+  "data": "2023-08-11",
+  "titulo": "[Akitando] #144 - Modelagem de Software é Difícil? | \"Ver\" vs \"Enxergar\"",
+  "url": "https://akitaonrails.com/2023/08/11/akitando-144-modelagem-de-software-e-dificil-ver-vs-enxergar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "arquitetura-de-software",
+   "engenharia-de-software",
+   "aprendizado",
+   "akitando"
+  ],
+  "palavras": 9381,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/08/11/akitando-144-modelagem-de-software-e-dificil-ver-vs-enxergar/index.md",
+  "slug": "akitando-144-modelagem-de-software-e-dificil-ver-vs-enxergar"
+ },
+ {
+  "n": 635,
+  "data": "2023-09-20",
+  "titulo": "[Akitando] #145 - 16 Linguagens em 16 Dias: Minha Saga da Rinha de Backend",
+  "url": "https://akitaonrails.com/2023/09/20/akitando-145-16-linguagens-em-16-dias-minha-saga-da-rinha-de-backend/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "linguagens-de-programacao",
+   "backend",
+   "akitando"
+  ],
+  "palavras": 18434,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/09/20/akitando-145-16-linguagens-em-16-dias-minha-saga-da-rinha-de-backend/index.md",
+  "slug": "akitando-145-16-linguagens-em-16-dias-minha-saga-da-rinha-de-backend"
+ },
+ {
+  "n": 636,
+  "data": "2023-10-19",
+  "titulo": "[Akitando] #146 - Protegendo e Recuperando Dados Perdidos - Git, Backup, BTRFS",
+  "url": "https://akitaonrails.com/2023/10/19/akitando-146-protegendo-e-recuperando-dados-perdidos-git-backup-btrfs/",
+  "situacao": "Atemporal",
+  "tags": [
+   "armazenamento-e-backup",
+   "controle-de-versao",
+   "seguranca",
+   "akitando"
+  ],
+  "palavras": 12393,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/10/19/akitando-146-protegendo-e-recuperando-dados-perdidos-git-backup-btrfs/index.md",
+  "slug": "akitando-146-protegendo-e-recuperando-dados-perdidos-git-backup-btrfs"
+ },
+ {
+  "n": 637,
+  "data": "2023-11-10",
+  "titulo": "[Akitando] #147 - Criptografia na Prática - Certificados, BitTorrent, Git, Bitcoin",
+  "url": "https://akitaonrails.com/2023/11/10/akitando-147-criptografia-na-pratica-certificados-bittorrent-git-bitcoin/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "bitcoin-e-criptomoedas",
+   "controle-de-versao",
+   "akitando"
+  ],
+  "palavras": 12714,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/11/10/akitando-147-criptografia-na-pratica-certificados-bittorrent-git-bitcoin/index.md",
+  "slug": "akitando-147-criptografia-na-pratica-certificados-bittorrent-git-bitcoin"
+ },
+ {
+  "n": 639,
+  "data": "2023-12-16",
+  "titulo": "[Akitando] #149 - Configurando Docker Compose, Postgres, com Testes de Carga - Parte Final da Rinha de Backend",
+  "url": "https://akitaonrails.com/2023/12/16/akitando-149-configurando-docker-compose-postgres-com-testes-de-carga-parte-final-da-rinha-de-backend/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "containers",
+   "bancos-de-dados",
+   "akitando"
+  ],
+  "palavras": 16899,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/12/16/akitando-149-configurando-docker-compose-postgres-com-testes-de-carga-parte-final-da-rinha-de-backend/index.md",
+  "slug": "akitando-149-configurando-docker-compose-postgres-com-testes-de-carga-parte-final-da-rinha-de-backend"
+ },
+ {
+  "n": 646,
+  "data": "2025-04-17",
+  "titulo": "Configuração da BIOS do meu PC - X670E Aorus Xtreme",
+  "url": "https://akitaonrails.com/2025/04/17/configuracao-da-bios-do-meu-pc-x670e-aorus-xtreme/",
+  "situacao": "Atual",
+  "tags": [
+   "hardware",
+   "performance",
+   "linux"
+  ],
+  "palavras": 3371,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/17/configuracao-da-bios-do-meu-pc-x670e-aorus-xtreme/index.md",
+  "slug": "configuracao-da-bios-do-meu-pc-x670e-aorus-xtreme"
+ },
+ {
+  "n": 655,
+  "data": "2025-04-24",
+  "titulo": "Acessando seu NAS usando iSCSI em vez de SMB",
+  "url": "https://akitaonrails.com/2025/04/24/acessando-seu-nas-usando-iscsi-em-vez-de-smb/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "armazenamento-e-backup",
+   "performance"
+  ],
+  "palavras": 1991,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/24/acessando-seu-nas-usando-iscsi-em-vez-de-smb/index.md",
+  "slug": "acessando-seu-nas-usando-iscsi-em-vez-de-smb"
+ },
+ {
+  "n": 668,
+  "data": "2025-05-21",
+  "titulo": "Seu Windows pode estar Capado sem Você Saber. Cheque isto!!",
+  "url": "https://akitaonrails.com/2025/05/21/seu-windows-pode-estar-capado-sem-voce-saber-cheque-isto/",
+  "situacao": "Atual",
+  "tags": [
+   "microsoft",
+   "performance",
+   "hardware"
+  ],
+  "palavras": 1877,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/21/seu-windows-pode-estar-capado-sem-voce-saber-cheque-isto/index.md",
+  "slug": "seu-windows-pode-estar-capado-sem-voce-saber-cheque-isto"
+ },
+ {
+  "n": 676,
+  "data": "2025-09-09",
+  "titulo": "Omarchy 2.0 - Entendendo SSH e Yubikeys",
+  "url": "https://akitaonrails.com/2025/09/09/omarchy-2-0-entendendo-ssh-e-yubikeys/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "seguranca",
+   "linux"
+  ],
+  "palavras": 1539,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/09/omarchy-2-0-entendendo-ssh-e-yubikeys/index.md",
+  "slug": "omarchy-2-0-entendendo-ssh-e-yubikeys"
+ },
+ {
+  "n": 679,
+  "data": "2025-09-10",
+  "titulo": "Omarchy 2.0 - Bitwarden Self-Hosted / VaultWarden",
+  "url": "https://akitaonrails.com/2025/09/10/omarchy-2-0-bitwarden-self-hosted-vaultwarden/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "homelab",
+   "containers",
+   "seguranca"
+  ],
+  "palavras": 1464,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/10/omarchy-2-0-bitwarden-self-hosted-vaultwarden/index.md",
+  "slug": "omarchy-2-0-bitwarden-self-hosted-vaultwarden"
+ },
+ {
+  "n": 681,
+  "data": "2025-09-10",
+  "titulo": "Protegendo seu Home Server com Cloudflare Zero Trust",
+  "url": "https://akitaonrails.com/2025/09/10/protegendo-seu-home-server-com-cloudflare-zero-trust/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "seguranca",
+   "cloud"
+  ],
+  "palavras": 1706,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/10/protegendo-seu-home-server-com-cloudflare-zero-trust/index.md",
+  "slug": "protegendo-seu-home-server-com-cloudflare-zero-trust"
+ },
+ {
+  "n": 685,
+  "data": "2025-09-14",
+  "titulo": "Coisas que \"Iniciantes\" Ignoram sobre PCs",
+  "url": "https://akitaonrails.com/2025/09/14/coisas-que-iniciantes-ignoram-sobre-pcs/",
+  "situacao": "Atual",
+  "tags": [
+   "hardware",
+   "performance"
+  ],
+  "palavras": 10894,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/14/coisas-que-iniciantes-ignoram-sobre-pcs/index.md",
+  "slug": "coisas-que-iniciantes-ignoram-sobre-pcs"
+ },
+ {
+  "n": 757,
+  "data": "2026-05-30",
+  "titulo": "Boas práticas de projetos de código aberto com LLM - O Mínimo",
+  "url": "https://akitaonrails.com/2026/05/30/boas-praticas-projetos-codigo-aberto-llm-o-minimo/",
+  "situacao": "Atual",
+  "tags": [
+   "open-source",
+   "engenharia-de-software",
+   "devops"
+  ],
+  "palavras": 3232,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/30/boas-praticas-projetos-codigo-aberto-llm-o-minimo/index.md",
+  "slug": "boas-praticas-projetos-codigo-aberto-llm-o-minimo"
+ },
+ {
+  "n": 771,
+  "data": "2026-07-08",
+  "titulo": "Fiz o Fable 5 analisar código do TikTok, Clash of Kings e Gov.br - Entendendo Fingerprint",
+  "url": "https://akitaonrails.com/2026/07/08/fable-5-analisar-codigo-tiktok-clash-of-kings-govbr-fingerprint/",
+  "situacao": "Atual",
+  "tags": [
+   "seguranca",
+   "engenharia-de-software"
+  ],
+  "palavras": 2234,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/08/fable-5-analisar-codigo-tiktok-clash-of-kings-govbr-fingerprint/index.md",
+  "slug": "fable-5-analisar-codigo-tiktok-clash-of-kings-govbr-fingerprint"
+ },
+ {
+  "n": 784,
+  "data": "2026-07-31",
+  "titulo": "URGENTE - Se você guarda Bitcoins em ColdCard: MOVA TUDO",
+  "url": "https://akitaonrails.com/2026/07/31/urgente-se-voce-guarda-bitcoins-em-coldcard-mova-tudo/",
+  "situacao": "Atual",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "seguranca",
+   "hardware"
+  ],
+  "palavras": 7038,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/31/urgente-se-voce-guarda-bitcoins-em-coldcard-mova-tudo/index.md",
+  "slug": "urgente-se-voce-guarda-bitcoins-em-coldcard-mova-tudo"
+ },
+ {
+  "n": 785,
+  "data": "2026-08-01",
+  "titulo": "Explorando o problema escandaloso do RNG da Coinkite",
+  "url": "https://akitaonrails.com/2026/08/01/explorando-o-problema-escandaloso-do-rng-da-coinkite/",
+  "situacao": "Atual",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "seguranca",
+   "hardware"
+  ],
+  "palavras": 4962,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/01/explorando-o-problema-escandaloso-do-rng-da-coinkite/index.md",
+  "slug": "explorando-o-problema-escandaloso-do-rng-da-coinkite"
+ },
+ {
+  "n": 786,
+  "data": "2026-08-07",
+  "titulo": "Por que uma eleição digital perfeita ainda não seria viável?",
+  "url": "https://akitaonrails.com/2026/08/07/por-que-uma-eleicao-digital-perfeita-ainda-nao-seria-viavel/",
+  "situacao": "Atual",
+  "tags": [
+   "politica",
+   "seguranca",
+   "tutoriais"
+  ],
+  "palavras": 7894,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/07/por-que-uma-eleicao-digital-perfeita-ainda-nao-seria-viavel/index.md",
+  "slug": "por-que-uma-eleicao-digital-perfeita-ainda-nao-seria-viavel"
+ },
+ {
+  "n": 788,
+  "data": "2026-08-12",
+  "titulo": "Davi e Golias digital: Entendendo MegaLag vs Honey/Paypal",
+  "url": "https://akitaonrails.com/2026/08/12/davi-e-golias-digital-entendendo-megalag-vs-honey-paypal/",
+  "situacao": "Atual",
+  "tags": [
+   "seguranca",
+   "mercado-de-tecnologia"
+  ],
+  "palavras": 4095,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/12/davi-e-golias-digital-entendendo-megalag-vs-honey-paypal/index.md",
+  "slug": "davi-e-golias-digital-entendendo-megalag-vs-honey-paypal"
+ },
+ {
+  "n": 789,
+  "data": "2026-08-13",
+  "titulo": "Entendendo a censura ao Discord e a ECA digital",
+  "url": "https://akitaonrails.com/2026/08/13/entendendo-a-censura-ao-discord-e-a-eca-digital/",
+  "situacao": "Atual",
+  "tags": [
+   "seguranca",
+   "leis-e-regulacao",
+   "politica"
+  ],
+  "palavras": 4915,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/13/entendendo-a-censura-ao-discord-e-a-eca-digital/index.md",
+  "slug": "entendendo-a-censura-ao-discord-e-a-eca-digital"
+ },
+ {
+  "n": 836,
+  "data": "2026-11-04",
+  "titulo": "TikTok tecnicamente não se enquadra nas leis Brasileiras (LGPD/Felca). Entenda",
+  "url": "https://akitaonrails.com/2026/11/04/tiktok-tecnicamente-nao-se-enquadra-nas-leis-brasileiras-lgpd-felca/",
+  "situacao": "Atual",
+  "tags": [
+   "seguranca",
+   "leis-e-regulacao"
+  ],
+  "palavras": 3715,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/11/04/tiktok-tecnicamente-nao-se-enquadra-nas-leis-brasileiras-lgpd-felca/index.md",
+  "slug": "tiktok-tecnicamente-nao-se-enquadra-nas-leis-brasileiras-lgpd-felca"
+ }
+]

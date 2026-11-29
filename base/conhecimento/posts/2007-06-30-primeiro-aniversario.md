@@ -1,0 +1,4 @@
+# Primeiro Aniversário
+- **Fonte:** https://akitaonrails.com/2007/06/30/primeiro-aniversario/ · **Data:** 30/06/2007 · **Situação em 2026:** Pessoal · relato de um mês trabalhando remoto na Surgeworks (o título fala em "aniversário", mas é de um mês).
+- **O que é:** o Akita compara o ambiente de confiança e boa comunicação da Surgeworks (equipe distribuída por e-mail e IM) com anos de consultoria sem espaço técnico, e relata a dificuldade das primeiras semanas de home office: perda de rotina, dispersão, sensação de improdutividade.
+- **Ideia útil para a LLM:** trabalho remoto exige rotina e disciplina explícitas (horários fixos, uma tarefa por vez); muitos interesses em paralelo impedem terminar qualquer um [A]. Bom ambiente técnico = discussão de igual para igual e comunicação diária [A].

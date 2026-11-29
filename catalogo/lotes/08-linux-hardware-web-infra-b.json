@@ -1,0 +1,598 @@
+[
+ {
+  "n": 565,
+  "data": "2020-05-05",
+  "titulo": "[Akitando #78] - Entendendo Teclados Mecânicos | Minha coleção - Parte 1",
+  "url": "https://akitaonrails.com/2020/05/05/akitando-78-entendendo-teclados-mecanicos-minha-colecao-parte-1/",
+  "situacao": "Pessoal",
+  "tags": [
+   "teclados",
+   "hardware",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 8691,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/05/05/akitando-78-entendendo-teclados-mecanicos-minha-colecao-parte-1/index.md",
+  "slug": "akitando-78-entendendo-teclados-mecanicos-minha-colecao-parte-1"
+ },
+ {
+  "n": 568,
+  "data": "2020-05-12",
+  "titulo": "[Akitando #79] Teclados Mecânicos Exóticos | Minha coleção - Parte 2",
+  "url": "https://akitaonrails.com/2020/05/12/akitando-79-teclados-mecanicos-exoticos-minha-colecao-parte-2/",
+  "situacao": "Pessoal",
+  "tags": [
+   "teclados",
+   "hardware",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 8449,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/05/12/akitando-79-teclados-mecanicos-exoticos-minha-colecao-parte-2/index.md",
+  "slug": "akitando-79-teclados-mecanicos-exoticos-minha-colecao-parte-2"
+ },
+ {
+  "n": 570,
+  "data": "2020-06-18",
+  "titulo": "[Akitando] #81 - Aprendendo sobre Computadores com Super Mario (do jeito Hardcore++)",
+  "url": "https://akitaonrails.com/2020/06/18/akitando-81-aprendendo-sobre-computadores-com-super-mario-do-jeito-hardcore/",
+  "situacao": "Pessoal",
+  "tags": [
+   "retrocomputacao",
+   "games",
+   "emulacao",
+   "akitando"
+  ],
+  "palavras": 17028,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/06/18/akitando-81-aprendendo-sobre-computadores-com-super-mario-do-jeito-hardcore/index.md",
+  "slug": "akitando-81-aprendendo-sobre-computadores-com-super-mario-do-jeito-hardcore"
+ },
+ {
+  "n": 578,
+  "data": "2020-12-22",
+  "titulo": "[Akitando] #89 - Introdução a Videogames e Emuladores",
+  "url": "https://akitaonrails.com/2020/12/22/akitando-89-introducao-a-videogames-e-emuladores/",
+  "situacao": "Pessoal",
+  "tags": [
+   "emulacao",
+   "games",
+   "retrocomputacao",
+   "akitando"
+  ],
+  "palavras": 6449,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/12/22/akitando-89-introducao-a-videogames-e-emuladores/index.md",
+  "slug": "akitando-89-introducao-a-videogames-e-emuladores"
+ },
+ {
+  "n": 587,
+  "data": "2021-05-26",
+  "titulo": "[Akitando] #98 - A Longa História de CPUs e GPUs | Jogos de Windows em Linux??",
+  "url": "https://akitaonrails.com/2021/05/26/akitando-98-a-longa-historia-de-cpus-e-gpus-jogos-de-windows-em-linux/",
+  "situacao": "Pessoal",
+  "tags": [
+   "linux",
+   "games",
+   "hardware",
+   "akitando"
+  ],
+  "palavras": 13123,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/05/26/akitando-98-a-longa-historia-de-cpus-e-gpus-jogos-de-windows-em-linux/index.md",
+  "slug": "akitando-98-a-longa-historia-de-cpus-e-gpus-jogos-de-windows-em-linux"
+ },
+ {
+  "n": 588,
+  "data": "2021-06-09",
+  "titulo": "[Akitando] #99 - Quebrei 3 HDs: Entendendo Armazenamento",
+  "url": "https://akitaonrails.com/2021/06/09/akitando-99-quebrei-3-hds-entendendo-armazenamento/",
+  "situacao": "Datado",
+  "tags": [
+   "armazenamento-e-backup",
+   "homelab",
+   "hardware",
+   "akitando"
+  ],
+  "palavras": 5332,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/06/09/akitando-99-quebrei-3-hds-entendendo-armazenamento/index.md",
+  "slug": "akitando-99-quebrei-3-hds-entendendo-armazenamento"
+ },
+ {
+  "n": 595,
+  "data": "2021-10-01",
+  "titulo": "[Akitando] #105 - Mostrando meu Setup de Gravação | Aprendendo sobre CODECs",
+  "url": "https://akitaonrails.com/2021/10/01/akitando-105-mostrando-meu-setup-de-gravacao-aprendendo-sobre-codecs/",
+  "situacao": "Datado",
+  "tags": [
+   "audio-e-video",
+   "hardware",
+   "akitando"
+  ],
+  "palavras": 6843,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/10/01/akitando-105-mostrando-meu-setup-de-gravacao-aprendendo-sobre-codecs/index.md",
+  "slug": "akitando-105-mostrando-meu-setup-de-gravacao-aprendendo-sobre-codecs"
+ },
+ {
+  "n": 601,
+  "data": "2022-01-10",
+  "titulo": "[Akitando] #112 - Subindo Aplicações Web em Produção | Aprendendo HEROKU",
+  "url": "https://akitaonrails.com/2022/01/10/akitando-112-subindo-aplicacoes-web-em-producao-aprendendo-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "devops",
+   "cloud",
+   "desenvolvimento-web",
+   "akitando"
+  ],
+  "palavras": 7362,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/01/10/akitando-112-subindo-aplicacoes-web-em-producao-aprendendo-heroku/index.md",
+  "slug": "akitando-112-subindo-aplicacoes-web-em-producao-aprendendo-heroku"
+ },
+ {
+  "n": 603,
+  "data": "2022-02-15",
+  "titulo": "[Akitando] #114 - O Melhor Setup Dev com Arch e WSL2",
+  "url": "https://akitaonrails.com/2022/02/15/akitando-114-o-melhor-setup-dev-com-arch-e-wsl2/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "ferramentas-de-desenvolvimento",
+   "microsoft",
+   "akitando"
+  ],
+  "palavras": 14067,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/02/15/akitando-114-o-melhor-setup-dev-com-arch-e-wsl2/index.md",
+  "slug": "akitando-114-o-melhor-setup-dev-com-arch-e-wsl2"
+ },
+ {
+  "n": 604,
+  "data": "2022-03-07",
+  "titulo": "[Akitando] #115 - Caminho pro Melhor Teclado do Mundo!",
+  "url": "https://akitaonrails.com/2022/03/07/akitando-115-caminho-pro-melhor-teclado-do-mundo/",
+  "situacao": "Pessoal",
+  "tags": [
+   "teclados",
+   "hardware",
+   "produtividade",
+   "akitando"
+  ],
+  "palavras": 12286,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/03/07/akitando-115-caminho-pro-melhor-teclado-do-mundo/index.md",
+  "slug": "akitando-115-caminho-pro-melhor-teclado-do-mundo"
+ },
+ {
+  "n": 617,
+  "data": "2022-09-25",
+  "titulo": "[Akitando] #128 - Entendendo Pacotes com Slackware | Deb, Apt, Tarbals",
+  "url": "https://akitaonrails.com/2022/09/25/akitando-128-entendendo-pacotes-com-slackware-deb-apt-tarbals/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "tutoriais",
+   "akitando"
+  ],
+  "palavras": 7825,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/09/25/akitando-128-entendendo-pacotes-com-slackware-deb-apt-tarbals/index.md",
+  "slug": "akitando-128-entendendo-pacotes-com-slackware-deb-apt-tarbals"
+ },
+ {
+  "n": 618,
+  "data": "2022-10-11",
+  "titulo": "[Akitando] #129 - Apanhando do Gentoo | Melhor Linux???",
+  "url": "https://akitaonrails.com/2022/10/11/akitando-129-apanhando-do-gentoo-melhor-linux/",
+  "situacao": "Pessoal",
+  "tags": [
+   "linux",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 8304,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/10/11/akitando-129-apanhando-do-gentoo-melhor-linux/index.md",
+  "slug": "akitando-129-apanhando-do-gentoo-melhor-linux"
+ },
+ {
+  "n": 623,
+  "data": "2022-12-23",
+  "titulo": "[Akitando] #134 - Top 3 Distros Linux | Qual Recomendo?",
+  "url": "https://akitaonrails.com/2022/12/23/akitando-134-top-3-distros-linux-qual-recomendo/",
+  "situacao": "Pessoal",
+  "tags": [
+   "linux",
+   "reviews",
+   "akitando"
+  ],
+  "palavras": 3371,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2022/12/23/akitando-134-top-3-distros-linux-qual-recomendo/index.md",
+  "slug": "akitando-134-top-3-distros-linux-qual-recomendo"
+ },
+ {
+  "n": 628,
+  "data": "2023-03-02",
+  "titulo": "[Akitando #139] - Entendendo Como Containers Funcionam",
+  "url": "https://akitaonrails.com/2023/03/02/akitando-139-entendendo-como-containers-funcionam/",
+  "situacao": "Datado",
+  "tags": [
+   "containers",
+   "linux",
+   "devops",
+   "akitando"
+  ],
+  "palavras": 9040,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/03/02/akitando-139-entendendo-como-containers-funcionam/index.md",
+  "slug": "akitando-139-entendendo-como-containers-funcionam"
+ },
+ {
+  "n": 641,
+  "data": "2024-04-03",
+  "titulo": "Meu \"Netflix Pessoal\" com Docker Compose",
+  "url": "https://akitaonrails.com/2024/04/03/meu-netflix-pessoal-com-docker-compose/",
+  "situacao": "Datado",
+  "tags": [
+   "homelab",
+   "containers",
+   "audio-e-video"
+  ],
+  "palavras": 8878,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2024/04/03/meu-netflix-pessoal-com-docker-compose/index.md",
+  "slug": "meu-netflix-pessoal-com-docker-compose"
+ },
+ {
+  "n": 642,
+  "data": "2024-10-24",
+  "titulo": "Meus Teclados Modernos Favoritos",
+  "url": "https://akitaonrails.com/2024/10/24/meus-teclados-modernos-favoritos/",
+  "situacao": "Pessoal",
+  "tags": [
+   "teclados",
+   "hardware",
+   "reviews"
+  ],
+  "palavras": 8447,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2024/10/24/meus-teclados-modernos-favoritos/index.md",
+  "slug": "meus-teclados-modernos-favoritos"
+ },
+ {
+  "n": 643,
+  "data": "2024-10-30",
+  "titulo": "Omakub pra Manjaro e ArchWSL",
+  "url": "https://akitaonrails.com/2024/10/30/omakub-pra-manjaro-e-archwsl/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "ferramentas-de-desenvolvimento",
+   "open-source"
+  ],
+  "palavras": 4681,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2024/10/30/omakub-pra-manjaro-e-archwsl/index.md",
+  "slug": "omakub-pra-manjaro-e-archwsl"
+ },
+ {
+  "n": 645,
+  "data": "2025-04-17",
+  "titulo": "NVIDIA e Wayland - Problemas pra PCI Passthrough em VMs",
+  "url": "https://akitaonrails.com/2025/04/17/nvidia-e-wayland-problemas-pra-pci-passthrough-em-vms/",
+  "situacao": "Atual",
+  "tags": [
+   "linux",
+   "hardware"
+  ],
+  "palavras": 1283,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/17/nvidia-e-wayland-problemas-pra-pci-passthrough-em-vms/index.md",
+  "slug": "nvidia-e-wayland-problemas-pra-pci-passthrough-em-vms"
+ },
+ {
+  "n": 670,
+  "data": "2025-08-29",
+  "titulo": "Como Contribuir no Blog do AkitaOnRails usando Docker",
+  "url": "https://akitaonrails.com/2025/08/29/como-contribuir-no-blog-do-akitaonrails-usando-docker/",
+  "situacao": "Atual",
+  "tags": [
+   "open-source",
+   "containers",
+   "tutoriais"
+  ],
+  "palavras": 355,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/08/29/como-contribuir-no-blog-do-akitaonrails-usando-docker/index.md",
+  "slug": "como-contribuir-no-blog-do-akitaonrails-usando-docker"
+ },
+ {
+  "n": 671,
+  "data": "2025-08-29",
+  "titulo": "Instalando Omarchy 2.0 do Zero - Anotações Pessoais",
+  "url": "https://akitaonrails.com/2025/08/29/new-omarchy-2-0-install/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux",
+   "armazenamento-e-backup"
+  ],
+  "palavras": 7129,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/08/29/new-omarchy-2-0-install/index.md",
+  "slug": "new-omarchy-2-0-install"
+ },
+ {
+  "n": 672,
+  "data": "2025-09-07",
+  "titulo": "Omarchy 2.0 - LazyVim - LazyExtras",
+  "url": "https://akitaonrails.com/2025/09/07/omarchy-2-0-lazyvim-lazyextras/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "tutoriais"
+  ],
+  "palavras": 1030,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/07/omarchy-2-0-lazyvim-lazyextras/index.md",
+  "slug": "omarchy-2-0-lazyvim-lazyextras"
+ },
+ {
+  "n": 673,
+  "data": "2025-09-07",
+  "titulo": "Omarchy 2.0 - Mise pra organizar ambientes de desenvolvimento",
+  "url": "https://akitaonrails.com/2025/09/07/omarchy-2-0-mise-pra-organizar-ambientes-de-desenvolvimento/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "containers"
+  ],
+  "palavras": 826,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/07/omarchy-2-0-mise-pra-organizar-ambientes-de-desenvolvimento/index.md",
+  "slug": "omarchy-2-0-mise-pra-organizar-ambientes-de-desenvolvimento"
+ },
+ {
+  "n": 674,
+  "data": "2025-09-07",
+  "titulo": "Omarchy 2.0 - ZSH Configs",
+  "url": "https://akitaonrails.com/2025/09/07/omarchy-2-0-zsh-configs/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "automacao"
+  ],
+  "palavras": 774,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/07/omarchy-2-0-zsh-configs/index.md",
+  "slug": "omarchy-2-0-zsh-configs"
+ },
+ {
+  "n": 677,
+  "data": "2025-09-09",
+  "titulo": "Omarchy 2.0 - TUIs (Terminal User Interface Apps)",
+  "url": "https://akitaonrails.com/2025/09/09/omarchy-2-0-tuis/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "linux"
+  ],
+  "palavras": 1507,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/09/omarchy-2-0-tuis/index.md",
+  "slug": "omarchy-2-0-tuis"
+ },
+ {
+  "n": 678,
+  "data": "2025-09-10",
+  "titulo": "Instalando Grafana no meu Home Server",
+  "url": "https://akitaonrails.com/2025/09/10/instalando-grafana-no-meu-home-server/",
+  "situacao": "Atual",
+  "tags": [
+   "homelab",
+   "containers",
+   "devops"
+  ],
+  "palavras": 863,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/10/instalando-grafana-no-meu-home-server/index.md",
+  "slug": "instalando-grafana-no-meu-home-server"
+ },
+ {
+  "n": 680,
+  "data": "2025-09-10",
+  "titulo": "Meu Novo Blog - Como Eu Fiz",
+  "url": "https://akitaonrails.com/2025/09/10/meu-novo-blog-como-eu-fiz/",
+  "situacao": "Atual",
+  "tags": [
+   "blog",
+   "devops",
+   "automacao"
+  ],
+  "palavras": 2650,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/10/meu-novo-blog-como-eu-fiz/index.md",
+  "slug": "meu-novo-blog-como-eu-fiz"
+ },
+ {
+  "n": 682,
+  "data": "2025-09-12",
+  "titulo": "Omarchy 2.0 - Indicado pra Iniciantes?",
+  "url": "https://akitaonrails.com/2025/09/12/omarchy-2-0-indicado-pra-iniciantes/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux",
+   "tutoriais"
+  ],
+  "palavras": 2062,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/12/omarchy-2-0-indicado-pra-iniciantes/index.md",
+  "slug": "omarchy-2-0-indicado-pra-iniciantes"
+ },
+ {
+  "n": 683,
+  "data": "2025-09-12",
+  "titulo": "Omarchy 2.0 - Instale com a ISO do Omarchy",
+  "url": "https://akitaonrails.com/2025/09/12/omarchy-2-0-instale-com-a-iso-do-omarchy/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux",
+   "tutoriais"
+  ],
+  "palavras": 1199,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/12/omarchy-2-0-instale-com-a-iso-do-omarchy/index.md",
+  "slug": "omarchy-2-0-instale-com-a-iso-do-omarchy"
+ },
+ {
+  "n": 684,
+  "data": "2025-09-12",
+  "titulo": "Omarchy 2.0 - Básico de LazyVim",
+  "url": "https://akitaonrails.com/2025/09/12/omarchy-2-0-basico-de-lazyvim/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "ferramentas-de-desenvolvimento",
+   "tutoriais"
+  ],
+  "palavras": 2114,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/12/omarchy-2-0-basico-de-lazyvim/index.md",
+  "slug": "omarchy-2-0-basico-de-lazyvim"
+ },
+ {
+  "n": 686,
+  "data": "2025-09-14",
+  "titulo": "Tudo que Precisa Saber Sobre Retro-Gaming",
+  "url": "https://akitaonrails.com/2025/09/14/tudo-que-precisa-saber-sobre-retro-gaming/",
+  "situacao": "Atual",
+  "tags": [
+   "games",
+   "emulacao",
+   "retrocomputacao",
+   "off-topic"
+  ],
+  "palavras": 9917,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/09/14/tudo-que-precisa-saber-sobre-retro-gaming/index.md",
+  "slug": "tudo-que-precisa-saber-sobre-retro-gaming"
+ },
+ {
+  "n": 687,
+  "data": "2025-11-20",
+  "titulo": "Omarchy - Não entrar em Sleep enquanto Copia",
+  "url": "https://akitaonrails.com/2025/11/20/omarchy-no-sleep-on-copy/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "linux",
+   "automacao"
+  ],
+  "palavras": 594,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/11/20/omarchy-no-sleep-on-copy/index.md",
+  "slug": "omarchy-no-sleep-on-copy"
+ },
+ {
+  "n": 691,
+  "data": "2026-01-21",
+  "titulo": "Omarchy 3: Setup de Dual GPUs com AMD e NVIDIA",
+  "url": "https://akitaonrails.com/2026/01/21/omarchy-3-setup-de-dual-gpus-com-amd-e-nvidia/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "hardware",
+   "linux"
+  ],
+  "palavras": 424,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/21/omarchy-3-setup-de-dual-gpus-com-amd-e-nvidia/index.md",
+  "slug": "omarchy-3-setup-de-dual-gpus-com-amd-e-nvidia"
+ },
+ {
+  "n": 755,
+  "data": "2026-05-28",
+  "titulo": "Backup de Gmail pra Maildir em Linux",
+  "url": "https://akitaonrails.com/2026/05/28/backup-gmail-maildir-linux/",
+  "situacao": "Atual",
+  "tags": [
+   "armazenamento-e-backup",
+   "linux",
+   "automacao"
+  ],
+  "palavras": 1366,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/05/28/backup-gmail-maildir-linux/index.md",
+  "slug": "backup-gmail-maildir-linux"
+ },
+ {
+  "n": 783,
+  "data": "2026-07-30",
+  "titulo": "Removendo DRM de ebooks de Kindle em 2026",
+  "url": "https://akitaonrails.com/2026/07/30/removendo-drm-de-ebooks-de-kindle-em-2026/",
+  "situacao": "Atual",
+  "tags": [
+   "armazenamento-e-backup",
+   "linux",
+   "open-source"
+  ],
+  "palavras": 3038,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/07/30/removendo-drm-de-ebooks-de-kindle-em-2026/index.md",
+  "slug": "removendo-drm-de-ebooks-de-kindle-em-2026"
+ },
+ {
+  "n": 787,
+  "data": "2026-08-11",
+  "titulo": "A Volta da Intel: ARM64 vs X86-64 não é como você imagina",
+  "url": "https://akitaonrails.com/2026/08/11/a-volta-da-intel-arm64-vs-x86-64-nao-e-como-voce-imagina/",
+  "situacao": "Atual",
+  "tags": [
+   "hardware",
+   "reviews"
+  ],
+  "palavras": 3036,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/08/11/a-volta-da-intel-arm64-vs-x86-64-nao-e-como-voce-imagina/index.md",
+  "slug": "a-volta-da-intel-arm64-vs-x86-64-nao-e-como-voce-imagina"
+ },
+ {
+  "n": 799,
+  "data": "2026-09-14",
+  "titulo": "Códigos de Conduta são a Raiz de Todo Mal: Recuperando sua Liberdade",
+  "url": "https://akitaonrails.com/2026/09/14/codigo-de-conduta-e-a-raiz-de-todo-o-mal/",
+  "situacao": "Atual",
+  "tags": [
+   "off-topic",
+   "open-source",
+   "politica"
+  ],
+  "palavras": 8222,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/09/14/codigo-de-conduta-e-a-raiz-de-todo-o-mal/index.md",
+  "slug": "codigo-de-conduta-e-a-raiz-de-todo-o-mal"
+ },
+ {
+  "n": 813,
+  "data": "2026-10-06",
+  "titulo": "Desastre no meu NAS! Como quase perdi 90 TB de dados",
+  "url": "https://akitaonrails.com/2026/10/06/desastre-no-meu-nas-como-quase-perdi-90-tb-de-dados/",
+  "situacao": "Atual",
+  "tags": [
+   "armazenamento-e-backup",
+   "homelab",
+   "hardware"
+  ],
+  "palavras": 7526,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/10/06/desastre-no-meu-nas-como-quase-perdi-90-tb-de-dados/index.md",
+  "slug": "desastre-no-meu-nas-como-quase-perdi-90-tb-de-dados"
+ },
+ {
+  "n": 817,
+  "data": "2026-10-12",
+  "titulo": "Usuários Linux: sempre escolham BTRFS, não EXT4",
+  "url": "https://akitaonrails.com/2026/10/12/usuarios-linux-sempre-escolham-btrfs-nao-ext4/",
+  "situacao": "Atual",
+  "tags": [
+   "linux",
+   "armazenamento-e-backup",
+   "homelab",
+   "omarchy"
+  ],
+  "palavras": 3760,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/10/12/usuarios-linux-sempre-escolham-btrfs-nao-ext4/index.md",
+  "slug": "usuarios-linux-sempre-escolham-btrfs-nao-ext4"
+ },
+ {
+  "n": 834,
+  "data": "2026-11-02",
+  "titulo": "Consertei vários jogos de corrida antigos usando IA: Colin McRae 1, 3, 4, Sega Rally Revo e Outrun 2006, até a trilogia Screamer",
+  "url": "https://akitaonrails.com/2026/11/02/consertei-varios-jogos-de-corrida-antigos-usando-ia/",
+  "situacao": "Atual",
+  "tags": [
+   "games",
+   "retrocomputacao",
+   "emulacao",
+   "linux"
+  ],
+  "palavras": 5719,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/11/02/consertei-varios-jogos-de-corrida-antigos-usando-ia/index.md",
+  "slug": "consertei-varios-jogos-de-corrida-antigos-usando-ia"
+ }
+]

@@ -1,0 +1,4 @@
+# Previsivelmente Irracional
+- **Fonte:** https://akitaonrails.com/2013/07/12/previsivelmente-irracional/ (original de 04/03/2010, Gestão 2.0) · **Data:** 12/07/2013 · **Situação em 2026:** Atemporal · indicação de Dan Ariely e da economia comportamental (com ressalva: alguns estudos de Ariely foram contestados ou retratados nos anos 2020 [C]).
+- **O que é:** apresenta a economia comportamental: decidimos muito por emoção e contexto, não por custo-benefício puro; preço não é só oferta e procura.
+- **Ideia útil para a LLM:** reconheça que você e o PM decidem de forma previsivelmente irracional (ancoragem, influência de contexto); entender isso ajuda a decidir melhor e a desenhar preços e escolhas do produto [A]. Gerentes precisam disso mais que todos, porque o trabalho é lidar com pessoas [A]. Ao propor preços ou planos, considere efeitos como ancoragem e opção-chamariz, verificando com dados reais. [C]

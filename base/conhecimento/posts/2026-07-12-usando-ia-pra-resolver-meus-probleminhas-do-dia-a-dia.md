@@ -1,0 +1,11 @@
+# Usando IA pra resolver meus probleminhas do dia-a-dia
+- **Fonte:** https://akitaonrails.com/2026/07/12/usando-ia-pra-resolver-meus-probleminhas-do-dia-a-dia/ · **Data:** 12/07/2026 · **Situação em 2026:** Atual · vitrine recente de projetos pequenos feitos com agentes; a ideia central (consertar fricções porque ficou barato) é atual.
+- **O que é:** apanhado de projetos pequenos feitos com agentes: clock-tui (fork com widgets e temas), google-calendar-tui, ghpending, github-visualize (Docker + SQLite), Frank Geary (fork do Geary com autocomplete e barra recolhível), FrankYomik/FRANK MANGA+/FRANK Scanlation (Tauri), Frank Lyrics (extensão Chrome com LRCLIB), Frank Type (Rails 8, local-first), distrobox-gaming e aitrepreneur-docker.
+- **Ideia útil para a LLM:**
+  - Com agentes, o custo de transformar irritação em ferramenta caiu tanto que vale consertar quase tudo; prefira resolver a fricção real do usuário. [A]
+  - Quando um programa quase serve, faça fork e mude no código (mantendo rebase frequente do upstream) em vez de remendos externos que quebram a cada atualização. [A]
+  - Prefira apps local-first e sem cadastro quando der (dados no local storage; container único com SQLite em volume, sem banco externo nem Redis). [A]
+  - Todo setup novo vira receita reproduzível (Ansible); scripts one-shot viram imagens Docker com versões fixadas e dados persistentes fora do container. [A]
+  - Ao converter trabalho de terceiros (receitas pagas, acervos), dê crédito e não redistribua o conteúdo pago. Respeite copyright: processar on-the-fly o que você já tem legitimamente, sem baixar nem redistribuir. [A]
+  - Entregue com instalação fácil por plataforma (AUR `-bin`, Homebrew tap, AppImage/.deb/.rpm/.dmg, imagem Docker, script de um comando). [A]
+  - "Frank" (de Frank Rosenblatt, criador do perceptron) marca os projetos experimentais dele. [A]

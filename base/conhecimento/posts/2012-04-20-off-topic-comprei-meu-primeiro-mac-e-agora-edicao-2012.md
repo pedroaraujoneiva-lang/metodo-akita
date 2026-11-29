@@ -1,0 +1,4 @@
+# [Off-Topic] Comprei meu primeiro Mac, e agora? (Edição 2012)
+- **Fonte:** https://akitaonrails.com/2012/04/20/off-topic-comprei-meu-primeiro-mac-e-agora-edicao-2012/ · **Data:** 20/04/2012 · **Situação em 2026:** Datado · adendo ao guia de 2009 (Lion, FileVault 2, Mission Control, Auto Save, Homebrew, Recovery HD, apps).
+- **O que é:** lista só das dicas novas incorporadas ao guia de 2009: repetição de teclado no máximo, FileVault 2 obrigatório (guarde a chave de recuperação), desligar rearranjo automático de Spaces, desligar "Lock documents", Homebrew + Xcode para desenvolvedores, Recovery por ⌘-R, apps (Air Display, Reeder, DaisyDisk/GrandPerspective, The Unarchiver, MacUpdate).
+- **Ideia útil para a LLM:** num Mac de desenvolvimento, ative criptografia total do disco e use Homebrew para ferramentas open source [A]. Detalhes completos e avaliação 2026 no cartão "Comprei meu primeiro Mac, e agora?" (2009).

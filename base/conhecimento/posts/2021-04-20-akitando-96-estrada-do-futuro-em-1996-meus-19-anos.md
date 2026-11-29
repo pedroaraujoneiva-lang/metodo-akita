@@ -1,0 +1,12 @@
+# [Akitando] #96 - Estrada do Futuro em 1996 | Meus 19 Anos
+- **Fonte:** https://akitaonrails.com/2021/04/20/akitando-96-estrada-do-futuro-em-1996-meus-19-anos/ · **Data:** 20/04/2021 · **Situação em 2026:** Histórico · Relato pessoal sobre um texto que ele escreveu em 1996 resumindo "The Road Ahead" (Bill Gates); valor de registro e de perspectiva, sem conteúdo técnico aplicável.
+- **O que é:** Ele lê trechos do seu "mini-livro" de 1996 sobre o futuro (trabalho remoto, videoconferência, e-commerce, internet banking, smartphone como "Wallet-PC", vídeo sob demanda, GPS com trânsito) e comenta o que aconteceu, o que demorou e o que errou. Fala também do Brasil dos anos 90 (internet discada, Real, abertura de mercado) e de seu perfil de "colecionador de tecnologia", não de empreendedor.
+- **Ideia útil para a LLM:**
+  - Faça backup de tudo que produz; daqui a décadas vale como registro (ele usa dois NAS de 10 TB). [A]
+  - Previsões de tecnologia costumam acertar a direção e errar o prazo (vídeo sob demanda "em 10 anos" levou mais). Ao planejar com o PM, desconfie de cronogramas otimistas sobre adoção de tecnologia nova. [A fato · D regra]
+  - Cuidado com o viés de retrospectiva: é fácil escolher só as previsões que deram certo; não trate visionários (Gates em 1995, Musk hoje) como profetas. [A]
+  - Não seja fã de empresa ou marca: adote o que for melhor e mais novo. [A]
+  - Carreira é individual; a dele não é regra. [A]
+  - Média e "perto de 100%" enganam (tema também no #95). [D]
+- **Correções:** valor da Microsoft "100 milhões de dólares" em 1996 e após 2008 → a ordem de grandeza correta é **bilhões** (cerca de US$ 100 bilhões no fim de 1996; perto de US$ 150-200 bilhões no início de 2009); monitor "VGA de 65 mil cores em 800×600" → isso é SVGA (VGA padrão era 640×480 com 16 cores ou 320×200 com 256).
+- **Ligações:** Akitando #97 (história da memória e dos bits): https://akitaonrails.com/2021/05/13/akitando-97-so-precisamos-de-640-kb-de-memoria-16-bits-ate-64-bits/

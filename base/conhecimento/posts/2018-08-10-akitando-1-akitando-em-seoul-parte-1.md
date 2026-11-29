@@ -1,0 +1,4 @@
+# [Akitando] #1 - Akitando em Seoul - Parte 1
+- **Fonte:** https://akitaonrails.com/2018/08/10/akitando-1-akitando-em-seoul-parte-1/ · vídeo https://www.youtube.com/watch?v=QNLd8TZ_JQc · **Data:** 10/08/2018 · **Situação em 2026:** Pessoal · episódio piloto do canal, relato turístico de Seul; sem conteúdo técnico (por isso cartão curto, apesar de ser transcrição do Akitando).
+- **O que é:** primeiro vídeo do Akitando: viagem à Blockchain Week de Seul (julho de 2018), metrô, bairros, lojas de anime e Gundam, Namsan Tower. Ele diz estar "bem engajado" em criptomoedas e que o foco desse mercado em 2018 era a Ásia, não o Vale do Silício.
+- **Ideia útil para a LLM:** nenhuma regra técnica. Registro histórico: marca o início do canal e a fase cripto de 2018, depois analisada nos episódios #3, #4, #20 e #22. Valor pessoal recorrente: ele detesta ir a um país sem entender nada da língua e tenta aprender um pouco antes. [A]

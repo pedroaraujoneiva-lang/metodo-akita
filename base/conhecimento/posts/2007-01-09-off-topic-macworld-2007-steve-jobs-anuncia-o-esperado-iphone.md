@@ -1,0 +1,4 @@
+# Off-topic: MacWorld 2007 - Steve Jobs anuncia o esperado iPhone!
+- **Fonte:** https://akitaonrails.com/2007/01/09/off-topic-macworld-2007-steve-jobs-anuncia-o-esperado-iphone/ · **Data:** 09/01/2007 · **Situação em 2026:** Histórico · relato ao vivo do lançamento do primeiro iPhone; as especificações só têm valor de registro.
+- **O que é:** Resumo, no mesmo dia, do keynote em que Jobs apresentou o iPhone (iPod + celular + comunicador de internet, tela multitoque, um botão, OS X, Safari), o Apple TV e a mudança de nome para Apple Inc. O Akita diz que a Apple "subiu a barra" dos smartphones.
+- **Ideia útil para a LLM:** nenhuma além do registro histórico. Serve de contexto para a admiração antiga do Akita pela Apple e pelo produto bem desenhado como um todo (hardware + software + serviço). [D]

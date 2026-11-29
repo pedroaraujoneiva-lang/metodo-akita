@@ -1,0 +1,574 @@
+{
+ "versao": "2026-11",
+ "nucleo_base": [
+  {
+   "id": "introducao-a-computacao",
+   "nome": "Introdução à Computação",
+   "area": "Base",
+   "presenca_10_univ": 3,
+   "descricao_curta": "Como o computador funciona por dentro: bits, binário, hexadecimal, memória e a CPU."
+  },
+  {
+   "id": "logica-para-computacao",
+   "nome": "Lógica para Computação",
+   "area": "Base",
+   "presenca_10_univ": 5,
+   "descricao_curta": "Lógica proposicional e de predicados, base para provar e raciocinar sobre programas."
+  },
+  {
+   "id": "sistemas-digitais",
+   "nome": "Sistemas Digitais / Álgebra Booleana",
+   "area": "Base",
+   "presenca_10_univ": 5,
+   "descricao_curta": "Portas lógicas, circuitos combinacionais e sequenciais, memória e relógio."
+  },
+  {
+   "id": "matematica-discreta",
+   "nome": "Matemática Discreta",
+   "area": "Base",
+   "presenca_10_univ": 10,
+   "descricao_curta": "Conjuntos, relações, contagem, grafos e indução: a matemática da computação."
+  },
+  {
+   "id": "estruturas-de-dados",
+   "nome": "Estruturas de Dados",
+   "area": "Base",
+   "presenca_10_univ": 10,
+   "descricao_curta": "Listas, pilhas, filas, árvores, tabelas hash e grafos, com custo de cada operação."
+  },
+  {
+   "id": "arquitetura-de-computadores",
+   "nome": "Arquitetura e Organização de Computadores",
+   "area": "Base",
+   "presenca_10_univ": 10,
+   "descricao_curta": "CPU, memória, barramentos, Assembly e como o hardware executa programas."
+  },
+  {
+   "id": "projeto-e-analise-de-algoritmos",
+   "nome": "Projeto e Análise de Algoritmos",
+   "area": "Base",
+   "presenca_10_univ": 9,
+   "descricao_curta": "Como medir e comparar algoritmos: complexidade, recursão, divisão e conquista."
+  },
+  {
+   "id": "sistemas-operacionais",
+   "nome": "Sistemas Operacionais",
+   "area": "Base",
+   "presenca_10_univ": 10,
+   "descricao_curta": "Processos, memória, arquivos e como o sistema divide a máquina entre programas."
+  },
+  {
+   "id": "redes-de-computadores",
+   "nome": "Redes de Computadores",
+   "area": "Base",
+   "presenca_10_univ": 9,
+   "descricao_curta": "Camadas, TCP/IP, sockets, DNS e como os dados viajam pela internet."
+  },
+  {
+   "id": "sistemas-distribuidos-e-concorrencia",
+   "nome": "Sistemas Distribuídos e Concorrência",
+   "area": "Base",
+   "presenca_10_univ": 8,
+   "descricao_curta": "Threads, paralelismo, consenso, escala e falhas em sistemas com várias máquinas."
+  },
+  {
+   "id": "seguranca-da-informacao",
+   "nome": "Segurança da Informação",
+   "area": "Base",
+   "presenca_10_univ": 3,
+   "descricao_curta": "Criptografia, autenticação, ameaças comuns e proteção de aplicações e sistemas."
+  }
+ ],
+ "semestres": [
+  {
+   "numero": 1,
+   "disciplinas": [
+    {
+     "id": "introducao-a-computacao",
+     "nome": "Introdução à Computação",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 3,
+     "pre_requisitos": []
+    },
+    {
+     "id": "logica-para-computacao",
+     "nome": "Lógica para Computação",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 5,
+     "pre_requisitos": []
+    },
+    {
+     "id": "sistemas-digitais",
+     "nome": "Sistemas Digitais / Álgebra Booleana",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 5,
+     "pre_requisitos": []
+    },
+    {
+     "id": "matematica-discreta",
+     "nome": "Matemática Discreta",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 10,
+     "pre_requisitos": []
+    },
+    {
+     "id": "programacao-introdutoria",
+     "nome": "Programação Introdutória (Algoritmos e Programação I)",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 10,
+     "pre_requisitos": []
+    },
+    {
+     "id": "introducao-a-engenharia-de-software",
+     "nome": "Introdução à Engenharia de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 9,
+     "pre_requisitos": []
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "disciplinas": [
+    {
+     "id": "estruturas-de-dados",
+     "nome": "Estruturas de Dados",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 10,
+     "pre_requisitos": [
+      "programacao-introdutoria",
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "arquitetura-de-computadores",
+     "nome": "Arquitetura e Organização de Computadores",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 10,
+     "pre_requisitos": [
+      "introducao-a-computacao",
+      "sistemas-digitais"
+     ]
+    },
+    {
+     "id": "probabilidade-e-estatistica",
+     "nome": "Probabilidade e Estatística",
+     "area": "Matemática",
+     "base": false,
+     "presenca_10_univ": 9,
+     "pre_requisitos": [
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "algebra-linear",
+     "nome": "Álgebra Linear",
+     "area": "Matemática",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "programacao-ii",
+     "nome": "Programação II / Laboratório de Programação",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "programacao-introdutoria"
+     ]
+    },
+    {
+     "id": "processos-de-software-e-metodos-ageis",
+     "nome": "Processos de Software e Métodos Ágeis",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "introducao-a-engenharia-de-software"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "disciplinas": [
+    {
+     "id": "calculo-i",
+     "nome": "Cálculo I",
+     "area": "Matemática",
+     "base": false,
+     "presenca_10_univ": 5,
+     "pre_requisitos": [
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "programacao-orientada-a-objetos",
+     "nome": "Programação Orientada a Objetos",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "programacao-ii",
+      "estruturas-de-dados"
+     ]
+    },
+    {
+     "id": "banco-de-dados",
+     "nome": "Banco de Dados",
+     "area": "Dados",
+     "base": false,
+     "presenca_10_univ": 9,
+     "pre_requisitos": [
+      "estruturas-de-dados",
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "requisitos-de-software",
+     "nome": "Requisitos de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "processos-de-software-e-metodos-ageis"
+     ]
+    },
+    {
+     "id": "modelagem-e-projeto-de-software",
+     "nome": "Modelagem e Projeto (Design) de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "programacao-orientada-a-objetos",
+      "requisitos-de-software"
+     ]
+    },
+    {
+     "id": "computacao-etica-e-sociedade",
+     "nome": "Computação, Ética, Direito e Sociedade",
+     "area": "Humanas/Gestão",
+     "base": false,
+     "presenca_10_univ": 10,
+     "pre_requisitos": []
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "disciplinas": [
+    {
+     "id": "projeto-e-analise-de-algoritmos",
+     "nome": "Projeto e Análise de Algoritmos",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 9,
+     "pre_requisitos": [
+      "estruturas-de-dados",
+      "matematica-discreta"
+     ]
+    },
+    {
+     "id": "sistemas-operacionais",
+     "nome": "Sistemas Operacionais",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 10,
+     "pre_requisitos": [
+      "arquitetura-de-computadores",
+      "estruturas-de-dados"
+     ]
+    },
+    {
+     "id": "linguagens-e-paradigmas-de-programacao",
+     "nome": "Linguagens e Paradigmas de Programação",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "programacao-orientada-a-objetos"
+     ]
+    },
+    {
+     "id": "gerencia-de-projetos-de-software",
+     "nome": "Gerência de Projetos de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 5,
+     "pre_requisitos": [
+      "processos-de-software-e-metodos-ageis",
+      "requisitos-de-software"
+     ]
+    },
+    {
+     "id": "desenvolvimento-web",
+     "nome": "Desenvolvimento Web (front-end e back-end)",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 4,
+     "pre_requisitos": [
+      "banco-de-dados",
+      "programacao-orientada-a-objetos"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "disciplinas": [
+    {
+     "id": "redes-de-computadores",
+     "nome": "Redes de Computadores",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 9,
+     "pre_requisitos": [
+      "sistemas-operacionais"
+     ]
+    },
+    {
+     "id": "arquitetura-de-software",
+     "nome": "Arquitetura de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "modelagem-e-projeto-de-software",
+      "desenvolvimento-web"
+     ]
+    },
+    {
+     "id": "interacao-humano-computador",
+     "nome": "Interação Humano-Computador",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 7,
+     "pre_requisitos": [
+      "desenvolvimento-web"
+     ]
+    },
+    {
+     "id": "teste-de-software",
+     "nome": "Teste de Software / Verificação e Validação",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "programacao-orientada-a-objetos",
+      "requisitos-de-software"
+     ]
+    },
+    {
+     "id": "gerencia-de-configuracao-e-cicd",
+     "nome": "Gerência de Configuração e Entrega Contínua (CI/CD)",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "sistemas-operacionais",
+      "teste-de-software"
+     ]
+    },
+    {
+     "id": "projeto-integrador",
+     "nome": "Projeto Integrador / Fábrica de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 7,
+     "pre_requisitos": [
+      "modelagem-e-projeto-de-software",
+      "teste-de-software"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "disciplinas": [
+    {
+     "id": "sistemas-distribuidos-e-concorrencia",
+     "nome": "Sistemas Distribuídos e Concorrência",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "redes-de-computadores",
+      "sistemas-operacionais"
+     ]
+    },
+    {
+     "id": "metodos-numericos",
+     "nome": "Métodos Numéricos",
+     "area": "Matemática",
+     "base": false,
+     "presenca_10_univ": 3,
+     "pre_requisitos": [
+      "calculo-i",
+      "algebra-linear"
+     ]
+    },
+    {
+     "id": "qualidade-de-software",
+     "nome": "Qualidade de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "teste-de-software"
+     ]
+    },
+    {
+     "id": "manutencao-e-evolucao-de-software",
+     "nome": "Manutenção e Evolução de Software",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 6,
+     "pre_requisitos": [
+      "arquitetura-de-software"
+     ]
+    },
+    {
+     "id": "inteligencia-artificial-e-ml",
+     "nome": "Inteligência Artificial / Aprendizado de Máquina",
+     "area": "IA",
+     "base": false,
+     "presenca_10_univ": 5,
+     "pre_requisitos": [
+      "probabilidade-e-estatistica",
+      "algebra-linear",
+      "projeto-e-analise-de-algoritmos"
+     ]
+    },
+    {
+     "id": "desenvolvimento-mobile",
+     "nome": "Desenvolvimento para Dispositivos Móveis",
+     "area": "Programação",
+     "base": false,
+     "presenca_10_univ": 5,
+     "pre_requisitos": [
+      "desenvolvimento-web",
+      "interacao-humano-computador"
+     ]
+    },
+    {
+     "id": "banco-de-dados-avancado",
+     "nome": "Banco de Dados Avançado / Persistência",
+     "area": "Dados",
+     "base": false,
+     "presenca_10_univ": 4,
+     "pre_requisitos": [
+      "banco-de-dados",
+      "sistemas-distribuidos-e-concorrencia"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "disciplinas": [
+    {
+     "id": "seguranca-da-informacao",
+     "nome": "Segurança da Informação",
+     "area": "Base",
+     "base": true,
+     "presenca_10_univ": 3,
+     "pre_requisitos": [
+      "redes-de-computadores",
+      "sistemas-operacionais"
+     ]
+    },
+    {
+     "id": "teoria-da-computacao-e-compiladores",
+     "nome": "Teoria da Computação e Compiladores (opcional)",
+     "area": "Base",
+     "base": false,
+     "presenca_10_univ": 4,
+     "pre_requisitos": [
+      "projeto-e-analise-de-algoritmos",
+      "linguagens-e-paradigmas-de-programacao"
+     ]
+    },
+    {
+     "id": "engenharia-de-software-experimental-e-medicao",
+     "nome": "Engenharia de Software Experimental / Medição",
+     "area": "Engenharia de Software",
+     "base": false,
+     "presenca_10_univ": 3,
+     "pre_requisitos": [
+      "qualidade-de-software",
+      "probabilidade-e-estatistica"
+     ]
+    },
+    {
+     "id": "metodologia-cientifica",
+     "nome": "Metodologia Científica",
+     "area": "Humanas/Gestão",
+     "base": false,
+     "presenca_10_univ": 5,
+     "pre_requisitos": [
+      "probabilidade-e-estatistica"
+     ]
+    },
+    {
+     "id": "empreendedorismo-e-gestao",
+     "nome": "Empreendedorismo, Economia e Gestão",
+     "area": "Humanas/Gestão",
+     "base": false,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "gerencia-de-projetos-de-software"
+     ]
+    },
+    {
+     "id": "tcc-i-e-estagio",
+     "nome": "TCC I / Estágio",
+     "area": "Atividade integradora",
+     "base": false,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "projeto-integrador"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "disciplinas": [
+    {
+     "id": "tcc-ii-e-estagio",
+     "nome": "TCC II / Estágio",
+     "area": "Atividade integradora",
+     "base": false,
+     "presenca_10_univ": 8,
+     "pre_requisitos": [
+      "tcc-i-e-estagio"
+     ]
+    },
+    {
+     "id": "optativas-de-enfase",
+     "nome": "Optativas de Ênfase (IA, dados, segurança, nuvem)",
+     "area": "Optativas",
+     "base": false,
+     "presenca_10_univ": null,
+     "pre_requisitos": [
+      "inteligencia-artificial-e-ml",
+      "seguranca-da-informacao",
+      "banco-de-dados-avancado"
+     ]
+    }
+   ]
+  }
+ ]
+}

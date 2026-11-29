@@ -1,0 +1,4 @@
+# [Off-Topic] Quem é o Burro?
+- **Fonte:** https://akitaonrails.com/2010/01/08/off-topic-quem-e-o-burro/ · **Data:** 08/01/2010 · **Situação em 2026:** Atemporal · lição de análise de causa raiz, tirada de Systems Thinking (Gharajedaghi).
+- **O que é:** caso da Fundação Ford na Índia: o programa de controle de natalidade falhava porque ter 3 filhos homens (média de 4,6 filhos) era a aposentadoria das famílias. O "irracional" era quem não entendeu o porquê.
+- **Ideia útil para a LLM:** informação (o quê) < conhecimento (como) < entendimento (por quê). Antes de propor solução para um problema de usuário ou de negócio, descubra o porquê do comportamento (5 porquês, causa raiz); usuário "irracional" quase sempre tem um motivo que você não viu [A]. Quando o PM disser "os usuários não usam o recurso X", investigue o incentivo deles antes de adicionar mais funcionalidade ou "prêmio". [D]

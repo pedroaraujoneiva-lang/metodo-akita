@@ -1,0 +1,4 @@
+# [Off-Topic] Lendo com legendas sobre Kanjis em páginas japonesas
+- **Fonte:** https://akitaonrails.com/2012/05/08/off-topic-lendo-com-legendas-sobre-kanjis-em-paginas-japonesas/ · **Data:** 08/05/2012 · **Situação em 2026:** Obsoleto · as extensões citadas (Rikaichan, Furigana Inserter, HTML Ruby) eram do Firefox antigo (XUL) e deixaram de funcionar com o Firefox 57 (2017); hoje existem equivalentes (ex.: Rikaikun, Yomitan) [C, conferir].
+- **O que é:** tutorial para ler kanji em sites japoneses no Firefox: Rikaichan (popup de tradução) e Furigana Inserter (insere leitura em hiragana), com MeCab instalado via Homebrew (`brew install mecab mecab-ipadic`) e um symlink para a extensão.
+- **Ideia útil para a LLM:** ferramenta pequena e bem combinada amplia muito o acesso a conteúdo em outra língua [D]; mostra o uso de Homebrew + symlink para integrar biblioteca nativa a extensão [A]. Fora isso, apenas registro histórico.

@@ -1,0 +1,4 @@
+# Como Contribuir no Blog do AkitaOnRails usando Docker
+- **Fonte:** https://akitaonrails.com/2025/08/29/como-contribuir-no-blog-do-akitaonrails-usando-docker/ · **Data:** 29/08/2025 · **Situação em 2026:** Atual · instruções do repositório do blog (Hugo) em Docker.
+- **O que é:** guia curto para rodar o blog localmente: `git clone`, `./scripts/dev.sh start`, `localhost:1313`; scripts para criar post (`new-post`), ver logs, gerar índice e parar. O container traz Hugo Extended, Go e Ruby, com volumes para hot reload.
+- **Ideia útil para a LLM:** reduza a barreira de entrada de um projeto empacotando o ambiente em Docker Compose + um script `dev.sh` com subcomandos (start, stop, logs, new-post, help), mantendo a instalação local como alternativa documentada [A]. Ambiente reproduzível = menos issues e mais contribuidores [A].

@@ -1,0 +1,4 @@
+# [Off-Topic] Tributo a Steve Jobs
+- **Fonte:** https://akitaonrails.com/2011/10/06/off-topic-tributo-a-steve-jobs/ · **Data:** 06/10/2011 · **Situação em 2026:** Pessoal · homenagem escrita no dia seguinte à morte de Jobs; vale como registro dos valores do Akita, não como conteúdo técnico.
+- **O que é:** Tributo que lê a vida de Jobs como a "jornada do herói" de Campbell (garagem → queda/NeXT/Pixar → retorno em 1997), cita o comercial "Here's to the crazy ones", o discurso de Stanford (2005) e compara Jobs a Howard Roark (A Nascente, Ayn Rand).
+- **Ideia útil para a LLM:** valores recorrentes do Akita: buscar ser o melhor no que faz, arriscar e levantar depois de cair, não reduzir grandes trajetórias a "receitas mágicas", e agir pela própria visão mesmo contra a opinião geral [A]. Para decisões técnicas: ele valoriza convicção baseada em visão própria, mas em outros posts insiste em fatos e análise, então a convicção não dispensa justificativa [D].

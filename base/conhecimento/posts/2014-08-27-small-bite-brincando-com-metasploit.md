@@ -1,0 +1,4 @@
+# [Small Bite] Brincando com Metasploit
+- **Fonte:** https://akitaonrails.com/2014/08/27/small-bite-brincando-com-metasploit/ · **Data:** 27/08/2014 · **Situação em 2026:** Datado · o Metasploit continua ativo e open source; os comandos e o exploit citado (desserialização de cookie em Rails antigo) são de época.
+- **O que é:** relato de uso do Metasploit (framework de testes de intrusão escrito em Ruby) durante um desafio de segurança, com o fluxo `use <módulo>` → `show options` → `set` → `run`.
+- **Ideia útil para a LLM:** ler o código dos módulos de exploit é uma boa forma de entender como ataques funcionam; teste apenas sistemas próprios ou com autorização explícita. [A ferramenta · C ética] Manter o framework atualizado elimina exploits conhecidos (ex.: execução remota em Rails antigo). [A]

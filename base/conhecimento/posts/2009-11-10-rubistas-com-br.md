@@ -1,0 +1,4 @@
+# Rubistas.com.br
+- **Fonte:** https://akitaonrails.com/2009/11/10/rubistas-com-br/ · **Data:** 10/11/2009 · **Situação em 2026:** Histórico · retratação pública sobre um fork sem atribuição.
+- **O que é:** Akita publicou rubistas.com.br, tradução/fork do Rubyists.eu, sem dar a atribuição exigida pela licença Creative Commons (BY-NC-SA). Ao ser contatado, admitiu o descuido e tirou do ar o fork e o site; também reconheceu que chamar o projeto de "só um mashup de Google Maps" ofendeu os autores.
+- **Ideia útil para a LLM:** ao reaproveitar código ou conteúdo, cumpra a licença (atribuição, uso não comercial, mesma licença) desde o primeiro commit; se errar, admita e corrija rápido. [A prática · D regra] Vale para este próprio projeto: o acervo do Akita é CC BY-NC-SA, então cite a fonte e não use comercialmente. [C] Cuidado com frases que diminuem o trabalho alheio, mesmo sem intenção. [A]

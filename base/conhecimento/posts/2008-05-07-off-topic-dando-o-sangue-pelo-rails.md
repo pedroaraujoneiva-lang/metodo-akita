@@ -1,0 +1,4 @@
+# Off-Topic: Dando o Sangue pelo Rails!
+- **Fonte:** https://akitaonrails.com/2008/05/07/off-topic-dando-o-sangue-pelo-rails/ · **Data:** 07/05/2008 · **Situação em 2026:** Histórico · relato pessoal sobre renovar passaporte na PF em 2008 para ir à RailsConf.
+- **O que é:** Akita conta que só conseguiu renovar o passaporte doando sangue numa campanha da PF de Niterói; atribui o caos a um sistema novo de passaporte comprado por licitação e a uma agência com um link de 512 kbps para 60 computadores.
+- **Ideia útil para a LLM:** software ruim e infraestrutura subdimensionada viram fila, estresse do atendente e custo para o cidadão; ao projetar sistema de atendimento, dimensione rede e desempenho para o pico de uso, não para a média. [A diagnóstico · D regra] Ele demonstra desconfiança forte de sistemas feitos por licitação pública. [A]

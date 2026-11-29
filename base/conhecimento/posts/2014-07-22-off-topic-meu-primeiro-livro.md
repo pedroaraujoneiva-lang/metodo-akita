@@ -1,0 +1,4 @@
+# [Off-Topic] Meu Primeiro "Livro"
+- **Fonte:** https://akitaonrails.com/2014/07/22/off-topic-meu-primeiro-livro/ · **Data:** 22/07/2014 · **Situação em 2026:** Pessoal · registro de um "livro" de informática escrito na USP em 1996, publicado em PDF por capítulos.
+- **O que é:** Ao mexer nos backups (disquete → Zip → CD → DVD → Drobo + Dropbox), o Akita achou um texto de 1996 sobre história, PCs, Windows, 16 vs. 32 bits e RISC vs. CISC, e conta que escreve para não esquecer o que aprendeu (inspirado no diário do pai de Indiana Jones).
+- **Ideia útil para a LLM:** dois hábitos que o Akita pratica [A]: (1) backup contínuo, migrando os arquivos a cada nova geração de mídia; (2) escrever para organizar e guardar o próprio conhecimento num lugar só, mesmo que ninguém leia. Para o PM: documentar decisões do projeto por escrito segue a mesma lógica [D].

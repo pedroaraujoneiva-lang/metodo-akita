@@ -1,0 +1,715 @@
+[
+ {
+  "n": 572,
+  "data": "2020-08-28",
+  "titulo": "[Akitando #83] \"Akita, quais Cursos você recomenda? E o Low-Code? E o GPT-3?\"",
+  "url": "https://akitaonrails.com/2020/08/28/akitando-83-akita-quais-cursos-voce-recomenda-e-o-low-code-e-o-gpt-3/",
+  "situacao": "Datado",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "llms",
+   "akitando"
+  ],
+  "palavras": 7741,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/08/28/akitando-83-akita-quais-cursos-voce-recomenda-e-o-low-code-e-o-gpt-3/index.md",
+  "slug": "akitando-83-akita-quais-cursos-voce-recomenda-e-o-low-code-e-o-gpt-3"
+ },
+ {
+  "n": 573,
+  "data": "2020-09-30",
+  "titulo": "[Akitando #84] Entendendo \"O Dilema Social\" e Como Você é Manipulado",
+  "url": "https://akitaonrails.com/2020/09/30/akitando-84-entendendo-o-dilema-social-e-como-voce-e-manipulado/",
+  "situacao": "Datado",
+  "tags": [
+   "machine-learning",
+   "psicologia",
+   "cinema-e-cultura-pop",
+   "akitando"
+  ],
+  "palavras": 9463,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/09/30/akitando-84-entendendo-o-dilema-social-e-como-voce-e-manipulado/index.md",
+  "slug": "akitando-84-entendendo-o-dilema-social-e-como-voce-e-manipulado"
+ },
+ {
+  "n": 624,
+  "data": "2023-01-05",
+  "titulo": "[Akitando] #135 - ChatGPT Consegue te Substituir? | Entendendo Jobs Assíncronos",
+  "url": "https://akitaonrails.com/2023/01/05/akitando-135-chatgpt-consegue-te-substituir-entendendo-jobs-assincronos/",
+  "situacao": "Datado",
+  "tags": [
+   "sistemas-distribuidos",
+   "backend",
+   "llms",
+   "akitando"
+  ],
+  "palavras": 7297,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/01/05/akitando-135-chatgpt-consegue-te-substituir-entendendo-jobs-assincronos/index.md",
+  "slug": "akitando-135-chatgpt-consegue-te-substituir-entendendo-jobs-assincronos"
+ },
+ {
+  "n": 629,
+  "data": "2023-04-11",
+  "titulo": "[Akitando #140] Desbloqueando o \"Algoritmo\" do Twitter - Introdução a Grafos",
+  "url": "https://akitaonrails.com/2023/04/11/akitando-140-desbloqueando-o-algoritmo-do-twitter-introducao-a-grafos/",
+  "situacao": "Datado",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "machine-learning",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 15725,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/04/11/akitando-140-desbloqueando-o-algoritmo-do-twitter-introducao-a-grafos/index.md",
+  "slug": "akitando-140-desbloqueando-o-algoritmo-do-twitter-introducao-a-grafos"
+ },
+ {
+  "n": 631,
+  "data": "2023-06-19",
+  "titulo": "[Akitando] #142 - Entendendo COMO ChatGPT Funciona - Rodando sua Própria IA",
+  "url": "https://akitaonrails.com/2023/06/19/akitando-142-entendendo-como-chatgpt-funciona-rodando-sua-propria-ia/",
+  "situacao": "Datado",
+  "tags": [
+   "llms",
+   "modelos-locais",
+   "machine-learning",
+   "akitando"
+  ],
+  "palavras": 15393,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/06/19/akitando-142-entendendo-como-chatgpt-funciona-rodando-sua-propria-ia/index.md",
+  "slug": "akitando-142-entendendo-como-chatgpt-funciona-rodando-sua-propria-ia"
+ },
+ {
+  "n": 638,
+  "data": "2023-11-29",
+  "titulo": "[Akitando] #148 - O que IAs podem fazer? | Exemplos de Ferramentas",
+  "url": "https://akitaonrails.com/2023/11/29/akitando-148-o-que-ias-podem-fazer-exemplos-de-ferramentas/",
+  "situacao": "Datado",
+  "tags": [
+   "midia-generativa",
+   "inteligencia-artificial",
+   "audio-e-video",
+   "akitando"
+  ],
+  "palavras": 2514,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2023/11/29/akitando-148-o-que-ias-podem-fazer-exemplos-de-ferramentas/index.md",
+  "slug": "akitando-148-o-que-ias-podem-fazer-exemplos-de-ferramentas"
+ },
+ {
+  "n": 648,
+  "data": "2025-04-19",
+  "titulo": "Gerando Videos de até 2 min a partir de uma Foto com I.A.",
+  "url": "https://akitaonrails.com/2025/04/19/gerando-videos-de-ate-2-min-a-partir-de-uma-foto-com-i-a/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "containers"
+  ],
+  "palavras": 1283,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/19/gerando-videos-de-ate-2-min-a-partir-de-uma-foto-com-i-a/index.md",
+  "slug": "gerando-videos-de-ate-2-min-a-partir-de-uma-foto-com-i-a"
+ },
+ {
+  "n": 649,
+  "data": "2025-04-19",
+  "titulo": "Aumentando Resolução de Anime velho pra 4K com I.A.",
+  "url": "https://akitaonrails.com/2025/04/19/aumentando-resolucao-de-anime-velho-pra-4k-com-i-a/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "performance",
+   "containers"
+  ],
+  "palavras": 1625,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/19/aumentando-resolucao-de-anime-velho-pra-4k-com-i-a/index.md",
+  "slug": "aumentando-resolucao-de-anime-velho-pra-4k-com-i-a"
+ },
+ {
+  "n": 650,
+  "data": "2025-04-19",
+  "titulo": "Colorindo Imagens Preto e Branco com I.A.",
+  "url": "https://akitaonrails.com/2025/04/19/colorindo-imagens-preto-e-branco-com-i-a/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "containers",
+   "tutoriais"
+  ],
+  "palavras": 1256,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/19/colorindo-imagens-preto-e-branco-com-i-a/index.md",
+  "slug": "colorindo-imagens-preto-e-branco-com-i-a"
+ },
+ {
+  "n": 651,
+  "data": "2025-04-20",
+  "titulo": "Gerando Imagens com I.A - até estilo Ghibli 😂 - com Docker e CUDA",
+  "url": "https://akitaonrails.com/2025/04/20/gerando-imagens-com-i-a-ate-estilo-ghibli-com-docker-e-cuda/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "containers",
+   "tutoriais"
+  ],
+  "palavras": 2222,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/20/gerando-imagens-com-i-a-ate-estilo-ghibli-com-docker-e-cuda/index.md",
+  "slug": "gerando-imagens-com-i-a-ate-estilo-ghibli-com-docker-e-cuda"
+ },
+ {
+  "n": 652,
+  "data": "2025-04-20",
+  "titulo": "Entendendo o Básico de ComfyUI pra gerar imagens com I.A.",
+  "url": "https://akitaonrails.com/2025/04/20/entendendo-o-basico-de-comfyui-pra-gerar-imagens-com-i-a/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "machine-learning",
+   "tutoriais"
+  ],
+  "palavras": 4400,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/20/entendendo-o-basico-de-comfyui-pra-gerar-imagens-com-i-a/index.md",
+  "slug": "entendendo-o-basico-de-comfyui-pra-gerar-imagens-com-i-a"
+ },
+ {
+  "n": 653,
+  "data": "2025-04-23",
+  "titulo": "Mudando roupas usando I.A. (ComfyUI)",
+  "url": "https://akitaonrails.com/2025/04/23/mudando-roupas-usando-i-a-comfyui/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "modelos-locais"
+  ],
+  "palavras": 1671,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/23/mudando-roupas-usando-i-a-comfyui/index.md",
+  "slug": "mudando-roupas-usando-i-a-comfyui"
+ },
+ {
+  "n": 654,
+  "data": "2025-04-23",
+  "titulo": "Usando I.A (ComfyUI) pra gerar NPCs em desenvolvimento de games",
+  "url": "https://akitaonrails.com/2025/04/23/usando-i-a-comfyui-pra-gerar-npcs-em-desenvolvimento-de-games/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "games",
+   "modelos-locais"
+  ],
+  "palavras": 3024,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/23/usando-i-a-comfyui-pra-gerar-npcs-em-desenvolvimento-de-games/index.md",
+  "slug": "usando-i-a-comfyui-pra-gerar-npcs-em-desenvolvimento-de-games"
+ },
+ {
+  "n": 656,
+  "data": "2025-04-25",
+  "titulo": "Hello World de LLM: criando seu próprio chat de I.A. que roda local",
+  "url": "https://akitaonrails.com/2025/04/25/hello-world-de-llm-criando-seu-proprio-chat-de-i-a-que-roda-local/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "modelos-locais",
+   "agentes-de-codigo"
+  ],
+  "palavras": 3763,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/25/hello-world-de-llm-criando-seu-proprio-chat-de-i-a-que-roda-local/index.md",
+  "slug": "hello-world-de-llm-criando-seu-proprio-chat-de-i-a-que-roda-local"
+ },
+ {
+  "n": 657,
+  "data": "2025-04-25",
+  "titulo": "Seu Próprio Co-Pilot Gratuito Universal que funciona Local: AIDER-OLLAMA-QWEN",
+  "url": "https://akitaonrails.com/2025/04/25/seu-proprio-co-pilot-gratuito-universal-que-funciona-local-aider-ollama-qwen/",
+  "situacao": "Atual",
+  "tags": [
+   "agentes-de-codigo",
+   "modelos-locais",
+   "llms"
+  ],
+  "palavras": 4140,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/25/seu-proprio-co-pilot-gratuito-universal-que-funciona-local-aider-ollama-qwen/index.md",
+  "slug": "seu-proprio-co-pilot-gratuito-universal-que-funciona-local-aider-ollama-qwen"
+ },
+ {
+  "n": 658,
+  "data": "2025-04-27",
+  "titulo": "Testando LLMs com Aider na RunPod - qual usar pra código?",
+  "url": "https://akitaonrails.com/2025/04/27/testando-llms-com-aider-na-runpod-qual-usar-pra-codigo/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "llms",
+   "agentes-de-codigo"
+  ],
+  "palavras": 3819,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/27/testando-llms-com-aider-na-runpod-qual-usar-pra-codigo/index.md",
+  "slug": "testando-llms-com-aider-na-runpod-qual-usar-pra-codigo"
+ },
+ {
+  "n": 659,
+  "data": "2025-04-28",
+  "titulo": "Testando o Recém Lançado LLM Open Source - Qwen3 (com Aider e Ollama)",
+  "url": "https://akitaonrails.com/2025/04/28/testando-o-recem-lancado-llm-open-source-qwen3-com-aider-e-ollama/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "llms",
+   "agentes-de-codigo"
+  ],
+  "palavras": 1210,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/28/testando-o-recem-lancado-llm-open-source-qwen3-com-aider-e-ollama/index.md",
+  "slug": "testando-o-recem-lancado-llm-open-source-qwen3-com-aider-e-ollama"
+ },
+ {
+  "n": 660,
+  "data": "2025-04-28",
+  "titulo": "Destruindo a \"Personalidade\" do ChatGPT 4o",
+  "url": "https://akitaonrails.com/2025/04/28/destruindo-a-personalidade-do-chatgpt-4o/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "inteligencia-artificial",
+   "comunicacao"
+  ],
+  "palavras": 576,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/28/destruindo-a-personalidade-do-chatgpt-4o/index.md",
+  "slug": "destruindo-a-personalidade-do-chatgpt-4o"
+ },
+ {
+  "n": 661,
+  "data": "2025-04-29",
+  "titulo": "Dissecando um Modelfile de Ollama - Ajustando Qwen3 pra código",
+  "url": "https://akitaonrails.com/2025/04/29/dissecando-um-modelfile-de-ollama-ajustando-qwen3-pra-codigo/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "modelos-locais",
+   "tutoriais"
+  ],
+  "palavras": 1772,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/04/29/dissecando-um-modelfile-de-ollama-ajustando-qwen3-pra-codigo/index.md",
+  "slug": "dissecando-um-modelfile-de-ollama-ajustando-qwen3-pra-codigo"
+ },
+ {
+  "n": 662,
+  "data": "2025-05-01",
+  "titulo": "Rant - LLMs vão evoluir pra sempre? Desmistificando LLMs na programação",
+  "url": "https://akitaonrails.com/2025/05/01/rant-llms-vao-evoluir-pra-sempre-desmistificando-llms-na-programacao/",
+  "situacao": "Superado",
+  "tags": [
+   "llms",
+   "vibe-coding",
+   "benchmarks-de-llm",
+   "off-topic"
+  ],
+  "palavras": 3945,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/01/rant-llms-vao-evoluir-pra-sempre-desmistificando-llms-na-programacao/index.md",
+  "slug": "rant-llms-vao-evoluir-pra-sempre-desmistificando-llms-na-programacao"
+ },
+ {
+  "n": 663,
+  "data": "2025-05-01",
+  "titulo": "Quando LLMs não Funcionam pra Programar? Um caso de uso mais real.",
+  "url": "https://akitaonrails.com/2025/05/01/quando-llms-nao-funcionam-pra-programar-um-caso-de-uso-mais-real/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "agentes-de-codigo",
+   "zig"
+  ],
+  "palavras": 2007,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/01/quando-llms-nao-funcionam-pra-programar-um-caso-de-uso-mais-real/index.md",
+  "slug": "quando-llms-nao-funcionam-pra-programar-um-caso-de-uso-mais-real"
+ },
+ {
+  "n": 664,
+  "data": "2025-05-02",
+  "titulo": "RANT - LLMs são LOOT BOXES!",
+  "url": "https://akitaonrails.com/2025/05/02/rant-llms-sao-loot-boxes/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "agentes-de-codigo",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2272,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/02/rant-llms-sao-loot-boxes/index.md",
+  "slug": "rant-llms-sao-loot-boxes"
+ },
+ {
+  "n": 665,
+  "data": "2025-05-03",
+  "titulo": "Ensinando Zig mais recente pra sua LLM - Treinando LoRas (quase)",
+  "url": "https://akitaonrails.com/2025/05/03/ensinando-zig-mais-recente-pra-sua-llm-treinando-loras-quase/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "machine-learning",
+   "zig"
+  ],
+  "palavras": 6307,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/03/ensinando-zig-mais-recente-pra-sua-llm-treinando-loras-quase/index.md",
+  "slug": "ensinando-zig-mais-recente-pra-sua-llm-treinando-loras-quase"
+ },
+ {
+  "n": 666,
+  "data": "2025-05-03",
+  "titulo": "Último Tentativa de Treinar uma LLM com LoRa. Tiro de canhão, mas errando a mosca.",
+  "url": "https://akitaonrails.com/2025/05/03/ultimo-tentativa-de-treinar-uma-llm-com-lora-tiro-de-canhao-mas-errando-a-mosca/",
+  "situacao": "Atual",
+  "tags": [
+   "llms",
+   "machine-learning",
+   "performance"
+  ],
+  "palavras": 2196,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/05/03/ultimo-tentativa-de-treinar-uma-llm-com-lora-tiro-de-canhao-mas-errando-a-mosca/index.md",
+  "slug": "ultimo-tentativa-de-treinar-uma-llm-com-lora-tiro-de-canhao-mas-errando-a-mosca"
+ },
+ {
+  "n": 669,
+  "data": "2025-06-18",
+  "titulo": "AGI ou Skynet não vão chegar tão cedo",
+  "url": "https://akitaonrails.com/2025/06/18/agi-ou-skynet-nao-vai-chegar-tao-cedo/",
+  "situacao": "Atual",
+  "tags": [
+   "inteligencia-artificial",
+   "llms",
+   "filosofia",
+   "off-topic"
+  ],
+  "palavras": 1939,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2025/06/18/agi-ou-skynet-nao-vai-chegar-tao-cedo/index.md",
+  "slug": "agi-ou-skynet-nao-vai-chegar-tao-cedo"
+ },
+ {
+  "n": 688,
+  "data": "2026-01-09",
+  "titulo": "Omarchy 3 - Um dos Melhores Agentes pra Programação: Crush",
+  "url": "https://akitaonrails.com/2026/01/09/omarchy-3-um-dos-melhores-agentes-pra-programacao-crush/",
+  "situacao": "Atual",
+  "tags": [
+   "omarchy",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 1429,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/09/omarchy-3-um-dos-melhores-agentes-pra-programacao-crush/index.md",
+  "slug": "omarchy-3-um-dos-melhores-agentes-pra-programacao-crush"
+ },
+ {
+  "n": 689,
+  "data": "2026-01-10",
+  "titulo": "AI Agents: Garantindo a Proteção do seu Sistema",
+  "url": "https://akitaonrails.com/2026/01/10/ai-agents-garantindo-a-protecao-do-seu-sistema/",
+  "situacao": "Atual",
+  "tags": [
+   "ai-jail",
+   "agentes-de-codigo",
+   "seguranca",
+   "linux"
+  ],
+  "palavras": 989,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/10/ai-agents-garantindo-a-protecao-do-seu-sistema/index.md",
+  "slug": "ai-agents-garantindo-a-protecao-do-seu-sistema"
+ },
+ {
+  "n": 690,
+  "data": "2026-01-11",
+  "titulo": "AI Agents: Comparando as principais LLM de 2026 no Desafio de Zig",
+  "url": "https://akitaonrails.com/2026/01/11/ai-agents-comparando-as-principais-llm-no-desafio-de-zig/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "agentes-de-codigo",
+   "llms"
+  ],
+  "palavras": 4728,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/11/ai-agents-comparando-as-principais-llm-no-desafio-de-zig/index.md",
+  "slug": "ai-agents-comparando-as-principais-llm-no-desafio-de-zig"
+ },
+ {
+  "n": 692,
+  "data": "2026-01-21",
+  "titulo": "AI Agents: Instalando LSPs pro Crush",
+  "url": "https://akitaonrails.com/2026/01/21/ai-agents-instalando-lsps-pro-crush/",
+  "situacao": "Atual",
+  "tags": [
+   "agentes-de-codigo",
+   "automacao",
+   "ferramentas-de-desenvolvimento"
+  ],
+  "palavras": 204,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/21/ai-agents-instalando-lsps-pro-crush/index.md",
+  "slug": "ai-agents-instalando-lsps-pro-crush"
+ },
+ {
+  "n": 693,
+  "data": "2026-01-22",
+  "titulo": "AI Agents: GLM 4.7 Flash é realmente tão bom assim?",
+  "url": "https://akitaonrails.com/2026/01/22/ai-agents-glm-4-7-flash-e-realmente-tao-bom-assim/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "modelos-locais",
+   "agentes-de-codigo"
+  ],
+  "palavras": 2188,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/22/ai-agents-glm-4-7-flash-e-realmente-tao-bom-assim/index.md",
+  "slug": "ai-agents-glm-4-7-flash-e-realmente-tao-bom-assim"
+ },
+ {
+  "n": 694,
+  "data": "2026-01-23",
+  "titulo": "AI 3D: Já dá pra modelar 3D com prompts?",
+  "url": "https://akitaonrails.com/2026/01/23/ai-3d-ja-da-pra-modelar-3d-com-prompts/",
+  "situacao": "Atual",
+  "tags": [
+   "midia-generativa",
+   "hardware"
+  ],
+  "palavras": 1170,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/23/ai-3d-ja-da-pra-modelar-3d-com-prompts/index.md",
+  "slug": "ai-3d-ja-da-pra-modelar-3d-com-prompts"
+ },
+ {
+  "n": 695,
+  "data": "2026-01-24",
+  "titulo": "AI Agents: Qual é o melhor? OpenCode, Crush, Claude Code, GPT Codex, Copilot, Cursor, Windsurf, Antigravity?",
+  "url": "https://akitaonrails.com/2026/01/24/ai-agents-qual-e-o-melhor-opencode-crush-claude-code-gpt-codex-copilot-cursor-windsurf-antigravity/",
+  "situacao": "Superado",
+  "tags": [
+   "agentes-de-codigo",
+   "benchmarks-de-llm"
+  ],
+  "palavras": 1594,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/24/ai-agents-qual-e-o-melhor-opencode-crush-claude-code-gpt-codex-copilot-cursor-windsurf-antigravity/index.md",
+  "slug": "ai-agents-qual-e-o-melhor-opencode-crush-claude-code-gpt-codex-copilot-cursor-windsurf-antigravity"
+ },
+ {
+  "n": 696,
+  "data": "2026-01-28",
+  "titulo": "Vibe Code: Eu fiz um appzinho 100% com GLM 4.7 (TV Clipboard)",
+  "url": "https://akitaonrails.com/2026/01/28/vibe-code-eu-fiz-um-appzinho-100-com-glm-4-7-tv-clipboard/",
+  "situacao": "Atual",
+  "tags": [
+   "vibe-coding",
+   "engenharia-de-software"
+  ],
+  "palavras": 8898,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/28/vibe-code-eu-fiz-um-appzinho-100-com-glm-4-7-tv-clipboard/index.md",
+  "slug": "vibe-code-eu-fiz-um-appzinho-100-com-glm-4-7-tv-clipboard"
+ },
+ {
+  "n": 697,
+  "data": "2026-01-29",
+  "titulo": "Vibe Code: Qual LLM é a MELHOR?? Vamos falar a REAL",
+  "url": "https://akitaonrails.com/2026/01/29/vibe-code-qual-llm-é-a-melhor-vamos-falar-a-real/",
+  "situacao": "Superado",
+  "tags": [
+   "benchmarks-de-llm",
+   "llms",
+   "vibe-coding"
+  ],
+  "palavras": 2196,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/01/29/vibe-code-qual-llm-é-a-melhor-vamos-falar-a-real/index.md",
+  "slug": "vibe-code-qual-llm-é-a-melhor-vamos-falar-a-real"
+ },
+ {
+  "n": 698,
+  "data": "2026-02-01",
+  "titulo": "Vibe Code: Fiz um Editor de Markdown do zero com Claude Code (FrankMD) PARTE 2",
+  "url": "https://akitaonrails.com/2026/02/01/vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-parte-2/",
+  "situacao": "Atual",
+  "tags": [
+   "frankmd",
+   "frank",
+   "llms",
+   "inteligencia-artificial"
+  ],
+  "palavras": 4298,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/01/vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-parte-2/index.md",
+  "slug": "vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-parte-2"
+ },
+ {
+  "n": 699,
+  "data": "2026-02-01",
+  "titulo": "Vibe Code: Fiz um Editor de Markdown do zero com Claude Code (FrankMD) PARTE 1",
+  "url": "https://akitaonrails.com/2026/02/01/vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-part-1/",
+  "situacao": "Atual",
+  "tags": [
+   "frankmd",
+   "frank",
+   "llms",
+   "inteligencia-artificial"
+  ],
+  "palavras": 2413,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/01/vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-part-1/index.md",
+  "slug": "vibe-code-fiz-um-editor-de-markdown-do-zero-com-claude-code-frankmd-part-1"
+ },
+ {
+  "n": 700,
+  "data": "2026-02-08",
+  "titulo": "RANT: IA acabou com os programadores?",
+  "url": "https://akitaonrails.com/2026/02/08/rant-ia-acabou-com-programadores/",
+  "situacao": "Atual",
+  "tags": [
+   "inteligencia-artificial",
+   "llms",
+   "carreira",
+   "off-topic"
+  ],
+  "palavras": 5943,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/08/rant-ia-acabou-com-programadores/index.md",
+  "slug": "rant-ia-acabou-com-programadores"
+ },
+ {
+  "n": 701,
+  "data": "2026-02-09",
+  "titulo": "AI Agents: Qual seria a melhor Linguagem de Programação para LLMs?",
+  "url": "https://akitaonrails.com/2026/02/09/ai-agents-qual-seria-a-melhor-linguagem-de-programacao-para-llms/",
+  "situacao": "Atual",
+  "tags": [
+   "linguagens-de-programacao",
+   "llms",
+   "agentes-de-codigo"
+  ],
+  "palavras": 3652,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/09/ai-agents-qual-seria-a-melhor-linguagem-de-programacao-para-llms/index.md",
+  "slug": "ai-agents-qual-seria-a-melhor-linguagem-de-programacao-para-llms"
+ },
+ {
+  "n": 702,
+  "data": "2026-02-16",
+  "titulo": "Vibe Code: Do Zero à Produção em 6 DIAS | The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/16/vibe-code-do-zero-a-producao-em-6-dias-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "vibe-coding",
+   "agile"
+  ],
+  "palavras": 2245,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/16/vibe-code-do-zero-a-producao-em-6-dias-the-m-akita-chronicles/index.md",
+  "slug": "vibe-code-do-zero-a-producao-em-6-dias-the-m-akita-chronicles"
+ },
+ {
+  "n": 703,
+  "data": "2026-02-17",
+  "titulo": "Enviando Emails sem Spammar | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/17/enviando-emails-sem-spammar-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "seguranca",
+   "backend"
+  ],
+  "palavras": 2078,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/17/enviando-emails-sem-spammar-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "enviando-emails-sem-spammar-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 704,
+  "data": "2026-02-18",
+  "titulo": "Web Scrapping em 2026 | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/18/web-scrapping-em-2026-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "desenvolvimento-web",
+   "automacao"
+  ],
+  "palavras": 2281,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/18/web-scrapping-em-2026-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "web-scrapping-em-2026-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 705,
+  "data": "2026-02-18",
+  "titulo": "Servindo IA na Nuvem: Meu TTS pessoal | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/18/servindo-ia-na-nuvem-meu-tts-pessoal-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "midia-generativa",
+   "cloud"
+  ],
+  "palavras": 1991,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/18/servindo-ia-na-nuvem-meu-tts-pessoal-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "servindo-ia-na-nuvem-meu-tts-pessoal-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 706,
+  "data": "2026-02-19",
+  "titulo": "Frontend Sem Framework | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/19/frontend-sem-framework-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "frontend",
+   "desenvolvimento-web"
+  ],
+  "palavras": 2804,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/19/frontend-sem-framework-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "frontend-sem-framework-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 707,
+  "data": "2026-02-19",
+  "titulo": "Jobs Assíncronos que sobrevivem ao Caos | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/19/jobs-asssincronos-que-sobrevivem-ao-caos-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "rails",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 957,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/19/jobs-asssincronos-que-sobrevivem-ao-caos-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "jobs-asssincronos-que-sobrevivem-ao-caos-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 708,
+  "data": "2026-02-20",
+  "titulo": "SQLite + Kamal: Deploy de Rails sem Drama | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/20/sqlite-kamal-deploy-de-rails-sem-drama-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "rails",
+   "devops"
+  ],
+  "palavras": 1169,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/20/sqlite-kamal-deploy-de-rails-sem-drama-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "sqlite-kamal-deploy-de-rails-sem-drama-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 709,
+  "data": "2026-02-20",
+  "titulo": "Testes de Integração em MonoRepo | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/20/testes-de-integracao-em-monorepo-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "testes",
+   "engenharia-de-software"
+  ],
+  "palavras": 3059,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/20/testes-de-integracao-em-monorepo-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "testes-de-integracao-em-monorepo-bastidores-do-the-m-akita-chronicles"
+ },
+ {
+  "n": 710,
+  "data": "2026-02-20",
+  "titulo": "Discord como Admin Panel | Bastidores do The M.Akita Chronicles",
+  "url": "https://akitaonrails.com/2026/02/20/discord-como-admin-panel-bastidores-do-the-m-akita-chronicles/",
+  "situacao": "Atual",
+  "tags": [
+   "the-m-akita-chronicles",
+   "automacao",
+   "backend"
+  ],
+  "palavras": 3353,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2026/02/20/discord-como-admin-panel-bastidores-do-the-m-akita-chronicles/index.md",
+  "slug": "discord-como-admin-panel-bastidores-do-the-m-akita-chronicles"
+ }
+]

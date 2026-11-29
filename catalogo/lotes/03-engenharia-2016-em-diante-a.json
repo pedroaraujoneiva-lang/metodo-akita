@@ -1,0 +1,602 @@
+[
+ {
+  "n": 423,
+  "data": "2016-06-03",
+  "titulo": "Pequeno Experimento com Rails sobre JRuby 9.x no Heroku",
+  "url": "https://akitaonrails.com/2016/06/03/pequeno-experimento-com-rails-sobre-jruby-9-x-no-heroku/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "performance",
+   "ruby"
+  ],
+  "palavras": 1400,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/06/03/small-experiment-with-rails-over-jruby-9-x-on-heroku/index.md",
+  "slug": "pequeno-experimento-com-rails-sobre-jruby-9-x-no-heroku"
+ },
+ {
+  "n": 429,
+  "data": "2016-08-03",
+  "titulo": "Migrando para o GitLab! Sim, vale a pena!",
+  "url": "https://akitaonrails.com/2016/08/03/migrando-para-o-gitlab-sim-vale-a-pena/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "devops"
+  ],
+  "palavras": 3920,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/03/moving-to-gitlab-yes-it-s-worth-it/index.md",
+  "slug": "migrando-para-o-gitlab-sim-vale-a-pena"
+ },
+ {
+  "n": 431,
+  "data": "2016-08-10",
+  "titulo": "Saindo do Pivotal Tracker para o Fulcrum. Bom o Suficiente.",
+  "url": "https://akitaonrails.com/2016/08/10/saindo-do-pivotal-tracker-para-o-fulcrum-bom-o-suficiente/",
+  "situacao": "Datado",
+  "tags": [
+   "agile",
+   "rails",
+   "reviews"
+  ],
+  "palavras": 2055,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/08/10/moving-away-from-pivotal-tracker-to-fulcrum-good-enough/index.md",
+  "slug": "saindo-do-pivotal-tracker-para-o-fulcrum-bom-o-suficiente"
+ },
+ {
+  "n": 437,
+  "data": "2016-10-03",
+  "titulo": "Compartilhando models entre aplicações Rails - Parte 1",
+  "url": "https://akitaonrails.com/2016/10/03/compartilhando-models-entre-aplicacoes-rails-parte-1/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "arquitetura-de-software",
+   "testes"
+  ],
+  "palavras": 1360,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/03/sharing-models-between-rails-apps-part-1/index.md",
+  "slug": "compartilhando-models-entre-aplicacoes-rails-parte-1"
+ },
+ {
+  "n": 438,
+  "data": "2016-10-03",
+  "titulo": "Compartilhando models entre apps Rails - Parte 2",
+  "url": "https://akitaonrails.com/2016/10/03/compartilhando-models-entre-apps-rails-parte-2/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "bancos-de-dados",
+   "arquitetura-de-software"
+  ],
+  "palavras": 1160,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/03/sharing-models-between-rails-apps-part-2/index.md",
+  "slug": "compartilhando-models-entre-apps-rails-parte-2"
+ },
+ {
+  "n": 445,
+  "data": "2016-11-16",
+  "titulo": "3 Meses de GitLab. A Era do SaaS Híbrido",
+  "url": "https://akitaonrails.com/2016/11/16/3-meses-de-gitlab-a-era-do-saas-hibrido/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "open-source",
+   "negocios"
+  ],
+  "palavras": 1218,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/11/16/3-months-of-gitlab-the-hybrid-saas-era/index.md",
+  "slug": "3-meses-de-gitlab-a-era-do-saas-hibrido"
+ },
+ {
+  "n": 446,
+  "data": "2016-12-06",
+  "titulo": "Coherence e ExAdmin - Devise e ActiveAdmin para Phoenix",
+  "url": "https://akitaonrails.com/2016/12/06/coherence-e-exadmin-devise-e-activeadmin-para-phoenix/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "backend",
+   "seguranca"
+  ],
+  "palavras": 1363,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix/index.md",
+  "slug": "coherence-e-exadmin-devise-e-activeadmin-para-phoenix"
+ },
+ {
+  "n": 452,
+  "data": "2017-01-17",
+  "titulo": "Otimizando o Linux para Computadores Lentos",
+  "url": "https://akitaonrails.com/2017/01/17/otimizando-o-linux-para-computadores-lentos/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "performance",
+   "hardware"
+  ],
+  "palavras": 3188,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/01/17/optimizing-linux-for-slow-computers/index.md",
+  "slug": "otimizando-o-linux-para-computadores-lentos"
+ },
+ {
+  "n": 456,
+  "data": "2017-05-14",
+  "titulo": "Guilda de Programadores - Religião e Esportes",
+  "url": "https://akitaonrails.com/2017/05/14/guilda-de-programadores-religiao-e-esportes/",
+  "situacao": "Atemporal",
+  "tags": [
+   "psicologia",
+   "filosofia",
+   "engenharia-de-software"
+  ],
+  "palavras": 1686,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/05/14/programmers-guild-religion-and-sports/index.md",
+  "slug": "guilda-de-programadores-religiao-e-esportes"
+ },
+ {
+  "n": 461,
+  "data": "2017-06-16",
+  "titulo": "Ex Manga Downloadr - Parte 7: Lidando Corretamente com Grandes Coleções",
+  "url": "https://akitaonrails.com/2017/06/16/ex-manga-downloadr-parte-7-lidando-com-grandes-colecoes/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "performance"
+  ],
+  "palavras": 1397,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/16/ex-manga-downloadr-part-7-properly-dealing-with-large-collections/index.md",
+  "slug": "ex-manga-downloadr-parte-7-lidando-com-grandes-colecoes"
+ },
+ {
+  "n": 463,
+  "data": "2017-06-22",
+  "titulo": "A Economia do Desenvolvimento de Software",
+  "url": "https://akitaonrails.com/2017/06/22/a-economia-do-desenvolvimento-de-software/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "agile",
+   "arquitetura-de-software",
+   "off-topic"
+  ],
+  "palavras": 2430,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/22/the-economics-of-software-development/index.md",
+  "slug": "a-economia-do-desenvolvimento-de-software"
+ },
+ {
+  "n": 464,
+  "data": "2017-06-26",
+  "titulo": "Estimativas São Promessas - Uma Metáfora Melhor",
+  "url": "https://akitaonrails.com/2017/06/26/estimativas-sao-promessas-uma-metafora-melhor/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "gestao",
+   "engenharia-de-software",
+   "off-topic"
+  ],
+  "palavras": 2640,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/26/estimates-are-promises-a-better-metaphor/index.md",
+  "slug": "estimativas-sao-promessas-uma-metafora-melhor"
+ },
+ {
+  "n": 467,
+  "data": "2017-08-03",
+  "titulo": "Por que Falar Mal do Ruby on Rails é Simplesmente Preguiça",
+  "url": "https://akitaonrails.com/2017/08/03/por-que-falar-mal-do-ruby-on-rails-e-simplesmente-preguica/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "desenvolvimento-web",
+   "engenharia-de-software"
+  ],
+  "palavras": 2823,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/08/03/why-is-it-just-lazy-to-bad-mouth-ruby-on-rails/index.md",
+  "slug": "por-que-falar-mal-do-ruby-on-rails-e-simplesmente-preguica"
+ },
+ {
+  "n": 469,
+  "data": "2017-09-20",
+  "titulo": "Windows Subsystem for Linux é Bom, Mas Ainda Não Suficiente",
+  "url": "https://akitaonrails.com/2017/09/20/windows-subsystem-for-linux-e-bom-mas-ainda-nao-suficiente/",
+  "situacao": "Datado",
+  "tags": [
+   "linux",
+   "microsoft",
+   "performance"
+  ],
+  "palavras": 3217,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/09/20/windows-subsystem-for-linux-is-good-but-not-enough-yet/index.md",
+  "slug": "windows-subsystem-for-linux-e-bom-mas-ainda-nao-suficiente"
+ },
+ {
+  "n": 473,
+  "data": "2017-10-27",
+  "titulo": "Como Não Zerar sua Cota de Desenvolvimento no Pusher",
+  "url": "https://akitaonrails.com/2017/10/27/como-nao-zerar-sua-cota-de-desenvolvimento-no-pusher/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "testes",
+   "tutoriais"
+  ],
+  "palavras": 1105,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/10/27/how-not-to-zero-out-your-pusher-development-quota/index.md",
+  "slug": "como-nao-zerar-sua-cota-de-desenvolvimento-no-pusher"
+ },
+ {
+  "n": 474,
+  "data": "2017-10-31",
+  "titulo": "Iniciante: Longa Vida ao PhantomJS - Vamos Usar Chrome Headless Agora",
+  "url": "https://akitaonrails.com/2017/10/31/iniciante-longa-vida-ao-phantomjs-vamos-usar-chrome-headless-agora/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "testes",
+   "tutoriais"
+  ],
+  "palavras": 483,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/10/31/beginner-long-live-phantomjs-let-s-use-chrome-headless-now/index.md",
+  "slug": "iniciante-longa-vida-ao-phantomjs-vamos-usar-chrome-headless-agora"
+ },
+ {
+  "n": 481,
+  "data": "2018-04-28",
+  "titulo": "SmallTips: Rodando o GitLab CI Runner Localmente",
+  "url": "https://akitaonrails.com/2018/04/28/smalltips-rodando-o-gitlab-ci-runner-localmente/",
+  "situacao": "Datado",
+  "tags": [
+   "devops",
+   "containers",
+   "testes"
+  ],
+  "palavras": 645,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/04/28/smalltips-running-gitlab-ci-runner-locally/index.md",
+  "slug": "smalltips-rodando-o-gitlab-ci-runner-localmente"
+ },
+ {
+  "n": 495,
+  "data": "2018-09-18",
+  "titulo": "[Akitando] #11 - Projetos: Aprendendo a Priorizar",
+  "url": "https://akitaonrails.com/2018/09/18/akitando-11-projetos-aprendendo-a-priorizar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "agile",
+   "produtividade",
+   "akitando"
+  ],
+  "palavras": 2079,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/18/akitando-11-projetos-aprendendo-a-priorizar/index.md",
+  "slug": "akitando-11-projetos-aprendendo-a-priorizar"
+ },
+ {
+  "n": 508,
+  "data": "2018-11-01",
+  "titulo": "[Akitando] #23 - The MM-M: O Melhor Livro de Software?",
+  "url": "https://akitaonrails.com/2018/11/01/akitando-23-the-mm-m-o-melhor-livro-de-software/",
+  "situacao": "Atemporal",
+  "tags": [
+   "engenharia-de-software",
+   "gestao",
+   "agile",
+   "akitando"
+  ],
+  "palavras": 3720,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/11/01/akitando-23-the-mm-m-o-melhor-livro-de-software/index.md",
+  "slug": "akitando-23-the-mm-m-o-melhor-livro-de-software"
+ },
+ {
+  "n": 509,
+  "data": "2018-11-06",
+  "titulo": "[Akitando] #24 - Sua Linguagem É Especial? Parte 1 em 2001",
+  "url": "https://akitaonrails.com/2018/11/06/akitando-24-sua-linguagem-e-especial-parte-1-em-2001/",
+  "situacao": "Atemporal",
+  "tags": [
+   "desenvolvimento-web",
+   "arquitetura-de-software",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 2524,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/11/06/akitando-24-sua-linguagem-e-especial-parte-1-em-2001/index.md",
+  "slug": "akitando-24-sua-linguagem-e-especial-parte-1-em-2001"
+ },
+ {
+  "n": 510,
+  "data": "2018-11-08",
+  "titulo": "[Akitando] #25 - Sua Linguagem É Especial? Parte 2 em 2001",
+  "url": "https://akitaonrails.com/2018/11/08/akitando-25-sua-linguagem-e-especial-parte-2-em-2001/",
+  "situacao": "Atemporal",
+  "tags": [
+   "desenvolvimento-web",
+   "arquitetura-de-software",
+   "linguagens-de-programacao",
+   "akitando"
+  ],
+  "palavras": 2137,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/11/08/akitando-25-sua-linguagem-e-especial-parte-2-em-2001/index.md",
+  "slug": "akitando-25-sua-linguagem-e-especial-parte-2-em-2001"
+ },
+ {
+  "n": 519,
+  "data": "2018-12-26",
+  "titulo": "[Akitando] #34 - Você não sabe nada de Enterprise. Conhecendo a SAP!",
+  "url": "https://akitaonrails.com/2018/12/26/akitando-34-voce-nao-sabe-nada-de-enterprise-conhecendo-a-sap/",
+  "situacao": "Atemporal",
+  "tags": [
+   "negocios",
+   "arquitetura-de-software",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 6032,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/12/26/akitando-34-voce-nao-sabe-nada-de-enterprise-conhecendo-a-sap/index.md",
+  "slug": "akitando-34-voce-nao-sabe-nada-de-enterprise-conhecendo-a-sap"
+ },
+ {
+  "n": 523,
+  "data": "2019-02-06",
+  "titulo": "[Akitando] #38 - Conhecimentos Básicos para Iniciantes em Programação | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/02/06/akitando-38-conhecimentos-basicos-para-iniciantes-em-programacao-serie-comecando-aos-40/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "controle-de-versao",
+   "linux",
+   "akitando"
+  ],
+  "palavras": 3717,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/02/06/akitando-38-conhecimentos-basicos-para-iniciantes-em-programacao-serie-comecando-aos-40/index.md",
+  "slug": "akitando-38-conhecimentos-basicos-para-iniciantes-em-programacao-serie-comecando-aos-40"
+ },
+ {
+  "n": 525,
+  "data": "2019-02-20",
+  "titulo": "[Akitando] #40 - Entendendo Back-End para Iniciantes em Programação (Parte 1) | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/02/20/akitando-40-entendendo-back-end-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40/",
+  "situacao": "Atemporal",
+  "tags": [
+   "backend",
+   "linguagens-de-programacao",
+   "performance",
+   "akitando"
+  ],
+  "palavras": 7828,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/02/20/akitando-40-entendendo-back-end-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40/index.md",
+  "slug": "akitando-40-entendendo-back-end-para-iniciantes-em-programacao-parte-1-serie-comecando-aos-40"
+ },
+ {
+  "n": 526,
+  "data": "2019-02-27",
+  "titulo": "[Akitando] #41 - Entendendo Back-End para Iniciantes em Programação (Parte 2) | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/02/27/akitando-41-entendendo-back-end-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "backend",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 9341,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/02/27/akitando-41-entendendo-back-end-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40/index.md",
+  "slug": "akitando-41-entendendo-back-end-para-iniciantes-em-programacao-parte-2-serie-comecando-aos-40"
+ },
+ {
+  "n": 535,
+  "data": "2019-04-24",
+  "titulo": "[Akitando] #49 - Devo usar NOSQL? | \"ENDGAME\" para Iniciantes em Programação | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/04/24/akitando-49-devo-usar-nosql-endgame-para-iniciantes-em-programacao-serie-comecando-aos-40/",
+  "situacao": "Atemporal",
+  "tags": [
+   "bancos-de-dados",
+   "cloud",
+   "arquitetura-de-software",
+   "akitando"
+  ],
+  "palavras": 6297,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/04/24/akitando-49-devo-usar-nosql-endgame-para-iniciantes-em-programacao-serie-comecando-aos-40/index.md",
+  "slug": "akitando-49-devo-usar-nosql-endgame-para-iniciantes-em-programacao-serie-comecando-aos-40"
+ },
+ {
+  "n": 537,
+  "data": "2019-06-18",
+  "titulo": "[Akitando] #51 - Esqueça Metodologias \"Ágeis\" | [Rated R]",
+  "url": "https://akitaonrails.com/2019/06/18/akitando-51-esqueca-metodologias-ageis-rated-r/",
+  "situacao": "Atemporal",
+  "tags": [
+   "agile",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 5504,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/06/18/akitando-51-esqueca-metodologias-ageis-rated-r/index.md",
+  "slug": "akitando-51-esqueca-metodologias-ageis-rated-r"
+ },
+ {
+  "n": 541,
+  "data": "2019-07-16",
+  "titulo": "[Akitando] #55 - Refletindo sobre RESOLUÇÃO de Problemas | O bug do Premiere",
+  "url": "https://akitaonrails.com/2019/07/16/akitando-55-refletindo-sobre-resolucao-de-problemas-o-bug-do-premiere/",
+  "situacao": "Atemporal",
+  "tags": [
+   "audio-e-video",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 5697,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/07/16/akitando-55-refletindo-sobre-resolucao-de-problemas-o-bug-do-premiere/index.md",
+  "slug": "akitando-55-refletindo-sobre-resolucao-de-problemas-o-bug-do-premiere"
+ },
+ {
+  "n": 543,
+  "data": "2019-07-31",
+  "titulo": "[Akitando] #57 - O Guia DEFINITIVO de Organizações | Desconstruindo o Modelo Spotify [RATED R]",
+  "url": "https://akitaonrails.com/2019/07/31/akitando-57-o-guia-definitivo-de-organizacoes-desconstruindo-o-modelo-spotify-rated-r/",
+  "situacao": "Atemporal",
+  "tags": [
+   "gestao",
+   "agile",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 9176,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/07/31/akitando-57-o-guia-definitivo-de-organizacoes-desconstruindo-o-modelo-spotify-rated-r/index.md",
+  "slug": "akitando-57-o-guia-definitivo-de-organizacoes-desconstruindo-o-modelo-spotify-rated-r"
+ },
+ {
+  "n": 550,
+  "data": "2019-10-16",
+  "titulo": "[Akitando] #64 - Começando na Carreira de TI | Faculdade? Níveis de Experiência?",
+  "url": "https://akitaonrails.com/2019/10/16/akitando-64-comecando-na-carreira-de-ti-faculdade-niveis-de-experiencia/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 7292,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/10/16/akitando-64-comecando-na-carreira-de-ti-faculdade-niveis-de-experiencia/index.md",
+  "slug": "akitando-64-comecando-na-carreira-de-ti-faculdade-niveis-de-experiencia"
+ },
+ {
+  "n": 558,
+  "data": "2020-02-12",
+  "titulo": "[Akitando] #71 - Usando Git Direito | Limpando seus Commits!",
+  "url": "https://akitaonrails.com/2020/02/12/akitando-71-usando-git-direito-limpando-seus-commits/",
+  "situacao": "Datado",
+  "tags": [
+   "controle-de-versao",
+   "tutoriais",
+   "akitando"
+  ],
+  "palavras": 8294,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/02/12/akitando-71-usando-git-direito-limpando-seus-commits/index.md",
+  "slug": "akitando-71-usando-git-direito-limpando-seus-commits"
+ },
+ {
+  "n": 559,
+  "data": "2020-02-19",
+  "titulo": "[Akitando] #72 - RANT: Programação NÃO É Fácil",
+  "url": "https://akitaonrails.com/2020/02/19/akitando-72-rant-programacao-nao-e-facil/",
+  "situacao": "Atemporal",
+  "tags": [
+   "programacao",
+   "aprendizado",
+   "carreira",
+   "akitando"
+  ],
+  "palavras": 5548,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/02/19/akitando-72-rant-programacao-nao-e-facil/index.md",
+  "slug": "akitando-72-rant-programacao-nao-e-facil"
+ },
+ {
+  "n": 563,
+  "data": "2020-04-01",
+  "titulo": "[Akitando] #76 - Guia DEFINITIVO de Aprendendo a Aprender | A maior BRONCA da sua vida [RATED R]",
+  "url": "https://akitaonrails.com/2020/04/01/akitando-76-guia-definitivo-de-aprendendo-a-aprender-a-maior-bronca-da-sua-vida-rated-r/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 12089,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/04/01/akitando-76-guia-definitivo-de-aprendendo-a-aprender-a-maior-bronca-da-sua-vida-rated-r/index.md",
+  "slug": "akitando-76-guia-definitivo-de-aprendendo-a-aprender-a-maior-bronca-da-sua-vida-rated-r"
+ },
+ {
+  "n": 566,
+  "data": "2020-05-07",
+  "titulo": "O Resultado do Modelo do Imperial College sobre a COVID-19 pode estar ERRADO",
+  "url": "https://akitaonrails.com/2020/05/07/o-modelo-do-imperial-college-sobre-a-covid-19-pode-estar-errado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "ciencia",
+   "testes",
+   "engenharia-de-software"
+  ],
+  "palavras": 3189,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/05/07/o-modelo-do-imperial-college-sobre-a-covid-19-pode-estar-errado/index.md",
+  "slug": "o-modelo-do-imperial-college-sobre-a-covid-19-pode-estar-errado"
+ },
+ {
+  "n": 577,
+  "data": "2020-12-08",
+  "titulo": "[Akitando] #88 - RANT: Selo de Segurança é Marketing | Entendendo o Fator Humano",
+  "url": "https://akitaonrails.com/2020/12/08/akitando-88-rant-selo-de-seguranca-e-marketing-entendendo-o-fator-humano/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "engenharia-de-software",
+   "akitando"
+  ],
+  "palavras": 7876,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2020/12/08/akitando-88-rant-selo-de-seguranca-e-marketing-entendendo-o-fator-humano/index.md",
+  "slug": "akitando-88-rant-selo-de-seguranca-e-marketing-entendendo-o-fator-humano"
+ },
+ {
+  "n": 581,
+  "data": "2021-02-11",
+  "titulo": "[Akitando] #92 - RANT de 200K! | Upgrade do meu PC",
+  "url": "https://akitaonrails.com/2021/02/11/akitando-92-rant-de-200k-upgrade-do-meu-pc/",
+  "situacao": "Atemporal",
+  "tags": [
+   "hardware",
+   "performance",
+   "akitando"
+  ],
+  "palavras": 6286,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/02/11/akitando-92-rant-de-200k-upgrade-do-meu-pc/index.md",
+  "slug": "akitando-92-rant-de-200k-upgrade-do-meu-pc"
+ },
+ {
+  "n": 594,
+  "data": "2021-09-28",
+  "titulo": "[Akitando] #104 - RANT: Empreendendo com Software do JEITO ERRADO!",
+  "url": "https://akitaonrails.com/2021/09/28/akitando-104-rant-empreendendo-com-software-do-jeito-errado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "startups",
+   "engenharia-de-software",
+   "gestao",
+   "akitando"
+  ],
+  "palavras": 4956,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/09/28/akitando-104-rant-empreendendo-com-software-do-jeito-errado/index.md",
+  "slug": "akitando-104-rant-empreendendo-com-software-do-jeito-errado"
+ },
+ {
+  "n": 596,
+  "data": "2021-10-11",
+  "titulo": "[Akitando] #106 - Recomendação de Livros - Introdução à Design Emergente",
+  "url": "https://akitaonrails.com/2021/10/11/akitando-106-recomendacao-de-livros-introducao-a-design-emergente/",
+  "situacao": "Atemporal",
+  "tags": [
+   "arquitetura-de-software",
+   "engenharia-de-software",
+   "aprendizado",
+   "akitando"
+  ],
+  "palavras": 6795,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/10/11/akitando-106-recomendacao-de-livros-introducao-a-design-emergente/index.md",
+  "slug": "akitando-106-recomendacao-de-livros-introducao-a-design-emergente"
+ },
+ {
+  "n": 597,
+  "data": "2021-10-21",
+  "titulo": "Examinando o Vazamento do Twitch",
+  "url": "https://akitaonrails.com/2021/10/21/examinando-o-vazamento-do-twitch/",
+  "situacao": "Datado",
+  "tags": [
+   "seguranca",
+   "bancos-de-dados",
+   "arquitetura-de-software",
+   "akitando"
+  ],
+  "palavras": 6482,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2021/10/21/examinando-o-vazamento-do-twitch/index.md",
+  "slug": "examinando-o-vazamento-do-twitch"
+ }
+]

@@ -1,0 +1,4 @@
+# [Off-Topic] O Mundo Hoje é Muito Bom! Feliz 2013!
+- **Fonte:** https://akitaonrails.com/2013/01/02/off-topic-o-mundo-hoje-e-muito-bom-feliz-2013/ · **Data:** 02/01/2013 · **Situação em 2026:** Pessoal · opinião política e moral; a parte com dados (Gapminder/Rosling, Pinker) segue de pé, mas o ceticismo sobre aquecimento global não se sustenta diante do consenso científico atual [C].
+- **O que é:** defende que o mundo melhora (expectativa de vida, pobreza, violência), critica alarmismo, "solidários de fim de semana" e quem cobra doação como obrigação moral; reafirma que ajudar é escolha, não obrigação.
+- **Ideia útil para a LLM:** o método que ele usa vale fora da política: diante de um discurso inflamado, olhe os dados de fonte confiável e pergunte "a quem isso beneficia?" [A]. Desconfie de quem fala muito em "precisamos..." sem dados [A]. Não use as conclusões políticas do post como critério técnico. [D]

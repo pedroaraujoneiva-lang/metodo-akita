@@ -1,0 +1,4 @@
+# Criptomoedas: É uma Bolha? Isso Importa?
+- **Fonte:** https://akitaonrails.com/2017/12/05/criptomoedas-e-uma-bolha-isso-importa/ · **Data:** 05/12/2017 · **Situação em 2026:** Datado · escrito no pico de 2017 (BTC ~11.700); o bitcoin caiu ~80% em 2018 e depois superou o pico [C].
+- **O que é:** continuação do post anterior: ninguém prevê o futuro; indicadores podem ser amuletos (correlação não é causalidade); a bolha pontocom de 2001 estourou e o Nasdaq-100 depois superou o pico; antifragilidade = arriscar só o que pode perder com ganho potencial grande.
+- **Ideia útil para a LLM:** princípio de decisão sob incerteza que ele aplica também a projetos: aposte de forma assimétrica (perda limitada e suportável, ganho potencial grande) e prepare-se antes da próxima oportunidade; ele conta que em 2001 não tinha experiência nem capital e decidiu acumular os dois [A]. Não use o post como conselho de investimento. [D]

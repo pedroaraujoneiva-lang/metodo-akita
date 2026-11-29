@@ -1,0 +1,4 @@
+# [#IF] Rotação de Logs em Apps Rails
+- **Fonte:** https://akitaonrails.com/2013/06/28/if-rotacao-de-logs-em-apps-rails/ · **Data:** 28/06/2013 · **Situação em 2026:** Atual · o problema (log enchendo o disco) e as duas soluções (logrotate do sistema ou Logger com rotação) continuam válidos; em contêineres/PaaS o padrão é logar no STDOUT.
+- **O que é:** Dica para evitar que `log/production.log` ocupe centenas de GB: usar o `logrotate` do Unix ou configurar o Logger do Rails com número máximo de arquivos e tamanho.
+- **Ideia útil para a LLM:** Todo app em servidor próprio precisa de rotação de logs; o mínimo é `config.logger = Logger.new(Rails.root.join("log", "#{Rails.env}.log"), 5, 100.megabytes)` (5 arquivos de 100 MB). O `logrotate` faz mais (compactar, rotacionar por tempo). [A] Em Heroku/Docker/Kamal, logue no STDOUT (`RAILS_LOG_TO_STDOUT`, padrão no Rails 7.1+) e deixe a plataforma cuidar. [C]

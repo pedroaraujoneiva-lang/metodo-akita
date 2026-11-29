@@ -1,0 +1,794 @@
+[
+ {
+  "n": 17,
+  "data": "2007-01-09",
+  "titulo": "Off-topic: MacWorld 2007 - Steve Jobs anuncia o esperado iPhone!",
+  "url": "https://akitaonrails.com/2007/01/09/off-topic-macworld-2007-steve-jobs-anuncia-o-esperado-iphone/",
+  "situacao": "Datado",
+  "tags": [
+   "apple",
+   "mobile",
+   "historia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 525,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/01/09/off-topic-macworld-2007-steve-jobs-anuncia-o-esperado-iphone/index.md",
+  "slug": "off-topic-macworld-2007-steve-jobs-anuncia-o-esperado-iphone"
+ },
+ {
+  "n": 18,
+  "data": "2007-01-09",
+  "titulo": "Off-topic: MacWorld 2007 - Keynote do Steve Jobs",
+  "url": "https://akitaonrails.com/2007/01/09/off-topic-macworld-2007-keynote-do-steve-jobs/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "historia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 354,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/01/09/off-topic-macworld-2007-keynote-do-steve-jobs/index.md",
+  "slug": "off-topic-macworld-2007-keynote-do-steve-jobs"
+ },
+ {
+  "n": 39,
+  "data": "2007-08-12",
+  "titulo": "AkitaOnRails, Retrospectiva 1985-2007",
+  "url": "https://akitaonrails.com/2007/08/12/akitaonrails-retrospectiva-1984-2007/",
+  "situacao": "Datado",
+  "tags": [
+   "pessoal",
+   "aprendizado",
+   "historia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 3344,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/12/akitaonrails-retrospectiva-1984-2007/index.md",
+  "slug": "akitaonrails-retrospectiva-1984-2007"
+ },
+ {
+  "n": 42,
+  "data": "2007-08-25",
+  "titulo": "Por que Testar?",
+  "url": "https://akitaonrails.com/2007/08/25/por-que-testar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "testes",
+   "ciencia-da-computacao"
+  ],
+  "palavras": 1951,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2007/08/25/por-que-testar/index.md",
+  "slug": "por-que-testar"
+ },
+ {
+  "n": 66,
+  "data": "2008-02-21",
+  "titulo": "Aguri: A Estrutura de Dados mais Legal que Você Nunca Ouviu Falar",
+  "url": "https://akitaonrails.com/2008/02/21/aguri-a-estrutura-de-dados-mais-legal-que-voc-nunca-ouviu-falar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "redes"
+  ],
+  "palavras": 1509,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/02/21/aguri-a-estrutura-de-dados-mais-legal-que-voc-nunca-ouviu-falar/index.md",
+  "slug": "aguri-a-estrutura-de-dados-mais-legal-que-voc-nunca-ouviu-falar"
+ },
+ {
+  "n": 93,
+  "data": "2008-06-17",
+  "titulo": "Conversando com Blaine Cook (Twitter)",
+  "url": "https://akitaonrails.com/2008/06/17/conversando-com-blaine-cook-twitter/",
+  "situacao": "Atemporal",
+  "tags": [
+   "entrevistas",
+   "performance",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 3226,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2008/06/17/chatting-with-blaine-cook-twitter/index.md",
+  "slug": "conversando-com-blaine-cook-twitter"
+ },
+ {
+  "n": 219,
+  "data": "2011-01-30",
+  "titulo": "[Documentário] The iPod Revolution",
+  "url": "https://akitaonrails.com/2011/01/30/documentario-the-ipod-revolution/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "historia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 1388,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/01/30/documentario-the-ipod-revolution/index.md",
+  "slug": "documentario-the-ipod-revolution"
+ },
+ {
+  "n": 239,
+  "data": "2011-09-25",
+  "titulo": "[Off-Topic] Disney, História do Computador e o Encarte Perdido",
+  "url": "https://akitaonrails.com/2011/09/25/off-topic-disney-historia-do-computador-e-o-encarte-perdido/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "retrocomputacao",
+   "apple",
+   "off-topic"
+  ],
+  "palavras": 519,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/09/25/off-topic-disney-historia-do-computador-e-o-encarte-perdido/index.md",
+  "slug": "off-topic-disney-historia-do-computador-e-o-encarte-perdido"
+ },
+ {
+  "n": 240,
+  "data": "2011-10-06",
+  "titulo": "[Off-Topic] Tributo a Steve Jobs",
+  "url": "https://akitaonrails.com/2011/10/06/off-topic-tributo-a-steve-jobs/",
+  "situacao": "Atemporal",
+  "tags": [
+   "apple",
+   "historia-da-computacao",
+   "biografias",
+   "off-topic"
+  ],
+  "palavras": 1199,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2011/10/06/off-topic-tributo-a-steve-jobs/index.md",
+  "slug": "off-topic-tributo-a-steve-jobs"
+ },
+ {
+  "n": 292,
+  "data": "2013-05-26",
+  "titulo": "[Off-Topic] Visão do Passado sobre a Internet",
+  "url": "https://akitaonrails.com/2013/05/26/off-topic-visao-do-passado-sobre-a-internet/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "redes",
+   "off-topic"
+  ],
+  "palavras": 3077,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/26/off-topic-visao-do-passado-sobre-a-internet/index.md",
+  "slug": "off-topic-visao-do-passado-sobre-a-internet"
+ },
+ {
+  "n": 293,
+  "data": "2013-05-26",
+  "titulo": "[Off-Topic] Visão do Passado sobre a Internet",
+  "url": "https://akitaonrails.com/2013/05/26/off-topic-visao-do-passado-sobre-a-internet--2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "redes",
+   "off-topic"
+  ],
+  "palavras": 3034,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/05/26/off-topic-visao-do-passado-sobre-a-internet--2/index.md",
+  "slug": "off-topic-visao-do-passado-sobre-a-internet--2"
+ },
+ {
+  "n": 333,
+  "data": "2013-12-23",
+  "titulo": "Soluções para um Mundo Assíncrono/Concorrente",
+  "url": "https://akitaonrails.com/2013/12/23/solucoes-para-um-mundo-assincrono-concorrente/",
+  "situacao": "Datado",
+  "tags": [
+   "sistemas-distribuidos",
+   "performance",
+   "rails"
+  ],
+  "palavras": 1180,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2013/12/23/solucoes-para-um-mundo-assincrono-concorrente/index.md",
+  "slug": "solucoes-para-um-mundo-assincrono-concorrente"
+ },
+ {
+  "n": 341,
+  "data": "2014-03-30",
+  "titulo": "[Off-Topic] Comentando o Marco Civil Aprovado",
+  "url": "https://akitaonrails.com/2014/03/30/off-topic-comentando-o-marco-civil-aprovado/",
+  "situacao": "Atemporal",
+  "tags": [
+   "leis-e-regulacao",
+   "redes",
+   "seguranca",
+   "off-topic"
+  ],
+  "palavras": 5381,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/03/30/off-topic-comentando-o-marco-civil-aprovado/index.md",
+  "slug": "off-topic-comentando-o-marco-civil-aprovado"
+ },
+ {
+  "n": 343,
+  "data": "2014-05-02",
+  "titulo": "[Off-Topic] Carreira em Programação - Codificar não é Programar",
+  "url": "https://akitaonrails.com/2014/05/02/off-topic-carreira-em-programacao-codificar-nao-e-programar/",
+  "situacao": "Atemporal",
+  "tags": [
+   "carreira",
+   "aprendizado",
+   "ciencia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 2742,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/05/02/off-topic-carreira-em-programacao-codificar-nao-e-programar/index.md",
+  "slug": "off-topic-carreira-em-programacao-codificar-nao-e-programar"
+ },
+ {
+  "n": 350,
+  "data": "2014-07-15",
+  "titulo": "[Small Bites] Tirando Proveito de Threads em Ruby",
+  "url": "https://akitaonrails.com/2014/07/15/small-bites-tirando-proveito-de-threads-em-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "ruby",
+   "performance",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 673,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/15/small-bites-tirando-proveito-de-threads-em-ruby/index.md",
+  "slug": "small-bites-tirando-proveito-de-threads-em-ruby"
+ },
+ {
+  "n": 351,
+  "data": "2014-07-22",
+  "titulo": "[Off-Topic] Meu Primeiro \"Livro\"",
+  "url": "https://akitaonrails.com/2014/07/22/off-topic-meu-primeiro-livro/",
+  "situacao": "Atemporal",
+  "tags": [
+   "pessoal",
+   "historia-da-computacao",
+   "off-topic"
+  ],
+  "palavras": 780,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/07/22/off-topic-meu-primeiro-livro/index.md",
+  "slug": "off-topic-meu-primeiro-livro"
+ },
+ {
+  "n": 359,
+  "data": "2014-08-26",
+  "titulo": "Retrospectiva on Rails - 10 Anos e Muito Mais!",
+  "url": "https://akitaonrails.com/2014/08/26/retrospectiva-on-rails-10-anos-e-muito-mais/",
+  "situacao": "Datado",
+  "tags": [
+   "historia-da-computacao",
+   "ruby",
+   "rails"
+  ],
+  "palavras": 3023,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/08/26/retrospectiva-on-rails-10-anos-e-muito-mais/index.md",
+  "slug": "retrospectiva-on-rails-10-anos-e-muito-mais"
+ },
+ {
+  "n": 367,
+  "data": "2014-11-10",
+  "titulo": "[Heroku Tips] Usando Followers do Heroku Postgresql",
+  "url": "https://akitaonrails.com/2014/11/10/heroku-tips-usando-followers-do-heroku-postgresql/",
+  "situacao": "Datado",
+  "tags": [
+   "bancos-de-dados",
+   "sistemas-distribuidos",
+   "cloud"
+  ],
+  "palavras": 929,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2014/11/10/heroku-tips-usando-followers-do-heroku-postgresql/index.md",
+  "slug": "heroku-tips-usando-followers-do-heroku-postgresql"
+ },
+ {
+  "n": 386,
+  "data": "2015-06-27",
+  "titulo": "[Casa do Código] Livro: Introdução à Computação: Da Lógica aos jogos com Ruby",
+  "url": "https://akitaonrails.com/2015/06/27/casa-do-codigo-livro-introducao-a-computacao-da-logica-aos-jogos-com-ruby/",
+  "situacao": "Datado",
+  "tags": [
+   "aprendizado",
+   "algoritmos-e-estruturas-de-dados",
+   "ruby"
+  ],
+  "palavras": 1226,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/06/27/casa-do-codigo-livro-introducao-a-computacao-da-logica-aos-jogos-com-ruby/index.md",
+  "slug": "casa-do-codigo-livro-introducao-a-computacao-da-logica-aos-jogos-com-ruby"
+ },
+ {
+  "n": 395,
+  "data": "2015-10-29",
+  "titulo": "Phoenix Experiment: Holding 2 Million Websocket clients!",
+  "url": "https://akitaonrails.com/2015/10/29/phoenix-experiment-holding-2-million-websocket-clients/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "elixir-e-erlang",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 1051,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/10/29/phoenix-experiment-holding-2-million-websocket-clients/index.md",
+  "slug": "phoenix-experiment-holding-2-million-websocket-clients"
+ },
+ {
+  "n": 399,
+  "data": "2015-11-19",
+  "titulo": "Ex Manga Downloadr - Parte 2: Poolboy ao resgate!",
+  "url": "https://akitaonrails.com/2015/11/19/ex-manga-downloadr-parte-2-poolboy-ao-resgate/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "performance",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 2282,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/19/ex-manga-downloadr-part-2-poolboy-to-the-rescue/index.md",
+  "slug": "ex-manga-downloadr-parte-2-poolboy-ao-resgate"
+ },
+ {
+  "n": 401,
+  "data": "2015-11-22",
+  "titulo": "Observando Processos em Elixir - The Little Elixir & OTP Guidebook",
+  "url": "https://akitaonrails.com/2015/11/22/observando-processos-em-elixir-the-little-elixir-otp-guidebook/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "engenharia-de-software"
+  ],
+  "palavras": 2577,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/22/observing-processes-in-elixir-the-little-elixir-otp-guidebook/index.md",
+  "slug": "observando-processos-em-elixir-the-little-elixir-otp-guidebook"
+ },
+ {
+  "n": 402,
+  "data": "2015-11-25",
+  "titulo": "Exercício ExMessenger: Entendendo Nodes em Elixir",
+  "url": "https://akitaonrails.com/2015/11/25/exercicio-exmessenger-entendendo-nodes-em-elixir/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "arquitetura-de-software"
+  ],
+  "palavras": 1997,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/25/exmessenger-exercise-understanding-nodes-in-elixir/index.md",
+  "slug": "exercicio-exmessenger-entendendo-nodes-em-elixir"
+ },
+ {
+  "n": 403,
+  "data": "2015-11-25",
+  "titulo": "\"Yocto Services\"! E o Meu Primeiro Mês com Elixir!",
+  "url": "https://akitaonrails.com/2015/11/25/yocto-services-e-meu-primeiro-mes-com-elixir/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "arquitetura-de-software"
+  ],
+  "palavras": 2011,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/11/25/yocto-services-and-my-first-month-with-elixir/index.md",
+  "slug": "yocto-services-e-meu-primeiro-mes-com-elixir"
+ },
+ {
+  "n": 405,
+  "data": "2015-12-01",
+  "titulo": "O Obrigatório \"Por Que Elixir?\" - Visão Pessoal",
+  "url": "https://akitaonrails.com/2015/12/01/o-obrigatorio-por-que-elixir-visao-pessoal/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "arquitetura-de-software"
+  ],
+  "palavras": 5937,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/01/the-obligatory-why-elixir-personal-take/index.md",
+  "slug": "o-obrigatorio-por-que-elixir-visao-pessoal"
+ },
+ {
+  "n": 410,
+  "data": "2015-12-09",
+  "titulo": "Ex Pusher Lite - Parte 1: Phoenix Channels e aplicações Rails",
+  "url": "https://akitaonrails.com/2015/12/09/ex-pusher-lite-parte-1-phoenix-channels-e-aplicacoes-rails/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "rails",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 1955,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/09/ex-pusher-lite-part-1-phoenix-channels-and-rails-apps/index.md",
+  "slug": "ex-pusher-lite-parte-1-phoenix-channels-e-aplicacoes-rails"
+ },
+ {
+  "n": 412,
+  "data": "2015-12-14",
+  "titulo": "Ex Pusher Lite - Parte 2 - O Primeiro Core Funcional!",
+  "url": "https://akitaonrails.com/2015/12/14/ex-pusher-lite-parte-2-o-primeiro-core-funcional/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "devops"
+  ],
+  "palavras": 3383,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/14/ex-pusher-lite-part-2-first-working-core/index.md",
+  "slug": "ex-pusher-lite-parte-2-o-primeiro-core-funcional"
+ },
+ {
+  "n": 413,
+  "data": "2015-12-28",
+  "titulo": "Consertando o Demo de Chat do DHH no Rails 5",
+  "url": "https://akitaonrails.com/2015/12/28/consertando-o-demo-de-chat-do-dhh-no-rails-5/",
+  "situacao": "Datado",
+  "tags": [
+   "rails",
+   "backend",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 879,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2015/12/28/fixing-dhh-s-rails-5-chat-demo/index.md",
+  "slug": "consertando-o-demo-de-chat-do-dhh-no-rails-5"
+ },
+ {
+  "n": 416,
+  "data": "2016-03-23",
+  "titulo": "Melhorando a Performance de Integração entre Microservices com Memcache e ETAGs",
+  "url": "https://akitaonrails.com/2016/03/23/melhorando-performance-integracao-microservices-memcache-etags/",
+  "situacao": "Datado",
+  "tags": [
+   "performance",
+   "rails",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 1902,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/03/23/improving-your-microservices-integration-performance-with-memcache-and-etags/index.md",
+  "slug": "melhorando-performance-integracao-microservices-memcache-etags"
+ },
+ {
+  "n": 425,
+  "data": "2016-06-07",
+  "titulo": "[Manga-Downloadr] Melhorando o Crystal/Ruby de rajadas para fluxo de pool",
+  "url": "https://akitaonrails.com/2016/06/07/manga-downloadr-melhorando-o-crystal-ruby-de-rajadas-para-fluxo-de-pool/",
+  "situacao": "Atemporal",
+  "tags": [
+   "anime-e-manga",
+   "performance",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 1106,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/06/07/manga-downloadr-improving-the-crystal-ruby-from-bursts-to-pool-stream/index.md",
+  "slug": "manga-downloadr-melhorando-o-crystal-ruby-de-rajadas-para-fluxo-de-pool"
+ },
+ {
+  "n": 426,
+  "data": "2016-07-06",
+  "titulo": "Tentando igualar o Fast Blank em C usando Crystal",
+  "url": "https://akitaonrails.com/2016/07/06/tentando-igualar-fast-blank-em-c-usando-crystal/",
+  "situacao": "Datado",
+  "tags": [
+   "crystal",
+   "performance",
+   "algoritmos-e-estruturas-de-dados"
+  ],
+  "palavras": 2833,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/07/06/trying-to-match-c-based-fast-blank-with-crystal/index.md",
+  "slug": "tentando-igualar-fast-blank-em-c-usando-crystal"
+ },
+ {
+  "n": 441,
+  "data": "2016-10-31",
+  "titulo": "Implementação em Ruby on Rails de um sistema de Ranking/Popularidade (do jeito certo)",
+  "url": "https://akitaonrails.com/2016/10/31/implementacao-ruby-on-rails-sistema-ranking-popularidade-correto/",
+  "situacao": "Datado",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "rails",
+   "ruby"
+  ],
+  "palavras": 715,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/31/ruby-on-rails-implementation-of-a-proper-ranking-popularity-system/index.md",
+  "slug": "implementacao-ruby-on-rails-sistema-ranking-popularidade-correto"
+ },
+ {
+  "n": 442,
+  "data": "2016-10-31",
+  "titulo": "[Discussão] Como proteger nosso trabalho de provedores de DNS sofrendo ataques DDoS?",
+  "url": "https://akitaonrails.com/2016/10/31/discussao-como-proteger-nosso-trabalho-de-provedores-de-dns-sofrendo-ataques-ddos/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "redes"
+  ],
+  "palavras": 1451,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/10/31/discussion-can-we-protect-our-work-from-dns-providers-suffering-ddos-attacks/index.md",
+  "slug": "discussao-como-proteger-nosso-trabalho-de-provedores-de-dns-sofrendo-ataques-ddos"
+ },
+ {
+  "n": 443,
+  "data": "2016-11-01",
+  "titulo": "Partidas, Rankings, A Rede Social, League of Legends e Ruby?",
+  "url": "https://akitaonrails.com/2016/11/01/partidas-rankings-rede-social-league-of-legends-ruby/",
+  "situacao": "Atemporal",
+  "tags": [
+   "algoritmos-e-estruturas-de-dados",
+   "games"
+  ],
+  "palavras": 1438,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/11/01/matches-rankings-the-social-network-league-of-legends-and-ruby/index.md",
+  "slug": "partidas-rankings-rede-social-league-of-legends-ruby"
+ },
+ {
+  "n": 447,
+  "data": "2016-12-23",
+  "titulo": "Aplicativo Elixir Phoenix em Deploy num Setup com Balanceamento de Carga no DigitalOcean",
+  "url": "https://akitaonrails.com/2016/12/23/aplicativo-elixir-phoenix-deploy-balanceamento-carga-digitalocean/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "devops",
+   "cloud",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 3400,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/12/23/elixir-phoenix-app-deployed-into-a-load-balanced-digitalocean-setup/index.md",
+  "slug": "aplicativo-elixir-phoenix-deploy-balanceamento-carga-digitalocean"
+ },
+ {
+  "n": 448,
+  "data": "2016-12-30",
+  "titulo": "Ex Pusher Lite - Parte 3 - Uma Solução Completa",
+  "url": "https://akitaonrails.com/2016/12/30/ex-pusher-lite-parte-3-uma-solucao-completa/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "sistemas-distribuidos",
+   "backend"
+  ],
+  "palavras": 871,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2016/12/30/ex-pusher-lite-part-3-a-complete-solution/index.md",
+  "slug": "ex-pusher-lite-parte-3-uma-solucao-completa"
+ },
+ {
+  "n": 460,
+  "data": "2017-06-13",
+  "titulo": "Ex Manga Downloadr - Parte 6: A Ascensão do FLOW",
+  "url": "https://akitaonrails.com/2017/06/13/ex-manga-downloadr-parte-6-a-ascensao-do-flow/",
+  "situacao": "Datado",
+  "tags": [
+   "elixir-e-erlang",
+   "performance",
+   "sistemas-distribuidos"
+  ],
+  "palavras": 883,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/06/13/ex-manga-downloadr-part-6-the-rise-of-flow/index.md",
+  "slug": "ex-manga-downloadr-parte-6-a-ascensao-do-flow"
+ },
+ {
+  "n": 475,
+  "data": "2017-11-01",
+  "titulo": "Como o Bitcoin Força Consenso entre os Generais Bizantinos?",
+  "url": "https://akitaonrails.com/2017/11/01/como-o-bitcoin-forca-consenso-entre-os-generais-bizantinos/",
+  "situacao": "Atemporal",
+  "tags": [
+   "bitcoin-e-criptomoedas",
+   "ciencia-da-computacao",
+   "algoritmos-e-estruturas-de-dados"
+  ],
+  "palavras": 1231,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2017/11/01/how-does-bitcoin-force-consensus-among-byzantine-generals/index.md",
+  "slug": "como-o-bitcoin-forca-consenso-entre-os-generais-bizantinos"
+ },
+ {
+  "n": 493,
+  "data": "2018-09-11",
+  "titulo": "[Akitando] #9 - 7 Recomendações de Shows para pessoas de Tech",
+  "url": "https://akitaonrails.com/2018/09/11/akitando-9-7-recomendacoes-de-shows-para-pessoas-de-tech/",
+  "situacao": "Atemporal",
+  "tags": [
+   "cinema-e-cultura-pop",
+   "historia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 2245,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/09/11/akitando-9-7-recomendacoes-de-shows-para-pessoas-de-tech/index.md",
+  "slug": "akitando-9-7-recomendacoes-de-shows-para-pessoas-de-tech"
+ },
+ {
+  "n": 499,
+  "data": "2018-10-02",
+  "titulo": "[Akitando] #15 - Sua Linguagem NÃO É Especial! (Parte 1)",
+  "url": "https://akitaonrails.com/2018/10/02/akitando-15-sua-linguagem-nao-e-especial-parte-1/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 1839,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/10/02/akitando-15-sua-linguagem-nao-e-especial-parte-1/index.md",
+  "slug": "akitando-15-sua-linguagem-nao-e-especial-parte-1"
+ },
+ {
+  "n": 500,
+  "data": "2018-10-04",
+  "titulo": "[Akitando] #16 - Sua Linguagem NÃO É Especial! (Parte 2)",
+  "url": "https://akitaonrails.com/2018/10/04/akitando-16-sua-linguagem-nao-e-especial-parte-2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "linguagens-de-programacao",
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 2250,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2018/10/04/akitando-16-sua-linguagem-nao-e-especial-parte-2/index.md",
+  "slug": "akitando-16-sua-linguagem-nao-e-especial-parte-2"
+ },
+ {
+  "n": 522,
+  "data": "2019-01-30",
+  "titulo": "[Akitando] #37 - A Dimensão do TEMPO para Iniciantes em Programação | Série \"Começando aos 40\"",
+  "url": "https://akitaonrails.com/2019/01/30/akitando-37-a-dimensao-do-tempo-para-iniciantes-em-programacao-serie-comecando-aos-40/",
+  "situacao": "Atemporal",
+  "tags": [
+   "historia-da-computacao",
+   "mercado-de-tecnologia",
+   "carreira",
+   "akitando"
+  ],
+  "palavras": 3042,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/01/30/akitando-37-a-dimensao-do-tempo-para-iniciantes-em-programacao-serie-comecando-aos-40/index.md",
+  "slug": "akitando-37-a-dimensao-do-tempo-para-iniciantes-em-programacao-serie-comecando-aos-40"
+ },
+ {
+  "n": 528,
+  "data": "2019-03-13",
+  "titulo": "[Akitando] #43 - Concorrência e Paralelismo (Parte 1) | Entendendo Back-End para Iniciantes (Parte 3)",
+  "url": "https://akitaonrails.com/2019/03/13/akitando-43-concorrencia-e-paralelismo-parte-1-entendendo-back-end-para-iniciantes-parte-3/",
+  "situacao": "Atemporal",
+  "tags": [
+   "sistemas-distribuidos",
+   "backend",
+   "performance",
+   "akitando"
+  ],
+  "palavras": 7176,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/03/13/akitando-43-concorrencia-e-paralelismo-parte-1-entendendo-back-end-para-iniciantes-parte-3/index.md",
+  "slug": "akitando-43-concorrencia-e-paralelismo-parte-1-entendendo-back-end-para-iniciantes-parte-3"
+ },
+ {
+  "n": 530,
+  "data": "2019-03-20",
+  "titulo": "[Akitando] #44 - Concorrência e Paralelismo (Parte 2) | Entendendo Back-end para Iniciantes (Parte 4)",
+  "url": "https://akitaonrails.com/2019/03/20/akitando-44-concorrencia-e-paralelismo-parte-2-entendendo-back-end-para-iniciantes-parte-4/",
+  "situacao": "Atemporal",
+  "tags": [
+   "sistemas-distribuidos",
+   "linguagens-de-programacao",
+   "backend",
+   "akitando"
+  ],
+  "palavras": 10231,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/03/20/akitando-44-concorrencia-e-paralelismo-parte-2-entendendo-back-end-para-iniciantes-parte-4/index.md",
+  "slug": "akitando-44-concorrencia-e-paralelismo-parte-2-entendendo-back-end-para-iniciantes-parte-4"
+ },
+ {
+  "n": 531,
+  "data": "2019-03-27",
+  "titulo": "[Akitando] #45 - Gerenciamento de Memória (Parte 1) | Entendendo Back-end para Iniciantes  (Parte 5)",
+  "url": "https://akitaonrails.com/2019/03/27/akitando-45-gerenciamento-de-memoria-parte-1-entendendo-back-end-para-iniciantes-parte-5/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "ciencia-da-computacao",
+   "programacao",
+   "akitando"
+  ],
+  "palavras": 5855,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/03/27/akitando-45-gerenciamento-de-memoria-parte-1-entendendo-back-end-para-iniciantes-parte-5/index.md",
+  "slug": "akitando-45-gerenciamento-de-memoria-parte-1-entendendo-back-end-para-iniciantes-parte-5"
+ },
+ {
+  "n": 532,
+  "data": "2019-04-03",
+  "titulo": "[Akitando] #46 - Gerenciamento de Memória (Parte 2) | Entendendo Back-end para Iniciantes (Parte 6)",
+  "url": "https://akitaonrails.com/2019/04/03/akitando-46-gerenciamento-de-memoria-parte-2-entendendo-back-end-para-iniciantes-parte-6/",
+  "situacao": "Atemporal",
+  "tags": [
+   "performance",
+   "linguagens-de-programacao",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 6244,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/04/03/akitando-46-gerenciamento-de-memoria-parte-2-entendendo-back-end-para-iniciantes-parte-6/index.md",
+  "slug": "akitando-46-gerenciamento-de-memoria-parte-2-entendendo-back-end-para-iniciantes-parte-6"
+ },
+ {
+  "n": 545,
+  "data": "2019-08-21",
+  "titulo": "[Akitando] #59 - A História de Ruby on Rails | Por que deu certo?",
+  "url": "https://akitaonrails.com/2019/08/21/akitando-59-a-historia-de-ruby-on-rails-por-que-deu-certo/",
+  "situacao": "Atemporal",
+  "tags": [
+   "rails",
+   "ruby",
+   "historia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 13161,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/08/21/akitando-59-a-historia-de-ruby-on-rails-por-que-deu-certo/index.md",
+  "slug": "akitando-59-a-historia-de-ruby-on-rails-por-que-deu-certo"
+ },
+ {
+  "n": 547,
+  "data": "2019-09-12",
+  "titulo": "[Akitando] #61 - Meus Primeiros 5 Anos | 1990-1995",
+  "url": "https://akitaonrails.com/2019/09/12/akitando-61-meus-primeiros-5-anos-1990-1995/",
+  "situacao": "Atemporal",
+  "tags": [
+   "pessoal",
+   "historia-da-computacao",
+   "retrocomputacao",
+   "akitando"
+  ],
+  "palavras": 6841,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/09/12/akitando-61-meus-primeiros-5-anos-1990-1995/index.md",
+  "slug": "akitando-61-meus-primeiros-5-anos-1990-1995"
+ },
+ {
+  "n": 551,
+  "data": "2019-10-23",
+  "titulo": "[Akitando] #65 - A Dor de Aprender | Que Cursos/Livros?",
+  "url": "https://akitaonrails.com/2019/10/23/akitando-65-a-dor-de-aprender-que-cursos-livros/",
+  "situacao": "Atemporal",
+  "tags": [
+   "aprendizado",
+   "algoritmos-e-estruturas-de-dados",
+   "akitando"
+  ],
+  "palavras": 7656,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/10/23/akitando-65-a-dor-de-aprender-que-cursos-livros/index.md",
+  "slug": "akitando-65-a-dor-de-aprender-que-cursos-livros"
+ },
+ {
+  "n": 553,
+  "data": "2019-11-06",
+  "titulo": "[Akitando] #66 - Entendendo Supremacia Quântica",
+  "url": "https://akitaonrails.com/2019/11/06/akitando-66-entendendo-supremacia-quantica/",
+  "situacao": "Datado",
+  "tags": [
+   "computacao-quantica",
+   "ciencia",
+   "akitando"
+  ],
+  "palavras": 10745,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/11/06/akitando-66-entendendo-supremacia-quantica/index.md",
+  "slug": "akitando-66-entendendo-supremacia-quantica"
+ },
+ {
+  "n": 554,
+  "data": "2019-11-21",
+  "titulo": "[Akitando] #67 - Entendendo Conceitos Básicos de CRIPTOGRAFIA | Parte 1/2",
+  "url": "https://akitaonrails.com/2019/11/21/akitando-67-entendendo-conceitos-basicos-de-criptografia-parte-1-2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 7385,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/11/21/akitando-67-entendendo-conceitos-basicos-de-criptografia-parte-1-2/index.md",
+  "slug": "akitando-67-entendendo-conceitos-basicos-de-criptografia-parte-1-2"
+ },
+ {
+  "n": 555,
+  "data": "2019-11-26",
+  "titulo": "[Akitando] #68 - Entendendo Conceitos Básicos de CRIPTOGRAFIA | Parte 2/2",
+  "url": "https://akitaonrails.com/2019/11/26/akitando-68-entendendo-conceitos-basicos-de-criptografia-parte-2-2/",
+  "situacao": "Atemporal",
+  "tags": [
+   "seguranca",
+   "ciencia-da-computacao",
+   "akitando"
+  ],
+  "palavras": 8212,
+  "arquivo": "/home/claude/fontes/akitaonrails.github.io/content/2019/11/26/akitando-68-entendendo-conceitos-basicos-de-criptografia-parte-2-2/index.md",
+  "slug": "akitando-68-entendendo-conceitos-basicos-de-criptografia-parte-2-2"
+ }
+]

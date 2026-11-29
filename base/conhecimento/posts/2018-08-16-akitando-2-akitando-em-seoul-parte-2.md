@@ -1,0 +1,4 @@
+# [Akitando] #2 - Akitando em Seoul - Parte 2
+- **Fonte:** https://akitaonrails.com/2018/08/16/akitando-2-akitando-em-seoul-parte-2/ · vídeo https://www.youtube.com/watch?v=OAz1b9TvlvA · **Data:** 16/08/2018 · **Situação em 2026:** Pessoal · continuação do relato turístico (cartão curto, sem conteúdo técnico).
+- **O que é:** Gangnam, loja da Samsung, mercado de eletrônicos, comida e transporte. Observa que na Coreia Google Maps, WhatsApp e Uber quase não funcionam; tudo gira em torno do ecossistema local Kakao (mensagens, mapas, táxi), em parte por protecionismo.
+- **Ideia útil para a LLM:** ao planejar um produto para outro país, não assuma que as plataformas globais dominam: verifique o ecossistema local (mapas, pagamentos, mensageria). [A observação · D regra] Quando viaja, ele prefere comer o que os locais comem. [A]

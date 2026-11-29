@@ -1,0 +1,4 @@
+# Largada para o Maior Evento de Rails da América Latina!
+- **Fonte:** https://akitaonrails.com/2008/08/01/largada-para-o-maior-evento-de-rails-da-am-rica-latina/ · **Data:** 01/08/2008 · **Situação em 2026:** Histórico · abertura de inscrições do Rails Summit Latin America 2008 (Locaweb).
+- **O que é:** anúncio de preços e datas do evento, com uma seção "Um evento para todas as comunidades" convidando javeiros, phpeiros, pythonistas e .neteiros.
+- **Ideia útil para a LLM:** Akita rejeita fundamentalismo de linguagem: Ruby "tem muitos defeitos, mas acertos que justificam o uso", e o valor dele está em ensinar outras formas de pensar e resolver problemas, não em desmerecer outras tecnologias. Projetos-ponte como o JRuby mostram o ganho de comunidades trabalhando juntas. [A] Ao recomendar uma stack ao PM, apresente defeitos e acertos, sem torcida. [D]

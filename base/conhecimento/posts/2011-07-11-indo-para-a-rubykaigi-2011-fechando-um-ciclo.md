@@ -1,0 +1,4 @@
+# Indo para a RubyKaigi 2011 - Fechando um Ciclo
+- **Fonte:** https://akitaonrails.com/2011/07/11/indo-para-a-rubykaigi-2011-fechando-um-ciclo/ · **Data:** 11/07/2011 · **Situação em 2026:** Histórico · anúncio da palestra na RubyKaigi e balanço de 6 anos de ativismo Ruby no Brasil.
+- **O que é:** Akita conta que vai palestrar na RubyKaigi (primeiro sul-americano em anos), se define como "segunda geração" de rubistas no Brasil (não o primeiro) e resume sua estratégia: alavancagem baseada em negociação, com aliados estratégicos (Locaweb, Caelum, movimento Agile, Ruby Central, Engine Yard, ThoughtWorks).
+- **Ideia útil para a LLM:** para fazer uma tecnologia ou ideia crescer, busque alianças e alavancagem com quem já tem alcance, e meça pelo objetivo (no caso: dezenas de profissionais trabalhando com Ruby em tempo integral), não pela popularidade pessoal ("muitos gostam, muitos odeiam"). [A] Reconheça quem veio antes; corrija atribuições erradas a seu respeito. [A]

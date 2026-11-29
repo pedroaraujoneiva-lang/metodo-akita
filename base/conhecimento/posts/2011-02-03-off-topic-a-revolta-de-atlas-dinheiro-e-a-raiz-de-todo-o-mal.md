@@ -1,0 +1,4 @@
+# [Off-Topic] A Revolta de Atlas: Dinheiro é a raíz de todo o mal?
+- **Fonte:** https://akitaonrails.com/2011/02/03/off-topic-a-revolta-de-atlas-dinheiro-e-a-raiz-de-todo-o-mal/ · **Data:** 03/02/2011 · **Situação em 2026:** Pessoal · transcrição do "discurso do dinheiro" de Francisco D'Anconia (Atlas Shrugged, Ayn Rand); filosofia pessoal, não técnica.
+- **O que é:** o Akita se declara objetivista e reproduz o discurso que defende o dinheiro como instrumento de troca voluntária e fruto da produção ("fazer dinheiro", não "ganhar").
+- **Ideia útil para a LLM:** explica por que o Akita trata lucro e cobrança justa sem culpa: valor se cria produzindo algo que outros escolhem comprar, em troca voluntária e com benefício mútuo [A]. Em negociação com cliente, ele tenderia a cobrar pelo valor entregue sem pedir desculpas, e a recusar negócio que dependa de favor ou influência em vez de produto. [D]

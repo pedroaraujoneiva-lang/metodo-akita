@@ -1,0 +1,4 @@
+# [Small Bite] Palestra "Ruby & GC" - QConSP 2014 (Nova Gravação!)
+- **Fonte:** https://akitaonrails.com/2014/08/01/small-bite-palestra-ruby-gc-qconsp-2014-nova-gravacao/ · **Data:** 01/08/2014 · **Situação em 2026:** Histórico (versões) · os conceitos de GC explicados no vídeo (mark & sweep, bitmap marking, lazy sweep, geracional, incremental) são atemporais e valem para Java/JS; o GC do Ruby evoluiu depois (incremental no 2.2, compactação no 2.7, Variable Width Allocation).
+- **O que é:** aviso de regravação da palestra sobre a evolução do garbage collector do Ruby (Mark & Sweep → Bitmap Marking + Lazy Sweep → Restricted Generational → três gerações), com slides atualizados para o Ruby 2.1.2.
+- **Ideia útil para a LLM:** entender o coletor de lixo da sua plataforma ajuda a diagnosticar pausas e consumo de memória; os conceitos são os mesmos entre linguagens. [A] Detalhes estão no vídeo. [D]

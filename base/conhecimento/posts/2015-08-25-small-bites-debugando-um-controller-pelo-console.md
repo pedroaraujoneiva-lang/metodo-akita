@@ -1,0 +1,4 @@
+# [Small Bites] Debugando um Controller pelo Console
+- **Fonte:** https://akitaonrails.com/2015/08/25/small-bites-debugando-um-controller-pelo-console/ · **Data:** 25/08/2015 · **Situação em 2026:** Atual · o objeto `app` do `rails console` continua disponível para simular requisições.
+- **O que é:** Para investigar um controller que se comporta diferente em produção, em vez de executar linha a linha, use o objeto `app` do console para fazer login (pegando o token CSRF da sessão) e chamar a rota real com todos os `before_action`.
+- **Ideia útil para a LLM:** No `rails console`, `app.get "/rota"`, `app.post "/users/sign_in", params: {...}` e `app.session.to_hash` simulam requisições completas, útil para reproduzir bugs de produção; antes de culpar o código, verifique a infraestrutura (no caso, era o banco travando inserts). [A] Cuidado: rodar isso em produção executa ações reais. [C]

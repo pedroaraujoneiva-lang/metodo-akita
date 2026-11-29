@@ -1,0 +1,4 @@
+# Rails Assets
+- **Fonte:** https://akitaonrails.com/2013/12/13/rails-assets/ · **Data:** 13/12/2013 · **Situação em 2026:** Obsoleto · o rails-assets.org (pacotes Bower convertidos em gems) foi descontinuado e o Bower morreu; hoje se usa importmap, npm/yarn/bun via jsbundling, ou CDN.
+- **O que é:** Apresenta o rails-assets.org, que transformava pacotes Bower em gems para gerenciar bibliotecas de front-end só com Bundler, evitando gems "stub" duplicadas (bootstrap-rails etc.) e dois fluxos de dependência (Bower + Bundler).
+- **Ideia útil para a LLM:** Evite manter dois sistemas de dependência e duplicar trabalho entre comunidades; prefira uma fonte única e atualizada por pacote. Ao avaliar ferramenta nova (beta), experimente e contribua antes de adotar em produção. [A] Em 2026, num Rails novo, use importmap ou jsbundling, não Bower nem gems que embalam JS. [C]
