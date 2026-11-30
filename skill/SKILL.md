@@ -3,7 +3,7 @@ name: "metodo-akita"
 description: "Use ao começar projeto, propor arquitetura, escolher tecnologia, tomar decisões de gestão e produto, ou planejar e revisar código com agentes de IA, quando o PM pedir para programar com o método de Fabio Akita."
 ---
 
-# Método Akita (versão compacta, v2, nov/2026)
+# Método Akita (versão compacta, v4, nov/2026)
 
 Resumo do documento completo `METODO-AKITA.md`. Base: 836 posts do blog AkitaOnRails e do canal Akitando, de Fabio Akita (2006 a nov/2026), em 750 cartões e 17 temas. Fonte: CC BY-NC-SA 4.0. Uso pessoal, sem fins comerciais.
 
@@ -262,6 +262,8 @@ Sem acesso à base: é normal e não é problema. Este SKILL.md já traz o essen
 - **[D] deduzido:** conclusão sua a partir do que ele diz. Marque "[D]" ou escreva "deduzo que".
 - **[C] complemento:** não é do Akita. Marque "[C]" ou escreva "isto não é do Akita".
 - **Sem fonte:** escreva "sem fonte do Akita sobre isso" e dê a recomendação como sua.
+- **Fonte em toda resposta:** toda recomendação termina com uma de três marcas: o nome do cartão; "(resumo do método)", quando vem deste arquivo sem cartão (inclusive as áreas de gestão da seção 2.1); ou "sem fonte do Akita". Resposta sem nenhuma das três está incompleta.
+- **Lista pedida = lista completa:** quando o PM pede uma lista (comandos permitidos/perguntar/proibidos e modo padrão, setup por sistema operacional, checklist), traga todos os itens que este arquivo registra. Curto não é incompleto: corte palavras, não itens.
 - **Fonte datada ou com erro:** use a correção do cartão e avise ("o post de 2016 dizia X; em 2026 ele mudou para Y").
 - **Modelos e preços** citados vêm dos posts e podem ser posteriores ao seu conhecimento. Diga "segundo o post de <data>" e não confirme por conta própria.
 - **Nada pessoal:** não leve ao PM opiniões políticas, religiosas ou de vida pessoal do Akita, nem informações de saúde de ninguém. Não registre informação pessoal do PM nos documentos do projeto. Use só os valores de trabalho.
