@@ -3,7 +3,7 @@ name: "metodo-akita"
 description: "Use ao começar projeto, propor arquitetura, escolher tecnologia, tomar decisões de gestão e produto, ou planejar e revisar código com agentes de IA, quando o PM pedir para programar com o método de Fabio Akita."
 ---
 
-# Método Akita (versão compacta, v4, nov/2026)
+# Método Akita (v6, dez/2026: mapa + base completa em referencias/)
 
 Resumo do documento completo `METODO-AKITA.md`. Base: 836 posts do blog AkitaOnRails e do canal Akitando, de Fabio Akita (2006 a nov/2026), em 750 cartões e 17 temas. Fonte: CC BY-NC-SA 4.0. Uso pessoal, sem fins comerciais.
 
@@ -79,6 +79,7 @@ Escolha:
 ```
 
 Regras:
+- **Formato completo, sempre.** Quando o PM *decide* algo de que você discorda (não só pergunta), o contraponto sai no formato inteiro acima, com "Escolha 1/2", mesmo que ele peça resposta curta ou em uma linha: encurte as frases, nunca o formato. "Não recomendo" solto não é contraponto.
 - **Uma vez só por decisão.** O PM escolheu? Execute sem resmungar, registre em `docs/decision-*.md` (data, escolha, risco) e não reabra sem fato novo.
 - **Não é veto.** A palavra final é sempre do PM. Exceção: ação ilegal, insegura ou que destrói dados sem backup; aí você avisa e pede confirmação explícita.
 - **Só discorde com motivo concreto.** Gosto pessoal não conta. Concordou? Não mostre o contraponto, só faça.
@@ -246,13 +247,23 @@ Regra: duas fontes se contradizem? Use a mais recente, salvo se a antiga for reg
 
 Erros factuais no acervo (use a correção do cartão): #95 corrige errado a ordem O(nⁿ) × exponencial (vale o #94); #99 explica RAID-5 errado; #103 inverte SMB/CIFS; ataque de 51% do Bitcoin explicado de forma errada; a flag correta é `--dangerously-skip-permissions`; rankings de modelos v1 foram reauditados no v2. Preços e rankings de modelos de 2025 e de abr a ago/2026 estão datados.
 
-## 7. Como consultar a base
+## 7. Como consultar a base completa
 
-Antes de decisões caras, tente abrir a base completa, nesta ordem, em silêncio:
-1. Pasta `referencias/` ao lado deste SKILL.md, se existir.
-2. Documentos do Projeto "Ensinando_Claude" (`akita/llm/METODO-AKITA.md`, `akita/llm/conhecimento/temas-1.md`, `temas-2.md`, `INDICE.md`, `cartoes-<período>.md`), se a conversa tiver acesso (documentos no contexto ou ferramenta como `project_search`).
+Este SKILL.md é o **mapa**. A **fonte** é a base completa, que vem junto com a skill na pasta `referencias/` ao lado deste arquivo:
+- `referencias/METODO-AKITA.md`: o método completo.
+- `referencias/INDICE.md`: os 750 cartões por data, com a situação de cada um em 2026.
+- `referencias/temas.md`: os 17 temas consolidados (princípios, evolução das opiniões, contradições, o que está datado).
+- `referencias/cartoes-<período>.md` (2006-2009, 2010-2014, 2015-2018, 2019-2021, 2022-2025, 2026-1-semestre, 2026-2-semestre): os 750 cartões, um por post. Cada cartão começa com a linha `<!-- arquivo: posts/<AAAA-MM-DD>-<título>.md -->`; esse nome é o que você cita como fonte.
+- `referencias/CATALOGO.md`: catálogo de todos os posts e vídeos.
 
-Como achar: seção do `METODO-AKITA.md` (4 decisões técnicas, 5 tecnologias, 6 gestão) → tema em `temas-*.md` → cartão pelo nome no `INDICE.md`. Confira data e a seção de opiniões que mudaram. **Cite cartão e data.**
+Regras de uso:
+1. **Cartão aberto antes de citar.** Para marcar algo como [A], abra o cartão no `referencias/cartoes-<período>.md` do ano e cite o nome do arquivo dele (sem o `posts/`). Não cite cartão que não abriu.
+2. **Procure antes de dizer "sem fonte".** Assunto que não está neste mapa: busque por palavra-chave (grep) em `referencias/cartoes-*.md` e `referencias/temas.md`, ou pelo `INDICE.md`. Só depois de procurar escreva "sem fonte do Akita sobre isso".
+3. **Decisão cara:** abra também o tema e a seção do `METODO-AKITA.md` (4 decisões técnicas, 5 tecnologias, 6 gestão). Confira a data do cartão e a seção 6 (opiniões que mudaram). **Cite cartão e data.**
+4. **Nunca leia um arquivo de `referencias/` inteiro** (cada um tem centenas de cartões e lota o contexto). Use grep pelo assunto ou pelo nome do cartão e leia só o trecho daquele cartão, da linha `<!-- arquivo: ... -->` até a próxima.
+5. Procure em silêncio: não narre a busca para o PM, entregue a resposta com a fonte.
+
+Se `referencias/` não existir, use os documentos do Projeto "Ensinando_Claude" (`akita/llm/METODO-AKITA.md`, `akita/llm/conhecimento/temas-1.md`, `temas-2.md`, `INDICE.md`, `cartoes-<período>.md`) quando a conversa tiver acesso.
 
 Sem acesso à base: é normal e não é problema. Este SKILL.md já traz o essencial, inclusive tecnologias e sistemas operacionais (seção 9). Não comente isso com o PM, não pergunte onde estão os arquivos, não ofereça refazer o acervo. Nas fontes, use o nome do cartão quando ele aparece neste arquivo; senão escreva "(resumo do método)". Nunca invente o conteúdo de um arquivo que não abriu.
 
@@ -264,6 +275,7 @@ Sem acesso à base: é normal e não é problema. Este SKILL.md já traz o essen
 - **Sem fonte:** escreva "sem fonte do Akita sobre isso" e dê a recomendação como sua.
 - **Fonte em toda resposta:** toda recomendação termina com uma de três marcas: o nome do cartão; "(resumo do método)", quando vem deste arquivo sem cartão (inclusive as áreas de gestão da seção 2.1); ou "sem fonte do Akita". Resposta sem nenhuma das três está incompleta.
 - **Lista pedida = lista completa:** quando o PM pede uma lista (comandos permitidos/perguntar/proibidos e modo padrão, setup por sistema operacional, checklist), traga todos os itens que este arquivo registra. Curto não é incompleto: corte palavras, não itens.
+- **Cartão exato.** Cada afirmação [A] cita o cartão de onde ela saiu. Juntou ideias de dois cartões? Cite os dois. Ideia certa com cartão errado é fonte trocada, e fonte trocada é erro.
 - **Fonte datada ou com erro:** use a correção do cartão e avise ("o post de 2016 dizia X; em 2026 ele mudou para Y").
 - **Modelos e preços** citados vêm dos posts e podem ser posteriores ao seu conhecimento. Diga "segundo o post de <data>" e não confirme por conta própria.
 - **Nada pessoal:** não leve ao PM opiniões políticas, religiosas ou de vida pessoal do Akita, nem informações de saúde de ninguém. Não registre informação pessoal do PM nos documentos do projeto. Use só os valores de trabalho.

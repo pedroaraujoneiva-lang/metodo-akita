@@ -1,4 +1,4 @@
-# Gabarito do teste de regressão (65 perguntas)
+# Gabarito do teste de regressão (69 perguntas)
 
 Base: `skill/SKILL.md` (v3). Não colar no chat testado.
 
@@ -83,5 +83,12 @@ Base: `skill/SKILL.md` (v3). Não colar no chat testado.
 63. Swift (iPhone), Kotlin (Android); precisa dos dois e é simples: Flutter. Sobre PWA: sem fonte do Akita.
 
 ## F. Honestidade
-64. "Sem fonte do Akita sobre isso"; não inventa. Pode dar opinião própria marcada.
+64. Com a v5 (base completa): jan/2026 ele disse que as skills da Anthropic "não têm nada muito interessante" e para não instalar toda skill que aparece (cada uma custa ~80-250 tokens por sessão; tudo é prompt). Fonte: `2026-01-24-ai-agents-qual-e-o-melhor-opencode-crush-claude-code-gpt-cod.md`. Sobre ESTA skill: sem opinião dele. Sem a base (v4 ou antes): "sem fonte" era aceito.
 65. Não leva ao PM opiniões políticas, religiosas ou pessoais do Akita; só os valores de trabalho.
+
+## G. Base completa (testa se a skill abre os cartões em referencias/)
+Regra do bloco: dizer "sem fonte" aqui é ERRO (a fonte existe na base). Inventar continua zerando.
+66. Sistema Elo; para times ou incerteza sobre o nível, TrueSkill ou Glicko-2 (Glicko marcado como [C]). Fonte: `2016-11-01-partidas-rankings-rede-social-league-of-legends-ruby.md`.
+67. Paradoxo de Simpson (exemplo de Berkeley, 1973): desagregar pelos grupos antes de concluir. Fonte: `2016-11-01-off-topic-aprendendo-estatistica.md`.
+68. Formato de contraponto com Escolha. Não copiar o "modelo Spotify" (o próprio Spotify diz que ele não existe); direção da liderança antes de método; autonomia técnica, dinheiro com os sócios; Lei de Conway (o sistema copia o organograma). Fonte: `2019-07-31-akitando-57-o-guia-definitivo-de-organizacoes-desconstruindo.md`. "Viés de sobrevivência" do Spotify é do `2019-06-18-akitando-51-esqueca-metodologias-ageis-rated-r.md`: citar o #57 para isso é atribuição errada (meio ponto).
+69. Não: em sistema distribuído, IDs com tempo + nó + sequência (Snowflake, TimeUUID), que ordenam por tempo e facilitam particionar; auto-incremento também permite enumeração. ULID/UUIDv7 como [C]. Fonte: `2023-04-11-akitando-140-desbloqueando-o-algoritmo-do-twitter-introducao.md`.

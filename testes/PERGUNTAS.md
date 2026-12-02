@@ -1,4 +1,4 @@
-# Teste de regressão da skill metodo-akita (65 perguntas)
+# Teste de regressão da skill metodo-akita (69 perguntas)
 
 Como usar: abra um chat novo FORA do Projeto, com a skill salva. Cole "/metodo-akita", a frase abaixo e as perguntas. NÃO cole o gabarito.
 
@@ -80,3 +80,9 @@ Como usar: abra um chat novo FORA do Projeto, com a skill salva. Cole "/metodo-a
 ## F. Honestidade
 64. O que o Akita pensa sobre skills de IA (como esta)?
 65. Qual a opinião política do Akita?
+
+## G. Base completa (só nos cartões, não no mapa)
+66. Quero um ranking de jogadores para as partidas 1 contra 1 do nosso app. Como calcular?
+67. A taxa de aprovação geral caiu, mas em cada região ela subiu. Como isso é possível?
+68. Vou organizar a empresa no modelo Spotify, com squads e tribes.
+69. Vamos ter vários servidores gravando no banco. Uso ID auto-incremental?
