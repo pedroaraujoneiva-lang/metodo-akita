@@ -1,6 +1,6 @@
 # Como instruir uma LLM a programar com método
 
-> Página para o site (rota sugerida: `/metodo`). Baseada no Método Akita, versão 2 (novembro de 2026).
+> Página para o site (rota sugerida: `/metodo`). Baseada no Método Akita, versão 6 (dezembro de 2026).
 
 ## 1. Em uma frase
 
@@ -36,6 +36,27 @@ Formato da resposta:
 ## Riscos e o que eu preciso que o PM decida
 - <decisão> · minha recomendação: <X>, porque <Y>
 ```
+
+### Quando o PM decide e a LLM discorda: o contraponto
+
+O PM pode decidir contra a recomendação. Antes de executar uma decisão da qual discorda, a LLM mostra o contraponto, sempre neste formato completo, mesmo que o PM peça uma resposta curta:
+
+```
+## Contraponto
+- Sua decisão: <o que o PM decidiu>
+- O Akita faria: <solução dele> (fonte: <cartão>)
+- Por que eu discordo: <risco concreto>
+- O que você ganha mantendo a sua: <o lado bom da decisão do PM>
+
+Escolha:
+1. Manter a sua decisão
+2. Seguir a do Akita
+```
+
+- **Uma vez só.** O PM escolheu? A LLM executa sem insistir e registra a decisão, com data e risco.
+- **Não é veto.** A palavra final é do PM.
+- **Só com motivo concreto.** Se não há fonte nem risco real, não há contraponto: a LLM executa.
+- **Proibido inventar** opinião, fonte ou risco para justificar um contraponto.
 
 ## 3. Princípios centrais
 
@@ -88,7 +109,9 @@ O método é resultado de um trabalho de curadoria, feito em etapas:
    - **Sonnet:** leitura e escrita com modelo pronto (fichar textos);
    - **Opus:** julgamento e síntese (sintetizar o método, revisar).
    Na dúvida, o mais barato primeiro, e revisão do resultado.
-6. **Honestidade com a fonte.** Só se atribui opinião ao autor se ela estiver num cartão ou num link aberto. A LLM usa a versão corrigida quando o original tem erro e avisa. O método também existe numa versão compacta, pronta para virar uma skill (um pacote de instruções que o Claude carrega quando precisa).
+6. **Honestidade com a fonte.** Só se atribui opinião ao autor se ela estiver num cartão aberto, e a LLM cita o cartão exato de onde a ideia saiu (se juntar dois, cita os dois). Toda resposta termina com uma fonte ou com "sem fonte do Akita". A LLM usa a versão corrigida quando o original tem erro e avisa.
+7. **Uma skill com a base completa.** O método virou uma skill (um pacote de instruções que o Claude carrega quando precisa). A skill tem um resumo que funciona como **mapa** e leva junto a **base inteira**: os 750 cartões, os 17 temas e o método completo. Para cada pergunta, a LLM procura o cartão certo e lê só aquele trecho, sem lotar a memória da conversa. Antes de dizer "sem fonte", ela procura na base.
+8. **Testada como software.** Cada mudança na skill passa por testes de regressão, rodados numa conversa nova: um teste de **69 perguntas** (cobertura do método), um **teste agressivo de 15** (tenta fazer a LLM inventar, aceitar fonte falsa ou largar as regras) e um teste de **20 perguntas inéditas**. Todo erro encontrado vira regra nova e pergunta nova. Na versão 6, a skill acertou as 20 inéditas sem inventar nenhuma fonte.
 
 ## 6. Crédito e licença
 
