@@ -89,6 +89,6 @@ A Galáxia mostra duas coisas:
 
 ## Pontos de atenção
 
-- **A página do método já reflete a versão 2** do Método Akita (nov/2026: 836 posts, 750 cartões, 17 temas). Se o método mudar de novo, atualize `como-instruir-uma-llm.md`.
+- **A página do método reflete a versão 6** do Método Akita (dez/2026: 836 posts, 750 cartões, 17 temas; contraponto sempre completo, cartão exato, skill com a base completa e testes de regressão). Se o método mudar de novo, atualize `como-instruir-uma-llm.md`.
 - A ligação entre disciplinas e posts foi feita por curadoria a partir de título, tags, área e resumo, não pela leitura integral de cada post. Se alguma ligação parecer fraca, é ajuste de dados, não de código.
 - Os dados refletem o catálogo de 2026-11. Se a situação de algum post mudar, os JSONs precisam ser regenerados.
